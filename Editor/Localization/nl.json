@@ -1,0 +1,5188 @@
+{
+  "entries": [
+    {
+      "source": "\nАктивная: ",
+      "value": "\nActief: "
+    },
+    {
+      "source": "\nБез весов: ",
+      "value": "\nZonder gewicht: "
+    },
+    {
+      "source": "\nИсходные веса сохранены отдельным мешем. Ctrl+Z — вернуть назначение.",
+      "value": "\nDe oorspronkelijke gewichten worden bewaard door een afzonderlijk mengsel."
+    },
+    {
+      "source": "\nРодитель: ",
+      "value": "\nOuder: "
+    },
+    {
+      "source": "\n… ещё ",
+      "value": "\n... nog meer. "
+    },
+    {
+      "source": "\n… ещё {0}",
+      "value": "\n... nog eens {0}"
+    },
+    {
+      "source": " s  ·  КАДР ",
+      "value": " s · KADR "
+    },
+    {
+      "source": " · влияний до ",
+      "value": " · invloed tot en met "
+    },
+    {
+      "source": " · доступно для персонажа: ",
+      "value": " · beschikbaar voor het personage: "
+    },
+    {
+      "source": " · импортируй формы из 3D-редактора",
+      "value": " · vormen importeren uit een 3D-redakteur"
+    },
+    {
+      "source": " · не нормализовано: ",
+      "value": " · niet genormeerd: "
+    },
+    {
+      "source": " · неверных значений: ",
+      "value": " · onjuiste waarden: "
+    },
+    {
+      "source": " · правка",
+      "value": " · rectificatie"
+    },
+    {
+      "source": " · фон",
+      "value": " · achtergrond"
+    },
+    {
+      "source": " должна быть потомком: ",
+      "value": " moet afstammeling zijn van: "
+    },
+    {
+      "source": " должна находиться внутри root эталона.",
+      "value": " moet in de root van de referentie zitten."
+    },
+    {
+      "source": " к/с",
+      "value": " k/s"
+    },
+    {
+      "source": " каналов. Щелчок — кадр; ПКМ по ромбу — удаление ключа.",
+      "value": " Kanalen. Scheldje  ·  scherm; PCM op de rombo  ·  verwijdering van de sleutel."
+    },
+    {
+      "source": " костей · ",
+      "value": " van de botten "
+    },
+    {
+      "source": " сек.",
+      "value": " - Ik heb het."
+    },
+    {
+      "source": " сек.\nПКМ — удалить ключи этой части или всех частей в этом кадре.",
+      "value": " Sec. PKM  ·  verwijderen van de sleutels van dit deel of van alle delen in dit beeld."
+    },
+    {
+      "source": " сек. · ",
+      "value": " sec. · "
+    },
+    {
+      "source": " сек. Костей: ",
+      "value": " sec. Besten: "
+    },
+    {
+      "source": " сек. Меняй время и цели, записывай следующие ключи.",
+      "value": " Schakel de tijd en het doel, schrijf de volgende sleutels op."
+    },
+    {
+      "source": " удалены в кадре ",
+      "value": " verwijderd in het beeld "
+    },
+    {
+      "source": " удалены в кадре {0}",
+      "value": " verwijderd in {0}"
+    },
+    {
+      "source": " удалены во всём клипе",
+      "value": " De hele video is verwijderd."
+    },
+    {
+      "source": " уже назначена: ",
+      "value": " is al aangesteld: "
+    },
+    {
+      "source": " форм",
+      "value": " de vorm"
+    },
+    {
+      "source": " через вкладку «Привязка».",
+      "value": "via de “Aband” tab."
+    },
+    {
+      "source": " • Ручной скелет",
+      "value": " • Handskelet"
+    },
+    {
+      "source": " • Скелет",
+      "value": " • Skelet"
+    },
+    {
+      "source": " • Скелет Manny",
+      "value": " • Manny skelet"
+    },
+    {
+      "source": " • сгиб",
+      "value": " • buig"
+    },
+    {
+      "source": "+ Добавить действие",
+      "value": "+ Actie toevoegen"
+    },
+    {
+      "source": "+ Сторонние анимации",
+      "value": "+ Animaties van anderen"
+    },
+    {
+      "source": ". Ctrl+Z — отменить.",
+      "value": "Ctrl + Z  ·  annuleren."
+    },
+    {
+      "source": ". Библиотека применена. Сохрани сцену в мастерской.",
+      "value": "De bibliotheek is in gebruik."
+    },
+    {
+      "source": ". Библиотека сохранена.",
+      "value": "De bibliotheek is bewaard."
+    },
+    {
+      "source": ". В источнике нет клипов; проверь Import Animation у FBX.",
+      "value": ". Er zijn geen clips in de bron. Controleer Import Animation bij FBX."
+    },
+    {
+      "source": ". Выбери FBX Manny/Quinn с полным скелетом, не UE4 Mannequin.",
+      "value": "Kies een FBX Manny/Quinn met een volledig skelet, niet een UE4 Mannequin."
+    },
+    {
+      "source": ". Выбери следующий сустав.",
+      "value": "Kies het volgende gewricht."
+    },
+    {
+      "source": ". Выбери часть тела в карточках.",
+      "value": "Kies een deel van je lichaam uit de kaarten."
+    },
+    {
+      "source": ". Для новых сцен добавляй эту копию.",
+      "value": "Voeg deze kopie toe voor nieuwe scènes."
+    },
+    {
+      "source": ". Если это только руки FPS, нужен полный исходный скелет или вручную настроенный Avatar.",
+      "value": "Als het alleen FPS-handen zijn, dan heb je een volledig originele skelet of een handgemaakte Avatar nodig."
+    },
+    {
+      "source": ". Запиши позу во вкладке таймлайна; проверь большой палец вручную.",
+      "value": "Schrijf je houding op in de tijdlijn en check je grote vinger met de hand."
+    },
+    {
+      "source": ". Импорт в Unreal и материалы проверь отдельно.",
+      "value": "Invoer naar Unreal en controleer de materialen apart."
+    },
+    {
+      "source": ". Исходники сохранены.",
+      "value": "De bronnen zijn bewaard."
+    },
+    {
+      "source": ". Нажми ▶ для просмотра.",
+      "value": "Klik op ▶ om te zien."
+    },
+    {
+      "source": ". Проверь сбоку и вручную уточни глубину.",
+      "value": "Controleer de zijkant en handmatig de diepte."
+    },
+    {
+      "source": ". Сохрани сцену. Клавиши работают в Play с фокусом на Game.",
+      "value": "De toetsen werken in Play met een focus op Game."
+    },
+    {
+      "source": ". Черновик сохранён.",
+      "value": "De Chernobyl is bewaard gebleven."
+    },
+    {
+      "source": "0.00 сек.",
+      "value": "0,00 s"
+    },
+    {
+      "source": "01  БИБЛИОТЕКА",
+      "value": "01  BIBLIOTHEEK"
+    },
+    {
+      "source": "02  НАСТРОЙКА ДВИЖЕНИЯ",
+      "value": "02  BEWEGINGSINSTELLINGEN"
+    },
+    {
+      "source": "03  ПРЕДПРОСМОТР В SCENE",
+      "value": "03  VOORBEELD IN SCÈNE"
+    },
+    {
+      "source": "04  ПРИМЕНИТЬ НАБОР",
+      "value": "04  BIBLIOTHEEK TOEPASSEN"
+    },
+    {
+      "source": "1  МОДЕЛЬ И ЧЕРНОВИК СКЕЛЕТА",
+      "value": "1 MODEL EN ZEERNEKEL"
+    },
+    {
+      "source": "1  ПОДГОНИ СКЕЛЕТ ПОД НЕПОДВИЖНОЕ ТЕЛО",
+      "value": "1  PAS HET SKELET AAN"
+    },
+    {
+      "source": "1 · жёсткая деталь",
+      "value": "1 · hard onderdeel"
+    },
+    {
+      "source": "1. ВЫБЕРИ ПЕРСОНАЖА",
+      "value": "1. KIES EEN PERSONAGE"
+    },
+    {
+      "source": "2  ВЫСТАВЬ СУСТАВЫ ПОД ТЕЛО",
+      "value": "2 Bouw de stoffen onder het lichaam"
+    },
+    {
+      "source": "2  ПРИМЕНИ ПОДГОНКУ",
+      "value": "2  PAS DE AANPASSING TOE"
+    },
+    {
+      "source": "2. ПОПРОБУЙ БЕЗ СВОЕЙ МОДЕЛИ",
+      "value": "2. PROBEER EEN DEMO"
+    },
+    {
+      "source": "3  НАЗНАЧЬ КОСТИ ГУМАНОИДА",
+      "value": "3 KENNEN van de menselijke botten"
+    },
+    {
+      "source": "3  СОХРАНИ ГОТОВОГО ПЕРСОНАЖА",
+      "value": "3  SLA HET PERSONAGE OP"
+    },
+    {
+      "source": "3. СОХРАНИ РЕЗУЛЬТАТ",
+      "value": "3. SLA JE WERK OP"
+    },
+    {
+      "source": "3D: {0} к/с{1}",
+      "value": "3D: {0} fps{1}"
+    },
+    {
+      "source": "3D: покой",
+      "value": "3D: in rust"
+    },
+    {
+      "source": "4  ПРИВЯЖИ ТЕЛО К РУЧНОМУ РИГУ",
+      "value": "4 Bind het lichaam aan de handrijzen"
+    },
+    {
+      "source": "4 · плавное тело",
+      "value": "4 · een glad lichaam"
+    },
+    {
+      "source": "A-поза",
+      "value": "A-pose"
+    },
+    {
+      "source": "A-поза • руки опущены",
+      "value": "A-posie • handen verlaten"
+    },
+    {
+      "source": "Avatar не принял положение суставов. Тело сохранено неподвижным. Исправь суставы или отмени подгонку.",
+      "value": "De Avatar heeft geen gewrichten, het lichaam blijft stil."
+    },
+    {
+      "source": "Avatar обновлён. Можно привязать копию модели.",
+      "value": "De Avatar is bijgewerkt."
+    },
+    {
+      "source": "Body • Таз",
+      "value": "Body • Taas"
+    },
+    {
+      "source": "CHARACTER STUDIO  /  0.17  /  Библиотека и готовые действия",
+      "value": "CHARACTER STUDIO / 0.17 / Bibliotheek en actie"
+    },
+    {
+      "source": "Character — следует персонажу. World — остаётся в мире. Reference — следует опорному предмету. Недостижимая цель ограничена длиной конечности.",
+      "value": "Character  ·  volgt het personage. World  ·  blijft in de wereld. Reference  ·  volgt het steunvoorwerp."
+    },
+    {
+      "source": "Ctrl + клик добавляет или убирает кость. Перетаскивай любую выбранную кость, чтобы двигать всю группу.",
+      "value": "Klik op Ctrl + om een bot toe te voegen of te verwijderen."
+    },
+    {
+      "source": "Ctrl + клик — несколько костей\nCtrl + Z — отмена",
+      "value": "Ctrl + klik  ·  enkele botten Ctrl + Z  ·  annuleren"
+    },
+    {
+      "source": "Easy Character Animation/Библиотека анимаций",
+      "value": "Easy Character Animation/Animatiebibliotheek"
+    },
+    {
+      "source": "FBX Exporter не создал файл. Проверь Console.",
+      "value": "FBX Exporter heeft geen bestand gemaakt."
+    },
+    {
+      "source": "FBX сохранился без привязки костей. Проверь настройки меша перед экспортом.",
+      "value": "De FBX is vrij van botbinding."
+    },
+    {
+      "source": "FK • оставить позу",
+      "value": "FK • houding verlaten"
+    },
+    {
+      "source": "GENERIC · РОДНАЯ ИЕРАРХИЯ КОСТЕЙ",
+      "value": "GENERIC · GEBORENDE hiërarchie van de botten"
+    },
+    {
+      "source": "Generic требует одинаковых путей костей. Для анимаций другого персонажа используй Humanoid-копию FBX.",
+      "value": "Gebruik een Humanoid-kopie van FBX voor animaties van een ander personage."
+    },
+    {
+      "source": "Generic • суставы назначены",
+      "value": "Generic • gewrichten aangeduid"
+    },
+    {
+      "source": "Get Up Front/Back State — имена готовых состояний подъёма в Animator. Без них выполняется плавный возврат к текущей анимации. Нужен пол с коллайдером.",
+      "value": "Get Up Front/Back State  ·  de namen van de stijgende staat in Animator."
+    },
+    {
+      "source": "Humanoid найден. Скелет Manny подстроится по суставам твоей модели. В режиме «Сохранить существующие веса» привязка переносится по ролям костей.",
+      "value": "Het skelet van Manny wordt opgemaakt door de gewrichten van je model en de band wordt overgehecht door de botten."
+    },
+    {
+      "source": "Humanoid: вращение суставов; перемещение кисти/стопы решается через IK, таз перемещается целиком. Для остальных суставов меняй вращение. Ctrl + клик — несколько костей, Ctrl + Z — отмена.",
+      "value": "Humanoid: rotatie van de gewrichten; de beweging van de brust/stap wordt opgelost via IK, de been beweegt volledig."
+    },
+    {
+      "source": "IK · ПОЗА ПЕРСОНАЖА",
+      "value": "IK · PERSOONNAGE POSS"
+    },
+    {
+      "source": "IK настроен. Сохрани сцену и включи Play. Для отпускания руки отключи «Удерживать левой рукой» в WeaponGrip.",
+      "value": "IK is geconfigureerd. Bewaar de scène en speel aan."
+    },
+    {
+      "source": "IK • без скачка",
+      "value": "IK • zonder springen"
+    },
+    {
+      "source": "IK-коррекция кадра",
+      "value": "IK-correctie van het kader"
+    },
+    {
+      "source": "IK-поза записана в ",
+      "value": "IK-positie is opgenomen in "
+    },
+    {
+      "source": "IK-поза записана в {0} сек. Меняй время и цели, записывай следующие ключи.",
+      "value": "IK-positie is opgenomen in {0} sec."
+    },
+    {
+      "source": "Left / Right — стороны самого персонажа. В виде спереди его правая рука находится слева на экране.",
+      "value": "Left / Right  ·  de kant van het personage zelf."
+    },
+    {
+      "source": "LeftHandGrip — положение и ориентация левой кисти; LeftElbowHint — направление локтя. Цель должна находиться в пределах досягаемости руки. Начальные точки копируют текущую позу, а не угадывают геометрию оружия.",
+      "value": "LeftHandGrip  ·  positie en oriëntatie van de linker brust; LeftElbowHint  ·  richting van de knie. Het doel moet binnen de bereikbaarheid van de hand liggen. De startpunten kopiëren de huidige houding, in plaats van de geometrie van het wapen te raden."
+    },
+    {
+      "source": "Legacy Animation не поддерживается: нужен Animator.",
+      "value": "Legacy Animation wordt niet ondersteund: we hebben een Animator nodig."
+    },
+    {
+      "source": "Legacy: подготовь Humanoid-копию исходного FBX.",
+      "value": "Legacy: maak een Humanoid kopie van de oorspronkelijke FBX."
+    },
+    {
+      "source": "Studio Demo • шарнирный персонаж",
+      "value": "Studio Demo • scharnierpersoon"
+    },
+    {
+      "source": "T-поза",
+      "value": "T-pose"
+    },
+    {
+      "source": "T-поза • руки в стороны",
+      "value": "T-posie • handen naar de zijkant"
+    },
+    {
+      "source": "Twist на сегмент (0–3)",
+      "value": "Twist op segment (0 · 3)"
+    },
+    {
+      "source": "Twist распределяется на плечах, предплечьях, бёдрах и голенях. Позвоночник сверх трёх костей сохраняется как дополнительные взвешиваемые суставы.",
+      "value": "De twist wordt verspreid over de schouders, voorouders, heupen en knieën. De ruggengraat boven de drie botten blijft als extra gewogen gewrichten."
+    },
+    {
+      "source": "UE5 Manny / Quinn • эталон",
+      "value": "UE5 Manny / Quinn · referentie"
+    },
+    {
+      "source": "UNITY HUMANOID · +Y ВВЕРХ · +Z ВПЕРЁД",
+      "value": "UNITY HUMANOID · +Y Boven · +Z Boven"
+    },
+    {
+      "source": "Unity не принял Avatar копии. Настрой Rig → Configure у ",
+      "value": "Unity heeft geen Avatar-kopie ontvangen. "
+    },
+    {
+      "source": "Unity не принял скелет. Проверь T/A-позу и назначения суставов.",
+      "value": "Unity heeft het skelet niet geaccepteerd."
+    },
+    {
+      "source": "Unity не смог создать Avatar. Проверь пропорции, масштаб и позу модели.",
+      "value": "Unity kon geen Avatar maken, controleer de proporties, omvang en houding van het model."
+    },
+    {
+      "source": "Unity не смог сохранить prefab персонажа.",
+      "value": "Unity kon het prefab karakter niet behouden."
+    },
+    {
+      "source": "Unity не смог сохранить prefab скелета.",
+      "value": "Unity kon het prefab van het skelet niet behouden."
+    },
+    {
+      "source": "fbx anim mixamo импорт клипы",
+      "value": "fbx anim mixamo invoer van clips"
+    },
+    {
+      "source": "fps tps reload перезарядка магазин отдача прицеливание",
+      "value": "fps tps reload herladen winkel teruggave doelstelling"
+    },
+    {
+      "source": "hotkey клавиши кнопки",
+      "value": "hotkey knoppen knoppen"
+    },
+    {
+      "source": "inverse kinematics руки ноги цели ограничения",
+      "value": "inverse kinematics handen en voeten doel beperking"
+    },
+    {
+      "source": "ragdoll rigidbody коллайдер волосы мышцы формы",
+      "value": "ragdoll rigidbody haar collaider spiervorm"
+    },
+    {
+      "source": "rig bind скелет mesh модель",
+      "value": "rig bind skelet mesh model"
+    },
+    {
+      "source": "skin weight кисть веса",
+      "value": "skin weight borstel gewicht"
+    },
+    {
+      "source": "socket weapon grip оружие предметы",
+      "value": "Socket weapon grip wapen voorwerpen"
+    },
+    {
+      "source": "{0}\n{1} · {2} сек. · {3} FPS",
+      "value": "{0} {1} · {2} sec. · {3} FPS"
+    },
+    {
+      "source": "{0}\nИсходные веса сохранены отдельным мешем. Ctrl+Z — вернуть назначение.",
+      "value": "{0} De oorspronkelijke gewichten zijn bewaard gebleven met een afzonderlijk mengsel."
+    },
+    {
+      "source": "{0} / {1} s  ·  КАДР {2}  ·  ×{3}",
+      "value": "{0} / {1} s · FRAME {2} · ×{3}"
+    },
+    {
+      "source": "{0} / {1} сек.",
+      "value": "{0} / {1} s"
+    },
+    {
+      "source": "{0} · {1} · {2} с",
+      "value": "{0} · {1} · {2} s"
+    },
+    {
+      "source": "{0} · {1} сек.\nПКМ — удалить ключи этой части или всех частей в этом кадре.",
+      "value": "{0} · {1} sec. PCM  ·  verwijderen van de sleutels van dit deel of van alle delen in dit beeld."
+    },
+    {
+      "source": "{0} · правка",
+      "value": "{0} · correctie"
+    },
+    {
+      "source": "{0} должна быть потомком: {1}",
+      "value": "{0} moet afstammeling zijn van: {1}"
+    },
+    {
+      "source": "{0} каналов. Щелчок — кадр; ПКМ по ромбу — удаление ключа.",
+      "value": "{0} kanalen. Scheldje  ·  scherm; PCM op de rombo  ·  verwijdering van de sleutel."
+    },
+    {
+      "source": "{0} костей · {1}",
+      "value": "Botten: {0} · {1}"
+    },
+    {
+      "source": "{0} с  /  КАДР {1}",
+      "value": "{0} s / FRAME {1}"
+    },
+    {
+      "source": "{0} с  /  КАДР {1}  /  КЛЮЧИ: {2}",
+      "value": "{0} s / FRAME {1} / KEYFRAMES: {2}"
+    },
+    {
+      "source": "{0} • Ручной скелет",
+      "value": "{0} • Handskelet"
+    },
+    {
+      "source": "{0} • Скелет",
+      "value": "{0} • Skelet"
+    },
+    {
+      "source": "{0} • сгиб",
+      "value": "{0} • buig"
+    },
+    {
+      "source": "{0}: {1} форм{2}",
+      "value": "{0}: {1} vorm{2}"
+    },
+    {
+      "source": "{0}{1}\nРодитель: {2}",
+      "value": "{0}{1} Ouder: {2}"
+    },
+    {
+      "source": "{0}{1}. Ctrl+Z — отменить.",
+      "value": "{0}{1}. Ctrl+Z  ·  annuleren."
+    },
+    {
+      "source": "{0}ЛКМ: править · Ctrl + клик: несколько костей · ПКМ + WASD: полёт · Q/E: высота · Shift: быстрее · F: весь персонаж",
+      "value": "{0}LKM: regeren · Ctrl + klik: enkele botten · PCM + WASD: vliegen · Q/E: hoogte · Shift: sneller · F: heel personage"
+    },
+    {
+      "source": "«Добавить и применить» назначает действия персонажу. Для ручных ключей сохрани черновик или экспортируй клип. Затем нажми «Сохранить сцену».",
+      "value": "“Voeg en toepassen” geeft de acties aan aan het personage. Voor handmatige sleutels bewaar de schets of uitvoer de video. Klik dan op “Serve scene”."
+    },
+    {
+      "source": "» изменён. Сначала нажми «Привязать тело к новым суставам» или верни T-позу Avatar.",
+      "value": "Eerst klik op 'Bind het lichaam aan de nieuwe gewrichten' of terug in de Avatar-T-positie."
+    },
+    {
+      "source": "» неполная привязка. Проверь кости и bind pose.",
+      "value": "De band is niet volledig, check de botten en bind de pose."
+    },
+    {
+      "source": "» перенесены на кадр ",
+      "value": "⁇  Verplaatst naar het beeld "
+    },
+    {
+      "source": "»). Уточни суставы или отмени подгонку. Черновик сохранён.",
+      "value": "Verhelder de gewrichten of verhelder de verheldering."
+    },
+    {
+      "source": "». Generic-клип должен соответствовать иерархии персонажа.",
+      "value": "⁇. De generic clip moet overeenkomen met de hierarchie van het personage."
+    },
+    {
+      "source": "АНИМАЦИИ ПО КЛАВИШАМ",
+      "value": "GELDEN VAN KLAVEN"
+    },
+    {
+      "source": "АНИМАЦИЯ",
+      "value": "ANIMATIE"
+    },
+    {
+      "source": "Авто",
+      "value": "Auto"
+    },
+    {
+      "source": "Авто по форме меша",
+      "value": "Autos in de vorm belemmeren"
+    },
+    {
+      "source": "Автоключ выбранных костей",
+      "value": "Auto-sleutel voor geselecteerde botten"
+    },
+    {
+      "source": "Активные мышцы",
+      "value": "Actieve spieren"
+    },
+    {
+      "source": "Амплитуда",
+      "value": "Amplitude"
+    },
+    {
+      "source": "Английский (Великобритания)",
+      "value": "Engels (Verkant-Brittannië)"
+    },
+    {
+      "source": "Английский (США)",
+      "value": "Engels (Verenigde Staten)"
+    },
+    {
+      "source": "Анимации FBX / AnimationClip",
+      "value": "Animaties van FBX / AnimationClip"
+    },
+    {
+      "source": "БАЗОВОЕ  /  ",
+      "value": "De basis van het verhaal  "
+    },
+    {
+      "source": "Базовое действие должно анимировать всё тело. Перенеси ожидание на первое место.",
+      "value": "De basis moet het hele lichaam animeren."
+    },
+    {
+      "source": "Базовое ожидание",
+      "value": "Basisverwachting"
+    },
+    {
+      "source": "Бег",
+      "value": "Rennen"
+    },
+    {
+      "source": "Без имени",
+      "value": "Naamloos"
+    },
+    {
+      "source": "Без клавиши",
+      "value": "Niet toegewezen"
+    },
+    {
+      "source": "Без скелета",
+      "value": "Geen skelet"
+    },
+    {
+      "source": "Без скелета • доступны движения целиком",
+      "value": "Zonder skelet • volop beweging"
+    },
+    {
+      "source": "Библиотека",
+      "value": "Bibliotheek"
+    },
+    {
+      "source": "Библиотека Humanoid-клипов Manny отсутствует в Project.",
+      "value": "De bibliotheek van Manny's Humanoid-clips is niet in Project."
+    },
+    {
+      "source": "Библиотека клипов",
+      "value": "Clipbibliotheek"
+    },
+    {
+      "source": "Библиотека создана. Выбери персонажа и настрой действия.",
+      "value": "Kies een personage en houding."
+    },
+    {
+      "source": "Библиотека сохранена. После изменения настроек повторно примени набор.",
+      "value": "De bibliotheek is bewaard."
+    },
+    {
+      "source": "Библиотека, папка, .anim или FBX из Project.",
+      "value": "Bibliotheek, map,.anim of FBX van Project."
+    },
+    {
+      "source": "Ближний бой",
+      "value": "Een nabijgelegen gevecht."
+    },
+    {
+      "source": "Боевые действия",
+      "value": "Gevechten"
+    },
+    {
+      "source": "Быстрая камера",
+      "value": "Een snelle camera."
+    },
+    {
+      "source": "Быстрый старт",
+      "value": "Snel aan de slag"
+    },
+    {
+      "source": "В Avatar отсутствует кость: ",
+      "value": "Er is geen bot in Avatar: "
+    },
+    {
+      "source": "В Avatar отсутствует кость: {0}",
+      "value": "Avatar heeft geen bot: {0}"
+    },
+    {
+      "source": "В Avatar персонажа не назначены кости пальцев этой руки. Клип сохранён, но для сгибания пальцев сначала привяжи их к модели и обнови Avatar.",
+      "value": "In Avatar is de vingerafdrukken van deze hand niet aangegeven, de video is bewaard gebleven, maar als je je vingers wilt buigen, moet je ze eerst aan het model koppelen en de Avatar updaten."
+    },
+    {
+      "source": "В выбранном состоянии нет правок для переноса.",
+      "value": "De geselecteerde toestand heeft geen wijzigingen om te kopiëren."
+    },
+    {
+      "source": "В запущенной сцене нет персонажа с профилем живой позы.",
+      "value": "In de actieve scène heeft geen personage een live-poseprofiel."
+    },
+    {
+      "source": "В источнике нет клипов. Для FBX проверь Import Animation.",
+      "value": "Er zijn geen clips in de bron."
+    },
+    {
+      "source": "В исходных весах есть неверные значения. Выбери расчёт новых весов.",
+      "value": "De oorspronkelijke weegschaal heeft een verkeerde waarde."
+    },
+    {
+      "source": "В режиме «Перемещение» тяни кисть или стрелку оси. Плечо и локоть последуют за кистью. Для правки одного сустава используй «Только выбранная кость».",
+      "value": "Sleep in de verplaatsmodus aan de hand of een aspijl. Schouder en elleboog volgen de hand. Kies Alleen het geselecteerde bot voor één gewricht."
+    },
+    {
+      "source": "В состояние",
+      "value": "Doeltoestand"
+    },
+    {
+      "source": "В списке нет Generic/Legacy FBX. Отдельному .anim без Humanoid нужен исходный FBX со скелетом.",
+      "value": "Er is geen Generic/Legacy FBX op de lijst. Een afzonderlijke.anim zonder Humanoid heeft een originele FBX met een skelet nodig."
+    },
+    {
+      "source": "В сцене демо отсутствует персонаж.",
+      "value": "Er is geen karakter in de demo."
+    },
+    {
+      "source": "В физическом риге отсутствуют сегменты или коллайдеры.",
+      "value": "In een fysieke rig zijn er geen segmenten of colliders."
+    },
+    {
+      "source": "В шаблоне отсутствует или повторяется кость ",
+      "value": "Gebrek aan of herhaling van botten in het sjabloon "
+    },
+    {
+      "source": "В шаблоне отсутствует или повторяется кость {0}",
+      "value": "{0} is ontbreken of herhaald in het sjabloon"
+    },
+    {
+      "source": "В шаблоне перепутаны стороны. Открой его в Мастерской и нажми «Исправить стороны Humanoid».",
+      "value": "De zijkanten zijn verwarrend. Maak het open in de workshop en klik op “Rectify the Humanid”."
+    },
+    {
+      "source": "В эталоне нет костей UE5: ",
+      "value": "Er zijn geen UE5 botten in de referentie: "
+    },
+    {
+      "source": "В эталоне нет костей UE5: {0}. Выбери FBX Manny/Quinn с полным скелетом, не UE4 Mannequin.",
+      "value": "Er zijn geen botten van UE5:{0}."
+    },
+    {
+      "source": "В эталоне нужен один скелет UE5 с иерархией root → pelvis.",
+      "value": "In de referentie is één UE5-skelet nodig met de hierarchie root → pelvis."
+    },
+    {
+      "source": "В эталоне ожидается иерархия root → pelvis.",
+      "value": "In de referentie wordt de hierarchie root → pelvis verwacht."
+    },
+    {
+      "source": "В эталоне повторяются имена объектов. Используй FBX одного персонажа с уникальными именами.",
+      "value": "Gebruik de FBX van één personage met unieke namen."
+    },
+    {
+      "source": "В этом движении нет кривых выбранной части тела. Выбери скелетное движение или «Всё тело».",
+      "value": "In deze beweging zijn er geen krommen van een bepaald deel van het lichaam."
+    },
+    {
+      "source": "ВТОРИЧНОЕ ДВИЖЕНИЕ",
+      "value": "DEUTERDEMEN DIE VAN DEUTERDEMEN"
+    },
+    {
+      "source": "ВЫБРАНО: ",
+      "value": "GESELGEN: "
+    },
+    {
+      "source": "ВЫБРАНО: {0}",
+      "value": "GESELGEN: {0}"
+    },
+    {
+      "source": "Вернуть Animator",
+      "value": "Animator teruggeven"
+    },
+    {
+      "source": "Вернуть T-позу Avatar",
+      "value": "Avatar terugzetten"
+    },
+    {
+      "source": "Вернуть T-позу Avatar и вид спереди",
+      "value": "Terug naar de Avatar-T-positie en het gezicht van voren."
+    },
+    {
+      "source": "Вернуть исходную позу",
+      "value": "De oorspronkelijke houding terugbrengen"
+    },
+    {
+      "source": "Вернуть исходный меш",
+      "value": "Het oorspronkelijke pakje terugbrengen"
+    },
+    {
+      "source": "Вернуть сохранённое",
+      "value": "Opgeslagen pose laden"
+    },
+    {
+      "source": "Вернуть суставы",
+      "value": "De gewrichten terugbrengen"
+    },
+    {
+      "source": "Вернуть управление игре",
+      "value": "Spelbesturing hervatten"
+    },
+    {
+      "source": "Верх груди",
+      "value": "De bovenste borst"
+    },
+    {
+      "source": "Верх тела",
+      "value": "Bovenlichaam"
+    },
+    {
+      "source": "Вершин: ",
+      "value": "Toppen: "
+    },
+    {
+      "source": "Вершин: {0} · влияний до {1}\nБез весов: {2} · неверных значений: {3} · не нормализовано: {4}",
+      "value": "Oppervlakken: {0} · invloed tot {1} Zonder gewicht: {2} · verkeerde waarden: {3} · niet gereguleerd: {4}"
+    },
+    {
+      "source": "Вес",
+      "value": "Gewicht"
+    },
+    {
+      "source": "Вес поворота",
+      "value": "Gewicht van de draai"
+    },
+    {
+      "source": "Вес позиции",
+      "value": "Gewicht van de positie"
+    },
+    {
+      "source": "Вес таза",
+      "value": "Gewicht van de bek"
+    },
+    {
+      "source": "Вес физики",
+      "value": "Gewicht van de natuurkunde"
+    },
+    {
+      "source": "Веса и деформации",
+      "value": "Gewichten en vervorming"
+    },
+    {
+      "source": "Веса распределяются по цепочкам костей и сглаживаются по поверхности. Проверь плечи, таз, кисти и одежду в движении. Для независимого сгибания пальцев нужны кости пальцев и подходящий шаблон. Каждый запуск создаёт новую копию и файлы; исходный меш не меняется.",
+      "value": "Het gewicht wordt verdeeld over de bottenketens en wordt glijden op de oppervlakte. Controleer de schouders, de bekken, de broeken en de kleding in beweging. Voor een onafhankelijke vingersbuiging zijn vingersboten en een passend sjabloon nodig. Elke start creëert een nieuwe kopie en een nieuwe file; de originele zak verandert niet."
+    },
+    {
+      "source": "Взгляд, положение, вращение, следование",
+      "value": "Bekijk, positie, draaien, volgen"
+    },
+    {
+      "source": "Взять выделенную модель",
+      "value": "Het getekende model nemen"
+    },
+    {
+      "source": "Взять из Avatar",
+      "value": "Uit Avatar"
+    },
+    {
+      "source": "Взять назначения Avatar",
+      "value": "Avatar-afspraak maken"
+    },
+    {
+      "source": "Взять текущую позу за ноль",
+      "value": "De huidige houding voor nul nemen"
+    },
+    {
+      "source": "Вид",
+      "value": "Weergave"
+    },
+    {
+      "source": "Видимость",
+      "value": "Zichtbaarheid"
+    },
+    {
+      "source": "Включено",
+      "value": "Ingeschreven"
+    },
+    {
+      "source": "Включено: соседние дочерние суставы остаются на месте. Выключено: кость перемещает всю свою ветку.",
+      "value": "Ontschakeld: de naburige dochtergewrichten blijven staan."
+    },
+    {
+      "source": "Включи «Заменить контроллер», чтобы назначить новый набор. Исходный файл сохранится.",
+      "value": "Sluit de controller aan om een nieuwe set aan te wijzen."
+    },
+    {
+      "source": "Включи персонажа в Hierarchy перед редактированием.",
+      "value": "Voeg een personage in de hiërarchie voordat je het redigeert."
+    },
+    {
+      "source": "Включи персонажа в Hierarchy.",
+      "value": "Zet een personage in de Hierarchie."
+    },
+    {
+      "source": "Включить двуручный хват на персонаже",
+      "value": "Een tweehandshak op een personage aanzetten"
+    },
+    {
+      "source": "Влияние",
+      "value": "De invloed"
+    },
+    {
+      "source": "Влияние прицела",
+      "value": "De invloed van het doelwit"
+    },
+    {
+      "source": "Влияние физики",
+      "value": "De invloed van de natuurkunde"
+    },
+    {
+      "source": "Влияний на вершину",
+      "value": "De invloed op de top"
+    },
+    {
+      "source": "Во время подгонки изменился список костей меша. Отмени подгонку и назначь кости заново.",
+      "value": "De lijst van botten is veranderd tijdens de training."
+    },
+    {
+      "source": "Во все остальные",
+      "value": "Alle andere toestanden"
+    },
+    {
+      "source": "Возврат к базовому после одноразового действия",
+      "value": "Terugkeer naar het basisniveau na eenmalige actie"
+    },
+    {
+      "source": "Возврат после отдачи",
+      "value": "Teruggave na afgifte"
+    },
+    {
+      "source": "Возврат после удара, с",
+      "value": "De terugkeer na de slag, met"
+    },
+    {
+      "source": "Восстановить анимацию / подъём",
+      "value": "Animatie / opstijging herstellen"
+    },
+    {
+      "source": "Восстановление, с",
+      "value": "Herstel, met"
+    },
+    {
+      "source": "Вписать · F",
+      "value": "Alles in beeld · F"
+    },
+    {
+      "source": "Вращение",
+      "value": "Draaien"
+    },
+    {
+      "source": "Время",
+      "value": "Tijd"
+    },
+    {
+      "source": "Время клипа",
+      "value": "Tijd van de video"
+    },
+    {
+      "source": "Время, с",
+      "value": "Tijd, met"
+    },
+    {
+      "source": "Время, сек.",
+      "value": "Tijd, sec."
+    },
+    {
+      "source": "Все изменённые точки",
+      "value": "Alle bewerkte punten"
+    },
+    {
+      "source": "Все обязательные роли назначены. Проверь расположение суставов на модели.",
+      "value": "Alle verplichte rollen zijn gepland."
+    },
+    {
+      "source": "Все пальцы (30 костей)",
+      "value": "Alle vingers (30 botten)"
+    },
+    {
+      "source": "Все суставы CharacterAnimationRig должны находиться внутри выбранного персонажа.",
+      "value": "Alle gewrichten van CharacterAnimationRig moeten zich in het personage bevinden."
+    },
+    {
+      "source": "Все части — весь клип",
+      "value": "Alle delen  ·  het hele filmpje"
+    },
+    {
+      "source": "Все части — текущий кадр",
+      "value": "Alle delen  ·  het huidige beeld"
+    },
+    {
+      "source": "Всё тело",
+      "value": "Hele lichaam"
+    },
+    {
+      "source": "Выбери .anim или FBX в Project.",
+      "value": "Kies.anim of FBX in Project."
+    },
+    {
+      "source": "Выбери FBX, prefab или Mesh из Project.",
+      "value": "Kies een FBX, prefab of Mesh van Project."
+    },
+    {
+      "source": "Выбери Humanoid-персонажа в сцене.",
+      "value": "Kies een Humanoid-persoon in de scène."
+    },
+    {
+      "source": "Выбери Manny и новый меш.",
+      "value": "Kies Manny en een nieuwe zak."
+    },
+    {
+      "source": "Выбери Mesh, FBX, prefab или объект модели из Hierarchy.",
+      "value": "Kies een Mesh, FBX, prefab of object model uit Hierarchy."
+    },
+    {
+      "source": "Выбери SkinnedMeshRenderer.",
+      "value": "Kies een SkinnedMeshRenderer."
+    },
+    {
+      "source": "Выбери библиотеку действия перед сохранением.",
+      "value": "Selecteer een actiebibliotheek voor het opslaan."
+    },
+    {
+      "source": "Выбери библиотеку для сохранения правки.",
+      "value": "Kies een bibliotheek om de correctie te bewaren."
+    },
+    {
+      "source": "Выбери библиотеку или создай новую.",
+      "value": "Kies een bibliotheek of maak een nieuwe."
+    },
+    {
+      "source": "Выбери библиотеку.",
+      "value": "Kies een bibliotheek."
+    },
+    {
+      "source": "Выбери готовый AnimationClip.",
+      "value": "Kies de AnimationClip die klaar is."
+    },
+    {
+      "source": "Выбери действие в библиотеке.",
+      "value": "Kies een actie in de bibliotheek."
+    },
+    {
+      "source": "Выбери добавленную анимацию из библиотеки или перетащи .anim / FBX из Project. Управление находится прямо под персонажем. Предпросмотр работает вне Play и одновременно виден в Scene.",
+      "value": "Selecteer de toegevoegde animatie uit de bibliotheek of sleep.anim / FBX uit Project. Het beheer zit direct onder het personage. De voorskou werkt buiten Play en is tegelijkertijd te zien in Scene."
+    },
+    {
+      "source": "Выбери другую библиотеку назначения или оставь поле пустым.",
+      "value": "Kies een andere bibliotheek of laat het veld leeg."
+    },
+    {
+      "source": "Выбери или создай ручной скелет.",
+      "value": "Kies of maak een handskelet."
+    },
+    {
+      "source": "Выбери корень своего 3D-персонажа. Подойдут объект сцены, prefab или FBX из Project.",
+      "value": "Kies de wortel van je 3D-persoonlijkheid."
+    },
+    {
+      "source": "Выбери корень скелета или prefab с костями.",
+      "value": "Kies een wortel van een skelet of een prefab met botten."
+    },
+    {
+      "source": "Выбери корневой объект только персонажа — без пола, камеры и окружения.",
+      "value": "Kies alleen een personage zonder geslacht, camera en omgeving."
+    },
+    {
+      "source": "Выбери кость волос, ремня или рюкзака в списке сверху и добавь пружину. Нужны отдельные кости с весами либо прикреплённые предметы. Задай направление кончика, жёсткость, затухание и предел угла.",
+      "value": "Selecteer een haarbeen, een band of een rugzak uit de lijst hierboven en voeg een spring toe."
+    },
+    {
+      "source": "Выбери кость голубой точкой или списком сверху, затем добавь ограничение. Углы задаются относительно сохранённой опорной позы. Ограничения могут уменьшать точность попадания в IK-цель.",
+      "value": "Selecteer een bot met een blauw punt of een lijst bovenop, voeg dan een beperking toe."
+    },
+    {
+      "source": "Выбери кость и настрой её влияние на поверхность тела.",
+      "value": "Kies een bot en pas de invloed op de mesh aan."
+    },
+    {
+      "source": "Выбери кость или контрол текущего инструмента.",
+      "value": "Kies een bot of een controleur van het huidige instrument."
+    },
+    {
+      "source": "Выбери кость с дочерним суставом.",
+      "value": "Kies een been met een dochterbeen."
+    },
+    {
+      "source": "Выбери кость точкой в 3D или списком сверху.",
+      "value": "Selecteer een bot met een 3D-punt of een toplijst."
+    },
+    {
+      "source": "Выбери кость этого персонажа.",
+      "value": "Kies het bot van dit personage."
+    },
+    {
+      "source": "Выбери кость.",
+      "value": "Kies een bot."
+    },
+    {
+      "source": "Выбери меш отдельным объектом.",
+      "value": "Selecteer een zak met een apart object."
+    },
+    {
+      "source": "Выбери меш персонажа.",
+      "value": "Kies een personagebag."
+    },
+    {
+      "source": "Выбери модель в сцене или prefab/FBX в Project.",
+      "value": "Kies een model in de scene of een prefab/FBX in Project."
+    },
+    {
+      "source": "Выбери непустой AnimationClip.",
+      "value": "Kies de AnimationClip die niet leeg is."
+    },
+    {
+      "source": "Выбери непустой профиль.",
+      "value": "Kies een niet leeg profiel."
+    },
+    {
+      "source": "Выбери оружие с коллайдерами рукоятки.",
+      "value": "Kies een wapen met handgrepen."
+    },
+    {
+      "source": "Выбери папку в Project или перетащи её в источник.",
+      "value": "Selecteer de map in Project of sleep het naar de bron."
+    },
+    {
+      "source": "Выбери папку из Project.",
+      "value": "Haal een folder uit Project."
+    },
+    {
+      "source": "Выбери персонажа в обычной сцене.",
+      "value": "Kies een personage in een gewone scène."
+    },
+    {
+      "source": "Выбери персонажа в обычной сцене. Если есть Animator — выбери объект с ним.",
+      "value": "Kies een personage in een gewone scène. Als er een Animator is, kies een object met hem."
+    },
+    {
+      "source": "Выбери персонажа в сцене.",
+      "value": "Kies een personage in de scène."
+    },
+    {
+      "source": "Выбери персонажа и библиотеку.",
+      "value": "Kies een personage en een bibliotheek."
+    },
+    {
+      "source": "Выбери прикреплённый к правой кисти экземпляр предмета и создай точки хвата.",
+      "value": "Kies een exemplaar van het voorwerp aan de rechterborsel vast en maak een grippunt."
+    },
+    {
+      "source": "Выбери сегмент: коллайдер и сустав доступны ниже. Зелёные каркасы тел видны в Scene. Проверка падения и ударов — в Play.",
+      "value": "Selecteer een segment: de collage en het gewricht zijn hieronder beschikbaar. De groene lijken zijn te zien in Scene."
+    },
+    {
+      "source": "Выбери скелет из Hierarchy или Project, либо нажми «Выбрать Manny».",
+      "value": "Kies een schakel uit Hierarchy of Project, of klik op “Kies Manny”."
+    },
+    {
+      "source": "Выбери состояние и потяни кость в 3D. Чтобы кисти оставались на оружии, правь точки хвата. Для свободной правки руки отключи удержание.",
+      "value": "Kies een toestand en sleep een bot in 3D. Bewerk de greeppunten om de handen op het wapen te houden. Zet de vergrendeling uit om een arm vrij te bewerken."
+    },
+    {
+      "source": "Выбери сустав вместо LastBone.",
+      "value": "Kies een gewricht in plaats van LastBone."
+    },
+    {
+      "source": "Выбери сустав внутри ручного скелета.",
+      "value": "Haal een gewricht in het skelet van je hand."
+    },
+    {
+      "source": "Выбери сустав и щёлкни по поверхности тела в 3D. Точки зелёные. После разметки нажми «Подогнать». Дочерние суставы без отметки сохранят своё положение.",
+      "value": "Selecteer een gewricht en klik op het lichaamsoppervlak in 3D. De punten zijn groen."
+    },
+    {
+      "source": "Выбери хотя бы одну кость.",
+      "value": "Kies tenminste één bot."
+    },
+    {
+      "source": "Выбери черновик.",
+      "value": "Kies een tekening."
+    },
+    {
+      "source": "Выбери экземпляр оружия в сцене, прикреплённый к правой кисти.",
+      "value": "Kies een exemplaar van het wapen in de scène die aan de rechterborsel is bevestigd."
+    },
+    {
+      "source": "Выбери эталонный FBX Manny или Quinn с полным скелетом.",
+      "value": "Kies een standaard FBX Manny of Quinn met een volledig skelet."
+    },
+    {
+      "source": "Выбор области и скорости меняет только предпросмотр. Исходный клип, библиотека и контроллер остаются сохранёнными в прежнем виде.",
+      "value": "De keuze van het gebied en de snelheid verandert alleen de preview. De oorspronkelijke video, de bibliotheek en de controller blijven in de oude vorm."
+    },
+    {
+      "source": "Выбран исходный скелет модели. Его перемещение изменяет исходную позу. Для независимой подгонки создай отдельный черновик.",
+      "value": "Je hebt het originele skelet van het model gekozen. Het verplaatsen verandert de originele houding."
+    },
+    {
+      "source": "Выбрана: ",
+      "value": "Geselecteerd: "
+    },
+    {
+      "source": "Выбранная кость должна находиться внутри корня ручного скелета.",
+      "value": "Het gewenste bot moet in de wortel van het handskelet liggen."
+    },
+    {
+      "source": "Выбрать Manny",
+      "value": "Kies Manny."
+    },
+    {
+      "source": "Выбрать библиотеку…",
+      "value": "Bibliotheek kiezen…"
+    },
+    {
+      "source": "Выбрать добавленную анимацию…",
+      "value": "Om een animatie te selecteren..."
+    },
+    {
+      "source": "Выбрать дорожку. Delete — ключи дорожки в кадре, Shift+Delete — ключи всех частей в кадре.",
+      "value": "Selecteer het pad. Delete  ·  keys van het pad in het frame, Shift+Delete  ·  keys van alle delen in het frame."
+    },
+    {
+      "source": "Выбрать клип для этого персонажа",
+      "value": "Selecteer een clip voor dit personage"
+    },
+    {
+      "source": "Выбрать модель…",
+      "value": "Model kiezen…"
+    },
+    {
+      "source": "Выбрать совместимые",
+      "value": "Selecteren van compatibel"
+    },
+    {
+      "source": "Выбрать таз",
+      "value": "De koorts kiezen"
+    },
+    {
+      "source": "Выделено костей: ",
+      "value": "Besten zijn uitgetrokken: "
+    },
+    {
+      "source": "Выделено костей: {0}\nАктивная: ",
+      "value": "Gesplitst beenderen: {0} Actief: "
+    },
+    {
+      "source": "Выделено: ",
+      "value": "Geïntegreerd: "
+    },
+    {
+      "source": "Выделено: {0}",
+      "value": "Geselecteerd: {0}"
+    },
+    {
+      "source": "Выйди из Play для предпросмотра в редакторе.",
+      "value": "Kom uit Play voor een preview bij de editor."
+    },
+    {
+      "source": "Выйди из Play для предпросмотра. В Play используй кнопки переключения действий.",
+      "value": "Ga uit Play om het te bekijken. Gebruik de actie-uitwisselingsknoppen in Play."
+    },
+    {
+      "source": "Выйди из Play перед выбором модели для редактирования.",
+      "value": "Verwijder Play voordat je het model kiest om te bewerken."
+    },
+    {
+      "source": "Выйди из Play перед изменением библиотеки.",
+      "value": "Verwijder Play voordat je de bibliotheek verandert."
+    },
+    {
+      "source": "Выйди из Play перед редактированием.",
+      "value": "Verwijder Play voordat je het redigeert."
+    },
+    {
+      "source": "Выйди из Play перед сохранением привязок.",
+      "value": "Verwijder Play voordat je de banden bewaart."
+    },
+    {
+      "source": "Выйди из Play.",
+      "value": "Ga uit Play."
+    },
+    {
+      "source": "Высота плеч / рост",
+      "value": "Schouderhoogte / hoogte"
+    },
+    {
+      "source": "Высота таза / рост",
+      "value": "Beekhoogte / lengte"
+    },
+    {
+      "source": "Выставлено суставов: ",
+      "value": "De gewrichten zijn: "
+    },
+    {
+      "source": "Выставлено суставов: {0}. Проверь сбоку и вручную уточни глубину.",
+      "value": "{0}, check de zijkant en handmatig de diepte."
+    },
+    {
+      "source": "Выстрел / отдача",
+      "value": "Schot / aflevering"
+    },
+    {
+      "source": "ГОТОВЫЕ КЛИПЫ В 3D",
+      "value": "Klaar gemaakt in 3D"
+    },
+    {
+      "source": "Габариты не похожи на стоящего человека в T/A-позе. Проверь ориентацию и выбери только модель без окружения.",
+      "value": "Je moet je oriëntatie controleren en alleen een model kiezen zonder omgeving."
+    },
+    {
+      "source": "Глубина по центру тела",
+      "value": "Diepte in het midden van het lichaam"
+    },
+    {
+      "source": "Голова",
+      "value": "Hoofd"
+    },
+    {
+      "source": "Голова / шея",
+      "value": "Hoofd en nek"
+    },
+    {
+      "source": "Голова и шея",
+      "value": "Hoofd en nek"
+    },
+    {
+      "source": "Готово. Ctrl + клик — несколько костей. ПКМ + WASD — камера. Ctrl + Z — отмена.",
+      "value": "Gereed. Ctrl-klik om meerdere botten te selecteren. Rechtermuisknop + WASD verplaatst de camera. Ctrl+Z maakt ongedaan."
+    },
+    {
+      "source": "Готово: создан скелет, веса, Humanoid Avatar и prefab. В Studio создай библиотеку и примени набор. Для анимации отдельных частей выбери «Часть тела». Ctrl+Z отменяет создание в сцене; файлы сохраняются.",
+      "value": "Klaar: skelet, gewicht, Humanoid Avatar en prefab gemaakt. In Studio maak een bibliotheek en gebruik een set. Om afzonderlijke delen te animeren, kies “Deel van het lichaam”. Ctrl+Z laat het in de scène uitmaken; de bestanden worden bewaard."
+    },
+    {
+      "source": "Готовые персонажи/Manny · родной скелет",
+      "value": "Kant-en-klare personages/Manny · origineel skelet"
+    },
+    {
+      "source": "Готовый prefab",
+      "value": "Klaar prefab"
+    },
+    {
+      "source": "Готовый клип",
+      "value": "Klaar gemaakt"
+    },
+    {
+      "source": "Готовый персонаж сохранён: ",
+      "value": "Het personage is bewaard: "
+    },
+    {
+      "source": "Готовый персонаж сохранён: {0}. Для новых сцен добавляй эту копию.",
+      "value": "Het personage is klaar: {0}. Voeg deze kopie toe voor nieuwe scènes."
+    },
+    {
+      "source": "Граната",
+      "value": "Granaat"
+    },
+    {
+      "source": "Граната и ближний бой запускают назначенные анимации. Создание снаряда, урона и проверка доступности укрытия подключаются игровым контроллером. Подгонка пальцев — геометрическая начальная поза по коллайдерам; точность зависит от осей костей и формы рукоятки.",
+      "value": "De grenaten en de nabijgelegen gevechten starten de aangewezen animaties. Het maken van de schot, de schade en het controleren van de toegankelijkheid van de schuilplaats worden aangesloten door de game controller."
+    },
+    {
+      "source": "Грудь",
+      "value": "De borst"
+    },
+    {
+      "source": "Гуманоид готов к клипам Humanoid.",
+      "value": "Humanoid is klaar voor Humanoid clips."
+    },
+    {
+      "source": "ДВУРУЧНЫЙ ХВАТ • HUMANOID IK",
+      "value": "HUMANOID IK • HUMANOID IK"
+    },
+    {
+      "source": "ДОРОЖКИ ЧАСТЕЙ ТЕЛА · ПКМ по ключу",
+      "value": "LICHAAMSSPOREN · Klik met rechts op een keyframe"
+    },
+    {
+      "source": "Двигай и вращай суставы внутри модели. Привязка компенсируется во время правки: поверхность, веса и blend shapes сохраняются. Начать можно кнопкой или первым перемещением кости.",
+      "value": "Beweeg en draai de gewrichten binnen het model. De binding wordt gecompenseerd tijdens het richten: het oppervlak, het gewicht en de blend vormen blijven."
+    },
+    {
+      "source": "Двигай цели кистей, стоп и таза. Записывай результат в анимацию.",
+      "value": "Verplaats de doelen voor handen, voeten en bekken. Leg de resulterende pose vast."
+    },
+    {
+      "source": "Движение взгляда",
+      "value": "Bekijkbeweging"
+    },
+    {
+      "source": "Движение целиком. Координаты запоминаются при экспорте; после переноса модели примени набор заново.",
+      "value": "De coördinaten worden bij het exporteren onthouden; na het verplaatsen van het model opnieuw het set toepassen."
+    },
+    {
+      "source": "Двуручный IK доступен для Humanoid Avatar.",
+      "value": "De tweekleurige IK is beschikbaar voor Humanoid Avatar."
+    },
+    {
+      "source": "Действие",
+      "value": "De actie"
+    },
+    {
+      "source": "Действие ближнего боя",
+      "value": "De actie van de nabijgelegen strijd"
+    },
+    {
+      "source": "Действие гранаты",
+      "value": "Handelen van de granaat"
+    },
+    {
+      "source": "Действие тела",
+      "value": "Het lichaam"
+    },
+    {
+      "source": "Демо ходьбы",
+      "value": "Demo van het lopen"
+    },
+    {
+      "source": "Демо-персонаж",
+      "value": "Demo personage"
+    },
+    {
+      "source": "Деталь",
+      "value": "De details"
+    },
+    {
+      "source": "Длительность",
+      "value": "Duurzaamheid"
+    },
+    {
+      "source": "Длительность, с",
+      "value": "Duur, c"
+    },
+    {
+      "source": "Длительность, сек.",
+      "value": "Duur (s)"
+    },
+    {
+      "source": "Для UE5 добавь эталонный FBX Manny/Quinn в поле «Эталон UE5». Он не входит в пакет.",
+      "value": "Voor UE5 voeg de referentiebank FBX Manny/Quinn toe in het veld “Ethalon UE5”. Het komt niet in het pakket."
+    },
+    {
+      "source": "Для быстрого выбора нужен Humanoid Avatar. Иначе выбери кость вручную.",
+      "value": "Als je een snelle keuze wilt maken, moet je een Humanoid Avatar gebruiken."
+    },
+    {
+      "source": "Для добавления действий нужен обычный Animator Controller из Project. Клипы можно сохранить в библиотеку отдельно.",
+      "value": "Om actie toe te voegen, heb je een gewone Animator Controller nodig uit Project."
+    },
+    {
+      "source": "Для живой правки костей и хвата открой этот раздел в Play Mode.",
+      "value": "Open dit gedeelte in Play Mode om botten en grepen live te bewerken."
+    },
+    {
+      "source": "Для изменения иерархии используй отдельный черновик или распакуй экземпляр prefab в Unity.",
+      "value": "Gebruik een afzonderlijk schetsje om de hiërarchie te wijzigen of maak een prefab in Unity open."
+    },
+    {
+      "source": "Для исправления нужны уникальные имена костей и объектов внутри персонажа.",
+      "value": "Het is nodig om de unieke namen van de botten en objecten in het personage te corrigeren."
+    },
+    {
+      "source": "Для начальной автопривязки используй модель до 1 000 000 вершин.",
+      "value": "Gebruik een model tot 1.000.000 toppen voor de startband."
+    },
+    {
+      "source": "Для переноса на Humanoid не найдена кость ",
+      "value": "Geen bot gevonden voor de Humanoid. "
+    },
+    {
+      "source": "Для переноса на Humanoid не найдена кость {0}. Если это только руки FPS, нужен полный исходный скелет или вручную настроенный Avatar.",
+      "value": "{0} is niet gevonden om naar de Humanoid te verplaatsen. Als het alleen FPS-handen zijn, dan is het nodig om een volledig originele skelet of een handmatig aangepaste Avatar te gebruiken."
+    },
+    {
+      "source": "Для преобразования выбери FBX. Отдельный .anim не содержит скелет для создания Avatar.",
+      "value": "Kies FBX om te omvormen. Een aparte.anim bevat geen skelet om Avatar te maken."
+    },
+    {
+      "source": "Для редактирования выйди из Play. Для проверки готовых действий используй Animation Studio.",
+      "value": "Als je het wilt bewerken, ga uit Play."
+    },
+    {
+      "source": "Для ручной подгонки создай шаблон без меша в Мастерской, совмести его с моделью в Scene, настрой суставы и выбери этот объект здесь. Положение и масштаб шаблона используются при привязке. Без шаблона скелет строится автоматически.",
+      "value": "Maak een template zonder onderbreking in de Workshop, combineer het met een model in Scene, instel je gewrichten en kies dit object hier."
+    },
+    {
+      "source": "Для сохранения выбери отдельный скелет без меша.",
+      "value": "Voor het behoud van het skelet kies een aparte, ongehinderd skelet."
+    },
+    {
+      "source": "Для физического шаблона нужны таз, грудь, голова и полные цепочки рук/ног.",
+      "value": "Voor een fysiek patroon heb je je bek, je borst, je hoofd en je handen nodig."
+    },
+    {
+      "source": "Для экспорта скелета нужен привязанный SkinnedMeshRenderer.",
+      "value": "Om het skelet te exporteren, heb je een gebonden SkinnedMeshRenderer nodig."
+    },
+    {
+      "source": "Для этого движения нужен Humanoid Avatar или CharacterAnimationRig с назначенными руками и ногами. Можно создать шарнирного демо-персонажа.",
+      "value": "Je hebt een Humanoid Avatar of een CharacterAnimationRig nodig met de handen en voeten die je nodig hebt."
+    },
+    {
+      "source": "Добавить FBX или AnimationClip",
+      "value": "Voeg FBX of AnimationClip toe"
+    },
+    {
+      "source": "Добавить Manny с родным скелетом",
+      "value": "Voeg Manny toe met zijn eigen skelet."
+    },
+    {
+      "source": "Добавить авторскую анимацию",
+      "value": "Auteursanimatie toevoegen"
+    },
+    {
+      "source": "Добавить в библиотеку",
+      "value": "Bijgevoegd in de bibliotheek"
+    },
+    {
+      "source": "Добавить в сцену",
+      "value": "Toevoegen aan scène"
+    },
+    {
+      "source": "Добавить вторичное движение",
+      "value": "Een tweede beweging toevoegen"
+    },
+    {
+      "source": "Добавить действия",
+      "value": "Acties toevoegen"
+    },
+    {
+      "source": "Добавить действия в контроллер",
+      "value": "Acties toevoegen aan de controller"
+    },
+    {
+      "source": "Добавить драйвер формы",
+      "value": "Voeg een formulierdrive aan"
+    },
+    {
+      "source": "Добавить и применить",
+      "value": "Toevoegen en toepassen"
+    },
+    {
+      "source": "Добавить клипы из FBX / файла",
+      "value": "Voeg clips bij uit FBX / bestand"
+    },
+    {
+      "source": "Добавить коррекцию формы",
+      "value": "Voeg een formuliercorrectie toe"
+    },
+    {
+      "source": "Добавить кость к выбранной",
+      "value": "Een botje toevoegen"
+    },
+    {
+      "source": "Добавить модель в сцену",
+      "value": "Een model toevoegen aan de scène"
+    },
+    {
+      "source": "Добавить модель для ручной привязки",
+      "value": "Voeg een model toe voor de handband."
+    },
+    {
+      "source": "Добавить модель из Project в сцену",
+      "value": "Project-model toevoegen aan de scène"
+    },
+    {
+      "source": "Добавить модуль шутера",
+      "value": "Schuttermodule toevoegen"
+    },
+    {
+      "source": "Добавить ограничение",
+      "value": "Beperking toevoegen"
+    },
+    {
+      "source": "Добавить ограничение выбранной кости",
+      "value": "Een beperking van het geselecteerde bot toevoegen"
+    },
+    {
+      "source": "Добавить ожидание для пустой библиотеки",
+      "value": "Een wachtwoord toevoegen voor een lege bibliotheek"
+    },
+    {
+      "source": "Добавить пружину выбранной кости",
+      "value": "Het selecteerde bot aan een spring toevoegen"
+    },
+    {
+      "source": "Добавить ручную кость",
+      "value": "Handbeen toevoegen"
+    },
+    {
+      "source": "Добавить скелет",
+      "value": "Sketel toevoegen"
+    },
+    {
+      "source": "Добавить скелет автоматически",
+      "value": "Het skelet automatisch toevoegen"
+    },
+    {
+      "source": "Добавить…",
+      "value": "Toevoegen…"
+    },
+    {
+      "source": "Добавлено клипов: ",
+      "value": "De clips zijn toegevoegd: "
+    },
+    {
+      "source": "Добавлено клипов: {0}{1}",
+      "value": "Gevoegde clips: {0}{1}"
+    },
+    {
+      "source": "Добавляй сторонние анимации и просматривай их на персонаже.",
+      "value": "Importeer externe animaties en bekijk ze op je personage."
+    },
+    {
+      "source": "Добавь клип Generic или Humanoid (не Legacy).",
+      "value": "Voeg een Generic of Humanoid (niet Legacy) clip toe."
+    },
+    {
+      "source": "Добавь скелет в сцену: объект из Project пока нельзя двигать и назначать.",
+      "value": "Voeg het skelet aan het toneel toe: het object van Project mag nog niet bewegen of worden aangeduid."
+    },
+    {
+      "source": "Добавь хотя бы одно действие в библиотеку.",
+      "value": "Voeg er maar één actie bij."
+    },
+    {
+      "source": "Добавьте персонажа",
+      "value": "Voeg een personage toe"
+    },
+    {
+      "source": "Дополнительно: пальцы, глаза и челюсть",
+      "value": "Daarnaast: vingers, ogen en wang"
+    },
+    {
+      "source": "Доступно для персонажа: {0} из {1}. Отметь один или несколько клипов.",
+      "value": "Voor het personage: {0} van {1}. Merk één of meerdere clips."
+    },
+    {
+      "source": "Дочерние суставы на месте",
+      "value": "De dochter gewrichten op hun plaats"
+    },
+    {
+      "source": "Дыхание",
+      "value": "Ademen"
+    },
+    {
+      "source": "Если контроллер не содержит IK-слой, создаётся его копия. Система поддерживает Humanoid; точность ограничена длиной руки и качеством Avatar. Это хват, без прицеливания, отдачи и анимации пальцев.",
+      "value": "Als de controller geen IK-laag bevat, wordt een kopie gemaakt. Het systeem ondersteunt Humanoid; de nauwkeurigheid is beperkt door de lengte van de hand en de kwaliteit van de Avatar."
+    },
+    {
+      "source": "Если поле пустое, создаётся новая библиотека.",
+      "value": "Als het veld leeg is, ontstaat er een nieuwe bibliotheek."
+    },
+    {
+      "source": "ЖИВАЯ ПРАВКА С ОРУЖИЕМ",
+      "value": "WAPENPOSE LIVE BEWERKEN"
+    },
+    {
+      "source": "Жёсткость",
+      "value": "Hardheid"
+    },
+    {
+      "source": "Жёсткость мышц",
+      "value": "Spierkracht"
+    },
+    {
+      "source": "Загрузить профиль скелета",
+      "value": "Het schakelprofiel downloaden"
+    },
+    {
+      "source": "Закрепить в текущей точке мира",
+      "value": "Op het huidige punt van de wereld bevestigen"
+    },
+    {
+      "source": "Закрепление",
+      "value": "Versterking"
+    },
+    {
+      "source": "Заменить действие анимации",
+      "value": "Vervang de actie van de animatie"
+    },
+    {
+      "source": "Заменить действие и применить",
+      "value": "Vervang en toepassen van de actie"
+    },
+    {
+      "source": "Заменить клип анимации",
+      "value": "Vervang de animatie clip"
+    },
+    {
+      "source": "Заменить контроллер (старый файл сохранится)",
+      "value": "Vervang de controller (oude bestand zal worden bewaard)"
+    },
+    {
+      "source": "Заменить меш Manny",
+      "value": "Vervang Manny ' s zak"
+    },
+    {
+      "source": "Записать IK-позу в анимацию",
+      "value": "IK-positie in de animatie opnemen"
+    },
+    {
+      "source": "Записать ключи позы",
+      "value": "Schrijf de sleutels op"
+    },
+    {
+      "source": "Записать область",
+      "value": "Het domein in te schrijven"
+    },
+    {
+      "source": "Записать текущую позу",
+      "value": "Bepaal de huidige houding"
+    },
+    {
+      "source": "Записывать",
+      "value": "Schrijven"
+    },
+    {
+      "source": "Запиши минимум два ключа.",
+      "value": "Schrijf ten minste twee sleutels op."
+    },
+    {
+      "source": "Заполни соответствие костей.",
+      "value": "Vul de botten in."
+    },
+    {
+      "source": "Заполнить по именам",
+      "value": "Volleven met namen"
+    },
+    {
+      "source": "Затвор",
+      "value": "Gevangen"
+    },
+    {
+      "source": "Затухание",
+      "value": "Uitdoen"
+    },
+    {
+      "source": "Затухание мышц",
+      "value": "Verzetting van de spieren"
+    },
+    {
+      "source": "Зафиксировать новую привязку",
+      "value": "Een nieuwe koppeling vaststellen"
+    },
+    {
+      "source": "Зациклить",
+      "value": "Herhalen"
+    },
+    {
+      "source": "Зеркально",
+      "value": "Het is een spiegel."
+    },
+    {
+      "source": "Зеркальное редактирование",
+      "value": "Beeldbewerken"
+    },
+    {
+      "source": "ИГРОВОЙ ПЕРСОНАЖ",
+      "value": "SPELPERSONAGE"
+    },
+    {
+      "source": "ИНСТРУМЕНТ ",
+      "value": "INSTRUMENT "
+    },
+    {
+      "source": "ИНСТРУМЕНТ {0}",
+      "value": "GEREEDSCHAP {0}"
+    },
+    {
+      "source": "ИНСТРУМЕНТЫ ШУТЕРА",
+      "value": "Schutter-instrumenten"
+    },
+    {
+      "source": "Игровой персонаж",
+      "value": "Spelerpersonage"
+    },
+    {
+      "source": "Из Hierarchy",
+      "value": "Uit Hierarchy"
+    },
+    {
+      "source": "Из библиотеки",
+      "value": "Uit bibliotheek"
+    },
+    {
+      "source": "Из выделения",
+      "value": "Uit de uitzondering"
+    },
+    {
+      "source": "Из выделения Project",
+      "value": "Uit de Project-afdeling"
+    },
+    {
+      "source": "Изменение применено в Scene. Ctrl+Z — отменить.",
+      "value": "De wijziging is toegepasd in Scene."
+    },
+    {
+      "source": "Изменить IK-позу",
+      "value": "Ik-positie veranderen"
+    },
+    {
+      "source": "Изменить IK-цель",
+      "value": "Het IK-doel te wijzigen"
+    },
+    {
+      "source": "Изменить twist-оси",
+      "value": "Verander de twist-as"
+    },
+    {
+      "source": "Изменить библиотеку анимаций",
+      "value": "Verander de animatiebibliotheek"
+    },
+    {
+      "source": "Изменить в 3D-окне",
+      "value": "Verander in 3D-venster"
+    },
+    {
+      "source": "Изменить родителя кости",
+      "value": "Het veranderen van de ouder van de bot"
+    },
+    {
+      "source": "Имена костей",
+      "value": "De namen van de botten"
+    },
+    {
+      "source": "Импорт анимаций",
+      "value": "Animaties importeren"
+    },
+    {
+      "source": "Импорт папки / клипов…",
+      "value": "De invoer van de dossiers/video's..."
+    },
+    {
+      "source": "Импорт сторонних анимаций",
+      "value": "Import van animaties"
+    },
+    {
+      "source": "Импортировать клипы…",
+      "value": "Het importeren van de video's..."
+    },
+    {
+      "source": "Импортируй модель в Project",
+      "value": "Importeer het model in Project"
+    },
+    {
+      "source": "Импортируй эталон в Unity с осью Y вверх. Проверь преобразование осей FBX.",
+      "value": "Importeer de referentie naar Unity met de Y-as naar boven."
+    },
+    {
+      "source": "Импульс отдачи",
+      "value": "Impulse van teruggave"
+    },
+    {
+      "source": "Импульс попадания",
+      "value": "Impulse van het vallen"
+    },
+    {
+      "source": "Имя анимации",
+      "value": "Naam van de animatie"
+    },
+    {
+      "source": "Имя кости не должно содержать /.",
+      "value": "De naam van het bot mag niet bevatten."
+    },
+    {
+      "source": "Имя крепления",
+      "value": "Naam van de bevestiging"
+    },
+    {
+      "source": "Имя новой кости",
+      "value": "Naam van het nieuwe bot"
+    },
+    {
+      "source": "Имя формы",
+      "value": "Naam van de vorm"
+    },
+    {
+      "source": "Инструмент для выбранной кости или группы. Ctrl + клик — добавить кость в выделение.",
+      "value": "Instrument voor het gewenste bot of groep. Ctrl + klik op  ·  om een bot bij te voegen."
+    },
+    {
+      "source": "Инструменты шутера",
+      "value": "Shootergereedschap"
+    },
+    {
+      "source": "Интерфейс",
+      "value": "Interface"
+    },
+    {
+      "source": "Исправить Avatar",
+      "value": "Avatar verbeteren"
+    },
+    {
+      "source": "Исправить стороны Humanoid",
+      "value": "De zijkanten van het Humanoid aanpassen"
+    },
+    {
+      "source": "Исправить стороны Unity Humanoid",
+      "value": "De zijkanten van Unity Humanoid aanpassen"
+    },
+    {
+      "source": "Исправлять можно только копию в ImportedAnimations.",
+      "value": "Je kunt alleen een kopie bij ImportedAnimations bewerken."
+    },
+    {
+      "source": "Источник",
+      "value": "Bron"
+    },
+    {
+      "source": "Исходная поза",
+      "value": "De startpositie"
+    },
+    {
+      "source": "Исходная поза меша",
+      "value": "Rustpose van mesh"
+    },
+    {
+      "source": "Исходники не изменяются. Совместимость проверяется относительно выбранного персонажа.",
+      "value": "De bronnen veranderen niet. De compatibiliteit wordt gecontroleerd met betrekking tot het personage dat je kiest."
+    },
+    {
+      "source": "Исходное действие удалено из библиотеки. Сохрани как новое действие.",
+      "value": "De oorspronkelijke actie is verwijderd uit de bibliotheek."
+    },
+    {
+      "source": "Исходный FBX или пакет нельзя перезаписать. Выключи перезапись: действие будет заменено отдельным .anim.",
+      "value": "De oorspronkelijke FBX of pakket kan niet worden herskreven. Schakel de herskrijving uit: de actie wordt vervangen door een afzonderlijke.anim."
+    },
+    {
+      "source": "Исходный клип остаётся неизменным. Скорость и цикл применяются к экспортированной копии.",
+      "value": "De snelheid en de cyclus van het uitgevoerde exemplaar."
+    },
+    {
+      "source": "КАЧЕСТВО ПРИВЯЗКИ",
+      "value": "KAKSTE BENNINGEN"
+    },
+    {
+      "source": "КЛЮЧЕВЫЕ КАДРЫ",
+      "value": "Sleutelpunten"
+    },
+    {
+      "source": "КОРРЕКТИРУЮЩИЕ ФОРМЫ И МЫШЦЫ",
+      "value": "Correctieve vormen en weefsels"
+    },
+    {
+      "source": "КОРРЕКЦИЯ ГОТОВОГО КЛИПА",
+      "value": "CORRECTIE van de KLIEP"
+    },
+    {
+      "source": "Кадр ▶",
+      "value": "Beeld ▶"
+    },
+    {
+      "source": "Кадров в секунду",
+      "value": "Beelden per seconde"
+    },
+    {
+      "source": "Казахский",
+      "value": "Het Kazachse"
+    },
+    {
+      "source": "Как добавить набор из папки",
+      "value": "Hoe een lijstje in de map te plaatsen"
+    },
+    {
+      "source": "Как это работает",
+      "value": "Hoe het werkt"
+    },
+    {
+      "source": "Какие точки выбирать мышью в 3D-области.",
+      "value": "Welke punten kies je met een muis in een 3D-gebied?"
+    },
+    {
+      "source": "Кисти следуют за оружием",
+      "value": "Handen volgen het wapen"
+    },
+    {
+      "source": "Кисть включена",
+      "value": "De borstel is ingeschakeld"
+    },
+    {
+      "source": "Кисть действует по радиусу в 3D, включая близкие вершины на обратной стороне тонкой детали. После Undo назначения меша создай новую редактируемую копию. Положение скелета меняй во вкладке «Скелет».",
+      "value": "De borst werkt in 3D, met inbegrip van de dichtbijzijnde toppen aan de achterkant van het dunne detail."
+    },
+    {
+      "source": "Кисть отсутствует в списке костей.",
+      "value": "De borst is niet op de lijst van botten."
+    },
+    {
+      "source": "Кисть этой версии поддерживает до 4 влияний на вершину. Меши с большим числом влияний не изменяются.",
+      "value": "De borst van deze versie ondersteunt tot 4 effecten op de top."
+    },
+    {
+      "source": "Кисть • локальная позиция",
+      "value": "Brush • lokale positie"
+    },
+    {
+      "source": "Кисть • локальный поворот",
+      "value": "Brush • lokale draai"
+    },
+    {
+      "source": "Китайский (упрощённый)",
+      "value": "Chinese (vergemakkelijkt)"
+    },
+    {
+      "source": "Клавиша ",
+      "value": "Sleutelbord "
+    },
+    {
+      "source": "Клавиша {0} уже назначена: {1}",
+      "value": "De {0}-toets is al aangewezen: {1}"
+    },
+    {
+      "source": "Клавиша анимации",
+      "value": "Animatie-toets"
+    },
+    {
+      "source": "Клавиша запуска",
+      "value": "Starttoets"
+    },
+    {
+      "source": "Клип / FBX",
+      "value": "Klip / FBX"
+    },
+    {
+      "source": "Клип Humanoid требует корректного Humanoid Avatar на выбранном объекте.",
+      "value": "De Humanoid-video vraagt om de juiste Humanoid-Avatar op het gekozen object."
+    },
+    {
+      "source": "Клип без анимационных кривых. Возможно, это пустое ожидание оружия.",
+      "value": "Het is een videoclip zonder animatiekurven."
+    },
+    {
+      "source": "Клип в файле",
+      "value": "Clip in bestand"
+    },
+    {
+      "source": "Клип выбран. Нажми ▶ под персонажем — Play Mode Unity не нужен.",
+      "value": "Klik op ▶ onder  ·  Play Mode Unity is niet nodig."
+    },
+    {
+      "source": "Клип ещё не выбран. Добавленные в библиотеку анимации появятся в списке сверху.",
+      "value": "De video is nog niet geselecteerd. De animaties die in het bibliotheekje zijn toegevoegd, staan bovenaan de lijst."
+    },
+    {
+      "source": "Клип из FBX сохраняется отдельным .anim. В библиотеке заменяется действие, исходный FBX сохраняется.",
+      "value": "De FBX-clips worden opgeslagen als een aparte.anim. De functie in de bibliotheek wordt vervangen, de oorspronkelijke FBX wordt opgeslagen."
+    },
+    {
+      "source": "Клип открыт для правки. Выбери кадр и кости; автоключ записывает изменения после перетаскивания.",
+      "value": "De clip staat open voor bewerking. Selecteer de beelden en de beenderen; de auto-sleutel neemt de wijzigingen op na het doortrekken."
+    },
+    {
+      "source": "Клип отсутствует или использует Legacy. Выбери Generic или Humanoid.",
+      "value": "De clip is niet beschikbaar of gebruikt Legacy. Kies Generic of Humanoid."
+    },
+    {
+      "source": "Ключ записан: ",
+      "value": "De sleutel staat opgeslagen: "
+    },
+    {
+      "source": "Ключ записан: {0} сек.",
+      "value": "{0} sec."
+    },
+    {
+      "source": "Ключ уже находится у границы клипа.",
+      "value": "De sleutel is al aan de rand van de video."
+    },
+    {
+      "source": "Ключи всех частей",
+      "value": "Sleutels voor alle delen"
+    },
+    {
+      "source": "Ключи сохранены в ",
+      "value": "De sleutels zijn opgeslagen in "
+    },
+    {
+      "source": "Ключи сохранены в {0}",
+      "value": "De sleutels zijn opgeslagen in {0}"
+    },
+    {
+      "source": "Ключи части «",
+      "value": "Sleutels van het deel  ⁇"
+    },
+    {
+      "source": "Ключи части «{0}»",
+      "value": "De sleutels van de “{0}”"
+    },
+    {
+      "source": "Ключи части «{0}» перенесены на кадр {1}.",
+      "value": "De sleutels van het “{0}” -deel zijn overgeplaatst naar het {1}-scherm."
+    },
+    {
+      "source": "Кнопки запускают последнюю применённую версию набора. Изменил библиотеку — примени её заново.",
+      "value": "De knoppen starten de laatste versie van het pakket."
+    },
+    {
+      "source": "Конструктор рига",
+      "value": "Rigbouwer"
+    },
+    {
+      "source": "Контроллер IK",
+      "value": "IK-controleur"
+    },
+    {
+      "source": "Контроллер проигрывателя",
+      "value": "Afspeler controller"
+    },
+    {
+      "source": "Копировать правки",
+      "value": "Wijzigingen kopiëren"
+    },
+    {
+      "source": "Копия FBX не импортирована.",
+      "value": "Een kopie van de FBX is niet ingevoerd."
+    },
+    {
+      "source": "Копия создана. Теперь можно рисовать веса.",
+      "value": "Een kopie is gemaakt. Nu kun je het gewicht tekenen."
+    },
+    {
+      "source": "Копия сохраняет исправленный Avatar, меш, веса, крепления и контроллер. После ручной подгонки сначала привяжи тело к новым суставам. Старые prefab остаются отдельными версиями.",
+      "value": "Een kopie houdt de Avatar, de zak, het gewicht, de bevestiging en de controller vast."
+    },
+    {
+      "source": "Корпус / корень",
+      "value": "Romp / root"
+    },
+    {
+      "source": "Корректирующие формы",
+      "value": "Aanpassingsvormen"
+    },
+    {
+      "source": "Коррекция выбранных костей",
+      "value": "Korrectie van geselecteerde botten"
+    },
+    {
+      "source": "Коррекция записана: ",
+      "value": "De correctie staat: "
+    },
+    {
+      "source": "Коррекция записана: {0} сек. Костей: {1}",
+      "value": "Korrectie: {0} sec. Knochten: {1}"
+    },
+    {
+      "source": "Кости",
+      "value": "Botten"
+    },
+    {
+      "source": "Кости доступны. Используй клипы с той же иерархией или проверь назначение Humanoid.",
+      "value": "Gebruik de clips met dezelfde hiërarchie of controleer de Humanoid."
+    },
+    {
+      "source": "Кости не выбраны. Ctrl + клик — добавить или убрать кость.",
+      "value": "Bones zijn niet geselecteerd. Ctrl + klik op  ·  om een bot toe te voegen of te verwijderen."
+    },
+    {
+      "source": "Кость",
+      "value": "Bot"
+    },
+    {
+      "source": "Кость ",
+      "value": "Knoop "
+    },
+    {
+      "source": "Кость {0} должна находиться внутри root эталона.",
+      "value": "Het {0}-been moet in de root van de referentie zitten."
+    },
+    {
+      "source": "Кость добавлена. Выставь её на модели и назначь роль ниже. Дополнительной кости без роли можно вручную задать веса после привязки.",
+      "value": "Een botje is toegevoegd. Stel het op een model en geef een rol hieronder. Een extra bot zonder rol kan je handmatig afwegen na het knoppen."
+    },
+    {
+      "source": "Кость или крепление",
+      "value": "Bot of bevestigingspunt"
+    },
+    {
+      "source": "Крен экрана",
+      "value": "Schermkranen"
+    },
+    {
+      "source": "Крепление",
+      "value": "Bevestiging"
+    },
+    {
+      "source": "Крепление создано. Настрой локальные смещение и поворот ниже.",
+      "value": "Maak de lokale afschakeling en draaien hieronder."
+    },
+    {
+      "source": "Крепление • позиция",
+      "value": "Versterking • positie"
+    },
+    {
+      "source": "Крепления",
+      "value": "Versterkingen"
+    },
+    {
+      "source": "Крупный масштаб",
+      "value": "Grote schaal"
+    },
+    {
+      "source": "Куда добавить",
+      "value": "Waar te voegen"
+    },
+    {
+      "source": "Кыргызский",
+      "value": "Het Kerstaans"
+    },
+    {
+      "source": "ЛКМ по точке — выбрать кость; перетаскивание — сдвиг или поворот выбранным инструментом сверху. Для глубины используй локальную ось и вид сбоку. ПКМ + WASD — камера; Shift — точная правка; Ctrl+Z — отмена.",
+      "value": "LKM op het punt  ·  kiezen van het bot; slepen  ·  schuiven of draaien door het instrument dat je hebt gekozen van boven."
+    },
+    {
+      "source": "ЛКМ: править · Ctrl + клик: несколько костей · ПКМ + WASD: полёт · Q/E: высота · Shift: быстрее · F: весь персонаж",
+      "value": "LKM: regeren · Ctrl + klik: enkele botten · PCM + WASD: vliegen · Q/E: hoogte · Shift: sneller · F: het hele personage"
+    },
+    {
+      "source": "Левая ",
+      "value": "Links "
+    },
+    {
+      "source": "Левая кисть",
+      "value": "Linker borstel"
+    },
+    {
+      "source": "Левая кисть • поворот",
+      "value": "Links • draaien"
+    },
+    {
+      "source": "Левая кисть • позиция",
+      "value": "Links borstel • positie"
+    },
+    {
+      "source": "Левая рука",
+      "value": "Linkerarm"
+    },
+    {
+      "source": "Левая стопа",
+      "value": "Linker voet"
+    },
+    {
+      "source": "Левое бедро",
+      "value": "Linker heup"
+    },
+    {
+      "source": "Левое колено",
+      "value": "Linker knie"
+    },
+    {
+      "source": "Левое плечо",
+      "value": "Linker schouder"
+    },
+    {
+      "source": "Левые пальцы стопы",
+      "value": "Linker vinger"
+    },
+    {
+      "source": "Левый локоть",
+      "value": "Linker nek"
+    },
+    {
+      "source": "Локальные ограничения суставов",
+      "value": "Lokale beperkingen van gewrichten"
+    },
+    {
+      "source": "Локальные оси кости",
+      "value": "Lokale beenassen"
+    },
+    {
+      "source": "Локоть • локальная позиция",
+      "value": "Locatie • lokale positie"
+    },
+    {
+      "source": "Локоть • позиция",
+      "value": "Locatie • positie"
+    },
+    {
+      "source": "МАСТЕРСКАЯ ПЕРСОНАЖА",
+      "value": "PERSONAGEWERKPLAATS"
+    },
+    {
+      "source": "Магазин",
+      "value": "Winkel"
+    },
+    {
+      "source": "Максимальный сгиб °",
+      "value": "Maximaal buig"
+    },
+    {
+      "source": "Максимум XYZ °",
+      "value": "Maximaal XYZ °"
+    },
+    {
+      "source": "Максимум · 3072",
+      "value": "Maximaal · 3072"
+    },
+    {
+      "source": "Манипулятор в Scene",
+      "value": "De manipulator in Scene"
+    },
+    {
+      "source": "Масса и поведение тела",
+      "value": "Lichaamsmassa en gedrag"
+    },
+    {
+      "source": "Мастерская",
+      "value": "Werkplaats"
+    },
+    {
+      "source": "Мастерская персонажа",
+      "value": "Personeelwerk"
+    },
+    {
+      "source": "Масштаб",
+      "value": "Grootte"
+    },
+    {
+      "source": "Масштаб крепления",
+      "value": "Scale van bevestiging"
+    },
+    {
+      "source": "Масштаб рига",
+      "value": "Scale van de rijge"
+    },
+    {
+      "source": "Меш",
+      "value": "De mes"
+    },
+    {
+      "source": "Меш / модель",
+      "value": "Mesh / model"
+    },
+    {
+      "source": "Меш Manny ",
+      "value": "Manny's zak. "
+    },
+    {
+      "source": "Меш Manny {0}",
+      "value": "Manny {0}"
+    },
+    {
+      "source": "Меш «{0}» недоступен для чтения. Для FBX нужна версия меша с Read/Write.",
+      "value": "Het “{0}” -mesch is niet te lezen."
+    },
+    {
+      "source": "Меш «{0}» отсутствует в читаемой копии.",
+      "value": "De mesh “{0}” is niet in de lezen kopie."
+    },
+    {
+      "source": "Меш зафиксирован. Двигай кости в плагине, Scene или Inspector. Нажми «Применить новые суставы», чтобы завершить подгонку.",
+      "value": "Beweeg de botten in de plug, Scene of Inspector, druk op “Aanpassen van nieuwe gewrichten” om de training af te ronden."
+    },
+    {
+      "source": "Меш персонажа",
+      "value": "Personeelsmes"
+    },
+    {
+      "source": "Меш сохранён. Сохрани сцену, чтобы сохранить назначение копии.",
+      "value": "Het scherm is gespaard. Bewaar de scène om de kopie te behouden."
+    },
+    {
+      "source": "Меш текущего персонажа",
+      "value": "Het huidige personage mesh"
+    },
+    {
+      "source": "Минимальный сгиб °",
+      "value": "Minimaal buig"
+    },
+    {
+      "source": "Минимум XYZ °",
+      "value": "Minimaal XYZ °"
+    },
+    {
+      "source": "Мир",
+      "value": "Vrede"
+    },
+    {
+      "source": "Мировые оси",
+      "value": "Wereldassen"
+    },
+    {
+      "source": "Модели в открытых сценах и импортированные ассеты из Project.",
+      "value": "Modellen in open scènes en geïmporteerde assets van Project."
+    },
+    {
+      "source": "Модели и синхронизация",
+      "value": "Modellen en synchronisatie"
+    },
+    {
+      "source": "Модель",
+      "value": "Model"
+    },
+    {
+      "source": "Модель / prefab / FBX",
+      "value": "Model / prefab / FBX"
+    },
+    {
+      "source": "Модель выбрана сверху. Создай отдельный черновик: его кости можно двигать поверх тела, не деформируя исходник. Сначала останови анимацию и поставь модель в T/A-позу.",
+      "value": "Maak een afzonderlijk schematisch schematisch schematisch schematisch schematisch schematisch schematisch schematisch schematisch schematisch schematisch schematisch schematisch schematisch schematisch schematisch schematisch schematisch schematisch schematisch schematisch schematisch schematisch schematisch schematisch schematisch schematisch schematisch schematisch schematisch schematisch schematisch schematisch schematisch schematisch schematisch schematisch schematisch schematisch schematisch schematisch schematisch schematisch schematisch schematisch schematisch schematisch schematisch schematisch schematisch schematisch schematisch schematisch schem"
+    },
+    {
+      "source": "Модель выбрана. Нажми «Добавить в сцену» над персонажем, чтобы начать работу.",
+      "value": "Selecteer het model. Klik op  · Voeg het personage aan om te beginnen."
+    },
+    {
+      "source": "Модель выключена в Hierarchy. Включи её, чтобы двигать кости и смотреть клипы.",
+      "value": "Hierarchie is uitgeschakeld, zet het aan om botten te bewegen en video's te bekijken."
+    },
+    {
+      "source": "Модель и скелет экспортированы: ",
+      "value": "Het model en het skelet zijn geëxporteerd: "
+    },
+    {
+      "source": "Модель и скелет экспортированы: {0}. Импорт в Unreal и материалы проверь отдельно.",
+      "value": "Het model en het skelet zijn geëxporteerd: {0}."
+    },
+    {
+      "source": "Модель имеет нулевую высоту. Она должна стоять вдоль оси Y.",
+      "value": "Het model is nul hoog. Het moet langs de Y-axis staan."
+    },
+    {
+      "source": "Модель не выбрана",
+      "value": "Geen model geselecteerd"
+    },
+    {
+      "source": "Можно также выбрать корень своего скелета из Hierarchy и назначить роли ниже.",
+      "value": "Je kunt ook de wortel van je skelet uit de Hierarchie kiezen en de rollen hieronder aanwijzen."
+    },
+    {
+      "source": "На месте",
+      "value": "Op de plaats"
+    },
+    {
+      "source": "На месте ✓",
+      "value": "Op de plaats ✓"
+    },
+    {
+      "source": "На рукоятке нужны коллайдеры.",
+      "value": "De handvatsel moet met een collider."
+    },
+    {
+      "source": "На соседнем кадре уже есть ключ этой части. Освободи этот кадр перед сдвигом.",
+      "value": "De sleutel van dit deel staat al in de foto hiernaast."
+    },
+    {
+      "source": "Набор",
+      "value": "Set"
+    },
+    {
+      "source": "Набор AlterunaFPS",
+      "value": "AlterunaFPS-pakket"
+    },
+    {
+      "source": "Набор применён. Включи Play и нажимай действия ниже. Ctrl+Z отменяет назначение; экспортированные файлы сохраняются.",
+      "value": "De set is gebruikt. Speel aan en klik op de onderstaande actie. Ctrl+Z laat de bestanden die worden geëxporteerd weg."
+    },
+    {
+      "source": "Нажми и введи клавишу. Escape — отмена, Backspace — сброс.",
+      "value": "Klik op de Escape-toets, de Backspace-toets."
+    },
+    {
+      "source": "Нажми клавишу…",
+      "value": "Druk op een toets…"
+    },
+    {
+      "source": "Нажми на голубую точку кости. Выбери «Перемещение» над 3D-областью и перетащи сустав. Ctrl + клик — выделить несколько костей. Для глубины поверни камеру ПКМ или выбери локальную ось. Shift — точная правка, Ctrl+Z — отмена.",
+      "value": "Klik op het blauwe punt van het bot. Kies  · Verplaatsing ·  boven het 3D-gebied en sleep het gewricht. Klik op Ctrl + klik op  ·  om een aantal botten te onderscheiden."
+    },
+    {
+      "source": "Название",
+      "value": "Naam"
+    },
+    {
+      "source": "Назначения и иерархия → Привязка",
+      "value": "Aanwijzingen en hiërarchie → Binding"
+    },
+    {
+      "source": "Назначить выбранную в 3D кость",
+      "value": "De geselecteerde 3D-boten aangeven"
+    },
+    {
+      "source": "Назначить действия",
+      "value": "Handelen aanwijzen"
+    },
+    {
+      "source": "Назначить клавиши анимаций",
+      "value": "Animatie-toetsen aanwijzen"
+    },
+    {
+      "source": "Назначить контроллер",
+      "value": "Controller aanwijzen"
+    },
+    {
+      "source": "Назначить копию контроллера",
+      "value": "Een kopie van de controller aanwijzen"
+    },
+    {
+      "source": "Назначить кости по именам",
+      "value": "Knoffen bij naam geven"
+    },
+    {
+      "source": "Назначить перезарядку",
+      "value": "Herladen aanwijzen"
+    },
+    {
+      "source": "Назначить роль кости",
+      "value": "De rol van het bot"
+    },
+    {
+      "source": "Назначить хват",
+      "value": "Het aanbrengen van de grip"
+    },
+    {
+      "source": "Назначить…",
+      "value": "De aanwijzing..."
+    },
+    {
+      "source": "Назначь head в CharacterAnimationRig или используй Humanoid Avatar.",
+      "value": "Selecteer head in CharacterAnimationRig of gebruik Humanoid Avatar."
+    },
+    {
+      "source": "Назначь готовую blend shape модели и сустав плеча, локтя или колена. Кривая связывает угол сустава с весом формы; Muscle Pulse задаёт дополнительную пульсацию. Изготовление самой скульптурной формы выполняется в 3D-редакторе.",
+      "value": "Bepaal het model en het gewricht van de schouder, de knie of de knie. De curve verbindt de hoek van het gewricht met het gewicht van de vorm; de Muscle Pulse geeft een extra pulsatie."
+    },
+    {
+      "source": "Назначь клавиши для готовых действий персонажа.",
+      "value": "Wijs toetsen toe aan acties van het personage."
+    },
+    {
+      "source": "Назначь клавишу → примени клавиши → включи Play и щёлкни Game. Частичные действия запускаются на своих слоях.",
+      "value": "Selecteer de toetsen → gebruik de toetsen → draai op Play en klik op Game."
+    },
+    {
+      "source": "Назначь кость и внешний объект-цель. Ограничения выполняются перед IK конечностей. Взгляд направляет выбранную локальную ось к цели.",
+      "value": "Bepaal het bot en het uiterlijke doel. De beperkingen worden uitgevoerd voor de IK-lidstaten."
+    },
+    {
+      "source": "Назначь оружие и кисть выше.",
+      "value": "Richt op het wapen en steek de handdoek."
+    },
+    {
+      "source": "Назначь проигрыватели двух моделей с одинаковыми названиями действий. Для прицеливания укажи цель взгляда и влияние прицела. Отдача, дыхание и покачивание применяются к отдельному родителю оружия. Проверяй движения в Play.",
+      "value": "Geef de spelers van twee modellen met dezelfde actienaam aan. Geef het doel van de blik en de invloed van de doelstelling aan."
+    },
+    {
+      "source": "Назначь роли костей и привяжи модель к своему скелету.",
+      "value": "Wijs botrollen toe en bind het model aan je skelet."
+    },
+    {
+      "source": "Назначь роль ",
+      "value": "Een rol aanwijzen "
+    },
+    {
+      "source": "Назначь роль {0} через вкладку «Привязка».",
+      "value": "Geef de rol van {0} aan via het tabblad “Bind”."
+    },
+    {
+      "source": "Найдено: ",
+      "value": "Dit is gevonden: "
+    },
+    {
+      "source": "Найдено: {0} · доступно для персонажа: {1}{2}",
+      "value": "Gezocht: {0} · beschikbaar voor personage: {1}{2}"
+    },
+    {
+      "source": "Найти инструмент по названию или задаче: пальцы, перезарядка, веса…",
+      "value": "Het vinden van een instrument volgens de naam of de taak: vingers, overladen, gewicht..."
+    },
+    {
+      "source": "Наклон",
+      "value": "Neiging"
+    },
+    {
+      "source": "Наклон взгляда, °",
+      "value": "De blik naar beneden."
+    },
+    {
+      "source": "Наклон из укрытия",
+      "value": "Neiging van de schuilplaats"
+    },
+    {
+      "source": "Направить ось на дочерний сустав",
+      "value": "Achsen naar het dochtergewricht richten"
+    },
+    {
+      "source": "Направление кончика",
+      "value": "Richting van het punt"
+    },
+    {
+      "source": "Направление локтя",
+      "value": "De richting van de knie"
+    },
+    {
+      "source": "Направление сгиба",
+      "value": "Bewijs van de buiging"
+    },
+    {
+      "source": "Настроено суставов: ",
+      "value": "De gewrichten zijn: "
+    },
+    {
+      "source": "Настроено суставов: {0}. Запиши позу во вкладке таймлайна; проверь большой палец вручную.",
+      "value": "{0}. Schrijf de houding op in het tijdlijn tabblad; controleer je grote vinger met de hand."
+    },
+    {
+      "source": "Настроить IK",
+      "value": "Ik instellen"
+    },
+    {
+      "source": "Настроить IK Pass",
+      "value": "IK Pass aanpassen"
+    },
+    {
+      "source": "Настроить двуручный хват",
+      "value": "De tweehandse greep instellen"
+    },
+    {
+      "source": "Настроить оси кости",
+      "value": "Schakelen op de beenas"
+    },
+    {
+      "source": "Настроить физику персонажа",
+      "value": "Personeelfysica aanpassen"
+    },
+    {
+      "source": "Настрой прицеливание, отдачу, хват и события перезарядки.",
+      "value": "Stel richten, terugslag, greep en herlaadgebeurtenissen in."
+    },
+    {
+      "source": "Настрой физические тела, реакции на попадания и вторичное движение.",
+      "value": "Stel rigidbodies, treffersreacties en secundaire beweging in."
+    },
+    {
+      "source": "Настройка скелета",
+      "value": "Rig instellen"
+    },
+    {
+      "source": "Настройка хвата",
+      "value": "Het is genoeg"
+    },
+    {
+      "source": "Настройки",
+      "value": "Instellingen"
+    },
+    {
+      "source": "Настройки привязки",
+      "value": "Aanpassingen voor de koppeling"
+    },
+    {
+      "source": "Начальная автоматическая привязка для стоящего человека в T/A-позе: Y вверх, лицо вдоль +Z. Руки должны быть отделены от корпуса, ноги — друг от друга. Модели из разных сервисов сначала импортируй в Unity. Произвольные существа и сложная одежда не поддерживаются автоматически.",
+      "value": "Aanvankelijke automatische binding voor een staande persoon in T/A-positie: Y naar boven, gezicht langs +Z. De handen moeten van het hoes gescheiden zijn, de benen  ·  van elkaar."
+    },
+    {
+      "source": "Начать подгонку с неподвижным телом",
+      "value": "Start met aanpassen terwijl de mesh vaststaat"
+    },
+    {
+      "source": "Начать подгонку скелета",
+      "value": "Snippelen van het skelet"
+    },
+    {
+      "source": "Не менять",
+      "value": "Niet veranderen."
+    },
+    {
+      "source": "Не назначено: ",
+      "value": "Niet aangeduid: "
+    },
+    {
+      "source": "Не назначено: {0}",
+      "value": "Niet toegewezen: {0}"
+    },
+    {
+      "source": "Не найдена геометрия стоящей модели.",
+      "value": "Er is geen geometrie van een staande model gevonden."
+    },
+    {
+      "source": "Не найдена кость/объект «",
+      "value": "Geen bot gevonden  ⁇"
+    },
+    {
+      "source": "Не найдена кость/объект «{0}». Generic-клип должен соответствовать иерархии персонажа.",
+      "value": "Geen bot/object gevonden “{0}”. Generic-clip moet voldoen aan de hierarchie van het personage."
+    },
+    {
+      "source": "Не найдена модель FBX.",
+      "value": "Geen FBX-model gevonden."
+    },
+    {
+      "source": "Не найдены MeshFilter + MeshRenderer. Импортируй модель в Unity как меш (например FBX или через импортёр glTF), затем выбери её корень.",
+      "value": "Een MeshFilter + MeshRenderer is niet gevonden. Importeer het model in Unity als een mesh (bijvoorbeeld via FBX of glTF importers) en kies vervolgens de wortel."
+    },
+    {
+      "source": "Не удалось исправить Avatar. Изменения отменены.",
+      "value": "Avatar is niet goed, de wijzigingen zijn ingetrokken."
+    },
+    {
+      "source": "Не удалось перенести веса кости. Назначь соответствие или выбери расчёт новых весов.",
+      "value": "Het botgewicht is niet verplaatst."
+    },
+    {
+      "source": "Не удалось подготовить читаемую копию модели.",
+      "value": "Ik kon geen leesbare kopie van het model maken."
+    },
+    {
+      "source": "Не удалось сделать копию контроллера.",
+      "value": "Ik kon geen kopie van de controller maken."
+    },
+    {
+      "source": "Не удалось скопировать FBX.",
+      "value": "Ik kon FBX niet kopiëren."
+    },
+    {
+      "source": "Не удалось скопировать root эталона.",
+      "value": "Er is geen kopie van de root van de referentie."
+    },
+    {
+      "source": "Не удалось скопировать контроллер.",
+      "value": "Ik kon de controller niet kopiëren."
+    },
+    {
+      "source": "Не удалось создать резервную копию.",
+      "value": "Er is geen backup gemaakt."
+    },
+    {
+      "source": "Не удалось создать шаблон.",
+      "value": "Het is niet mogelijk om een schema te maken."
+    },
+    {
+      "source": "Не удалось сохранить prefab персонажа.",
+      "value": "Het is niet mogelijk om een prefab karakter te behouden."
+    },
+    {
+      "source": "Неверная иерархия профиля.",
+      "value": "Een ontrouwde hierarchie van profielen."
+    },
+    {
+      "source": "Неверная цепочка spine_01…spine_05 в эталоне.",
+      "value": "De ontrouwde spine_01...spine_05-keten in de referentie."
+    },
+    {
+      "source": "Недопустимая роль Humanoid.",
+      "value": "Het is een onmogelijke rol van de Humanoid."
+    },
+    {
+      "source": "Недопустимая роль: ",
+      "value": "Niet toegestane rol: "
+    },
+    {
+      "source": "Недопустимая роль: {0}",
+      "value": "Niet toegestaan: {0}"
+    },
+    {
+      "source": "Нельзя прикрепить родительский объект персонажа к собственной кости.",
+      "value": "Je kunt het ouderlijke object van een personage niet aan je eigen botten koppelen."
+    },
+    {
+      "source": "Нет SkinnedMeshRenderer: сначала привяжи меш к скелету.",
+      "value": "Geen SkinnedMeshRenderer. Bind eerst de zak aan het skelet."
+    },
+    {
+      "source": "Нет доступа к вершинам модели. В Import Settings включи Read/Write и повтори.",
+      "value": "Geen toegang tot de top van het model. In Importinstellingen doe je Read/Write aan en herhaal."
+    },
+    {
+      "source": "Нет записанных ключей.",
+      "value": "Er zijn geen ingeschreven sleutels."
+    },
+    {
+      "source": "Нет клипа",
+      "value": "Geen video."
+    },
+    {
+      "source": "Нет костей для распределения весов.",
+      "value": "Geen botten om gewichten te verdelen."
+    },
+    {
+      "source": "Нет кости",
+      "value": "Geen botten."
+    },
+    {
+      "source": "Нидерландский",
+      "value": "Nederlands"
+    },
+    {
+      "source": "Ничего не найдено. Попробуй другое название.",
+      "value": "Ik heb niets gevonden, probeer een andere naam."
+    },
+    {
+      "source": "Новая",
+      "value": "Nieuw"
+    },
+    {
+      "source": "Новая библиотека",
+      "value": "Nieuwe bibliotheek"
+    },
+    {
+      "source": "Новое действие",
+      "value": "Nieuwe actie"
+    },
+    {
+      "source": "Новые суставы заметно растягивают меш в движении. Слишком сильно изменилась длина сегмента ",
+      "value": "De nieuwe gewrichten trekken het zakje uit en de lengte van het segment is te sterk veranderd. "
+    },
+    {
+      "source": "Новые суставы заметно растягивают меш в движении. Слишком сильно изменилась длина сегмента {0}. Черновик сохранён.",
+      "value": "De nieuwe gewrichten verlengen de zak in beweging. De lengte van het {0} segment is te sterk veranderd."
+    },
+    {
+      "source": "Новые суставы заметно растягивают меш в движении. Уточни положение суставов или восстанови подгонку. Черновик сохранён.",
+      "value": "De nieuwe gewrichten trekken het zakje op een duidelijke manier uit."
+    },
+    {
+      "source": "Новые суставы фиксируются без изменения поверхности и без пересчёта весов. Исходные меши и Avatar сохраняются. Для дальнейшей доводки используй «Веса и деформации»; для поз и движения — редактор анимации.",
+      "value": "Nieuwe gewrichten worden vastgelegd zonder verandering van de oppervlakte en zonder herbereken van de gewichten. De oorspronkelijke messen en Avatar worden bewaard."
+    },
+    {
+      "source": "Новый prefab готов. Проверь исходные клипы Manny во вкладке «Клипы».",
+      "value": "De nieuwe prefab is klaar."
+    },
+    {
+      "source": "Новый take",
+      "value": "Nieuwe take"
+    },
+    {
+      "source": "Новый take для IK",
+      "value": "Nieuwe take voor IK"
+    },
+    {
+      "source": "Ноги",
+      "value": "Benen"
+    },
+    {
+      "source": "Нужен Humanoid Avatar.",
+      "value": "Ik heb een Humanoid Avatar nodig."
+    },
+    {
+      "source": "Нужен Humanoid с пальцами.",
+      "value": "Ik heb een Humanoid met mijn vingers nodig."
+    },
+    {
+      "source": "Нужен prefab Manny с родной иерархией root → pelvis.",
+      "value": "We hebben een prefab Manny nodig met de eigen hierarchie root → pelvis."
+    },
+    {
+      "source": "Нужен объект в обычной сцене. Сначала добавь модель из Project в сцену.",
+      "value": "Een object in een gewone scène. Voeg eerst een Project-model toe."
+    },
+    {
+      "source": "Нужен положительный масштаб.",
+      "value": "We moeten een positieve schaal hebben."
+    },
+    {
+      "source": "Нужен скелет персонажа",
+      "value": "Een personageskeletje nodig."
+    },
+    {
+      "source": "Нужно минимум две кости для нормализации весов.",
+      "value": "Je hebt minstens twee botten nodig om je gewicht te normaliseren."
+    },
+    {
+      "source": "ОРУЖИЕ И ПРЕДМЕТЫ",
+      "value": "Wapens en wapens"
+    },
+    {
+      "source": "Обе руки",
+      "value": "Beide armen"
+    },
+    {
+      "source": "Область IK-анимации",
+      "value": "IK-animatiegebied"
+    },
+    {
+      "source": "Область для всех",
+      "value": "Een gebied voor iedereen"
+    },
+    {
+      "source": "Область записи",
+      "value": "Opnamegebied"
+    },
+    {
+      "source": "Область предпросмотра: ",
+      "value": "Vooruitkijkgebied: "
+    },
+    {
+      "source": "Область предпросмотра: {0}. Нажми ▶ для просмотра.",
+      "value": "{0}. Klik op ▶ om te kijken."
+    },
+    {
+      "source": "Обновить Avatar черновика",
+      "value": "Avatar schets bijwerken"
+    },
+    {
+      "source": "Обновить twist-кости",
+      "value": "Twist-boten opknappen"
+    },
+    {
+      "source": "Обновить оси twist",
+      "value": "Vernieuw de twist-as"
+    },
+    {
+      "source": "Обновить поверхность кисти",
+      "value": "De borsteloppervlak vernieuwen"
+    },
+    {
+      "source": "Обновить стороны рига",
+      "value": "Rijgezijde bijwerken"
+    },
+    {
+      "source": "Общий IK применяется после оружейного хвата. Для хвата оружия снизь вес соответствующей кисти здесь до 0 или отключи общий IK в игре.",
+      "value": "Om een wapen te pakken, moet je het gewicht van de betreffende broek hier afnemen tot 0 of de totale IK in het spel uitschakelen."
+    },
+    {
+      "source": "Общий вес IK",
+      "value": "Het totale gewicht van IK"
+    },
+    {
+      "source": "Объединение швов поверхности",
+      "value": "Het combineren van de naald van het oppervlak"
+    },
+    {
+      "source": "Обычный масштаб",
+      "value": "Standaardschaal"
+    },
+    {
+      "source": "Ограничить слой IK руками",
+      "value": "De IK-laag beperken met de handen"
+    },
+    {
+      "source": "Один раз",
+      "value": "Eenmalig"
+    },
+    {
+      "source": "Одна из костей меша удалена.",
+      "value": "Een van de botten is verwijderd."
+    },
+    {
+      "source": "Одна кость назначена нескольким ролям: ",
+      "value": "Een bot heeft verschillende functies: "
+    },
+    {
+      "source": "Одна кость назначена нескольким ролям: {0}",
+      "value": "Eén bot heeft meerdere functies: {0}"
+    },
+    {
+      "source": "Ожидание",
+      "value": "Het wachten"
+    },
+    {
+      "source": "Ожидание • скелет",
+      "value": "Wacht • skelet"
+    },
+    {
+      "source": "Опора",
+      "value": "De steun"
+    },
+    {
+      "source": "Опорное вращение",
+      "value": "Opstandsbeweging"
+    },
+    {
+      "source": "Опорный предмет",
+      "value": "Steunbaar voorwerp"
+    },
+    {
+      "source": "Опорой выбери внешний предмет: стол, оружие другого объекта или платформу.",
+      "value": "Kies een uiterlijk voorwerp: tafel, wapen van een ander voorwerp of platform."
+    },
+    {
+      "source": "Оружие",
+      "value": "Wapens"
+    },
+    {
+      "source": "Оружие в левую руку",
+      "value": "Wapens in de linkerhand"
+    },
+    {
+      "source": "Оружие в правую руку",
+      "value": "Wapens in de rechterhand"
+    },
+    {
+      "source": "Оружие в сцене",
+      "value": "Wapens op het toneel"
+    },
+    {
+      "source": "Оружие и отдача",
+      "value": "Wapens en aflevering"
+    },
+    {
+      "source": "Оружие → левая",
+      "value": "Wapens → links"
+    },
+    {
+      "source": "Оружие → правая",
+      "value": "Wapens → rechts"
+    },
+    {
+      "source": "Оси и ограничения сустава",
+      "value": "Achsen en beperkingen van het gewricht"
+    },
+    {
+      "source": "Оси камеры",
+      "value": "Achten van de camera"
+    },
+    {
+      "source": "Оси: кость",
+      "value": "Assen: bot"
+    },
+    {
+      "source": "Оси: мир",
+      "value": "Assen: wereld"
+    },
+    {
+      "source": "Оси: экран",
+      "value": "Assen: scherm"
+    },
+    {
+      "source": "Оставляет дочерние кости на месте. Когда выключено, за выбранной костью движется вся ветка.",
+      "value": "Houd onderliggende botten op hun plaats. Zet uit om de hele tak mee te bewegen."
+    },
+    {
+      "source": "Останови Play и предпросмотр перед заменой меша.",
+      "value": "Stop Play en kijk voor de vervanging."
+    },
+    {
+      "source": "Останови Play и предпросмотр перед применением.",
+      "value": "Stop Play en preview voordat je het gebruikt."
+    },
+    {
+      "source": "Останови Play и предпросмотр перед созданием скелета.",
+      "value": "Stop Play en preview voordat je een skelet maakt."
+    },
+    {
+      "source": "Останови Play и предпросмотр перед сохранением персонажа.",
+      "value": "Stop Play en preview voordat je het personage opslaat."
+    },
+    {
+      "source": "Останови Play и предпросмотр перед экспортом.",
+      "value": "Stop Play en preview voordat je het export."
+    },
+    {
+      "source": "Останови Play и предпросмотр.",
+      "value": "Stop Play en preview."
+    },
+    {
+      "source": "Останови предпросмотр в другом окне Unity.",
+      "value": "Stop de preview in een ander Unity-venster."
+    },
+    {
+      "source": "Останови предпросмотр другого окна, затем нажми ▶ здесь.",
+      "value": "Stop het weergeven van het andere venster en klik hier op ▶."
+    },
+    {
+      "source": "Останови предпросмотр другого окна.",
+      "value": "Stop het weerbekijken van het andere venster."
+    },
+    {
+      "source": "Останови предпросмотр перед сохранением.",
+      "value": "Stop de preview voordat je het opslaat."
+    },
+    {
+      "source": "Остановить предпросмотр / вернуть исходную позу",
+      "value": "Preview stoppen / de oorspronkelijke houding terugzetten"
+    },
+    {
+      "source": "Ось X",
+      "value": "X-as"
+    },
+    {
+      "source": "Ось Y",
+      "value": "Oks Y"
+    },
+    {
+      "source": "Ось Z",
+      "value": "Z-as"
+    },
+    {
+      "source": "Ось вдоль кости",
+      "value": "Achsen langs het bot"
+    },
+    {
+      "source": "Ось взгляда",
+      "value": "Bekijk-achtergrond"
+    },
+    {
+      "source": "Ось взгляда головы",
+      "value": "De gezichtsas van het hoofd"
+    },
+    {
+      "source": "Ось взгляда корпуса",
+      "value": "Bekijkassie van het hoes"
+    },
+    {
+      "source": "От первого лица",
+      "value": "Van de eerste persoon"
+    },
+    {
+      "source": "От третьего лица",
+      "value": "Van een derde"
+    },
+    {
+      "source": "Отключать при падении",
+      "value": "Schakelen bij val"
+    },
+    {
+      "source": "Отключить события исходного клипа",
+      "value": "Om de gebeurtenissen van de oorspronkelijke video uit te schakelen"
+    },
+    {
+      "source": "Открой готовый клип для редактирования.",
+      "value": "Maak een klaar clip voor bewerking."
+    },
+    {
+      "source": "Открой скелет отдельно или поверх меша. Для начальной автоподгонки Manny выбери оба поля до первого открытия. Расстановка костей сохраняется при переключении вида.",
+      "value": "Open het skelet afzonderlijk of op de bovenkant van de rem, en voor de eerste autowedstrijd, kies Manny voor de eerste openstelling beide velden."
+    },
+    {
+      "source": "Открыть Manny с родным скелетом",
+      "value": "Open Manny met zijn eigen skelet."
+    },
+    {
+      "source": "Открыть Meshy со скелетом Manny",
+      "value": "Open Meshy met het skelet van Manny"
+    },
+    {
+      "source": "Открыть UE5 Manny в сцене",
+      "value": "Open de UE5 Manny in de scene"
+    },
+    {
+      "source": "Открыть библиотеку в Studio",
+      "value": "Bibliotheek openen in Studio"
+    },
+    {
+      "source": "Открыть библиотеку в мастерской",
+      "value": "Bibliotheek openen in een werkplaats"
+    },
+    {
+      "source": "Открыть библиотеку движений",
+      "value": "Bewegingsbibliotheek openen"
+    },
+    {
+      "source": "Открыть библиотеку клипов",
+      "value": "Open de videobibliotheek"
+    },
+    {
+      "source": "Открыть настройку Humanoid",
+      "value": "Open de Humanoid-instelling"
+    },
+    {
+      "source": "Открыть таймлайн",
+      "value": "Open de tijdlijn"
+    },
+    {
+      "source": "Отменить всю подгонку",
+      "value": "Alle training annuleren"
+    },
+    {
+      "source": "Отменить перезарядку",
+      "value": "Herladen annuleren"
+    },
+    {
+      "source": "Отменить подгонку",
+      "value": "Verwijder de aanpassing"
+    },
+    {
+      "source": "Отметить анатомическую точку",
+      "value": "Een anatomisch punt markeren"
+    },
+    {
+      "source": "Отметить сустав",
+      "value": "Een gewricht opmerken"
+    },
+    {
+      "source": "Отмечено: ",
+      "value": "Hier staat: "
+    },
+    {
+      "source": "Отмечено: {0}",
+      "value": "Opgemerkt: {0}"
+    },
+    {
+      "source": "Отмечено: {0}. Выбери следующий сустав.",
+      "value": "{0}, kies het volgende gewricht."
+    },
+    {
+      "source": "Очень крупный масштаб",
+      "value": "Extra grote schaal"
+    },
+    {
+      "source": "Очистить анатомические точки",
+      "value": "De anatomische punten oplossen"
+    },
+    {
+      "source": "Очистить точки",
+      "value": "De punten verwijderen"
+    },
+    {
+      "source": "ПЕРЕКЛЮЧЕНИЕ В PLAY MODE",
+      "value": "Sluitingen in de PLAY MODE"
+    },
+    {
+      "source": "ПЕРЕНОС ПРАВОК",
+      "value": "POSEWIJZIGINGEN KOPIËREN"
+    },
+    {
+      "source": "ПЕРСОНАЖ → СКЕЛЕТ",
+      "value": "PERSONAGE RIGGEN"
+    },
+    {
+      "source": "ПКМ: вращение · СКМ: сдвиг · колесо: масштаб · ЛКМ: выбор/правка",
+      "value": "PCM: draaien · PCM: schuiven · wiel: schaal · LKM: keuze / richtsnoer"
+    },
+    {
+      "source": "ПОДГОТОВКА",
+      "value": "VOORBEREIDING"
+    },
+    {
+      "source": "ПРИМЕНИТЬ К МОДЕЛИ",
+      "value": "Bedenk het model"
+    },
+    {
+      "source": "ПРОВЕРКА ФИЗИКИ В PLAY",
+      "value": "WATERVRAAG VISICIE IN PLAY"
+    },
+    {
+      "source": "Падение / ragdoll",
+      "value": "Val / ragdoll"
+    },
+    {
+      "source": "Пальцы левой руки",
+      "value": "Linkervingers"
+    },
+    {
+      "source": "Пальцы правой руки",
+      "value": "Rechtervingers"
+    },
+    {
+      "source": "Папка из Project",
+      "value": "Project-lijst"
+    },
+    {
+      "source": "Патрон",
+      "value": "Patroon"
+    },
+    {
+      "source": "Пауза анимации",
+      "value": "Animatie pauzeren"
+    },
+    {
+      "source": "Первое действие пустой библиотеки должно быть «Всё тело». Сначала добавь базовую анимацию, затем жесты отдельных частей.",
+      "value": "De eerste actie van een lege bibliotheek moet zijn “Het hele lichaam”."
+    },
+    {
+      "source": "Первое действие — базовое. Одноразовые действия могут автоматически возвращаться к нему.",
+      "value": "De eerste actie is de basis. Eenmalige acties kunnen automatisch terugkeren."
+    },
+    {
+      "source": "Передвинуть twist-кости",
+      "value": "Beweeg de twist-boten"
+    },
+    {
+      "source": "Перезаписать исходный .anim с резервной копией",
+      "value": "Het oorspronkelijke.anim opnieuw schrijven met een reservekopie"
+    },
+    {
+      "source": "Перезарядить",
+      "value": "Overladen"
+    },
+    {
+      "source": "Перезарядка",
+      "value": "Herladen"
+    },
+    {
+      "source": "Перейти в FK",
+      "value": "Ga naar FK"
+    },
+    {
+      "source": "Перейти в IK",
+      "value": "Verhuizen naar IK"
+    },
+    {
+      "source": "Переместить выбранные кости",
+      "value": "Verplaats de gewenste botten"
+    },
+    {
+      "source": "Переместить левую руку",
+      "value": "Linkerarm verplaatsen"
+    },
+    {
+      "source": "Переместить оружие",
+      "value": "Wapen verplaatsen"
+    },
+    {
+      "source": "Переместить правую руку",
+      "value": "Rechterarm verplaatsen"
+    },
+    {
+      "source": "Переместить точку хвата",
+      "value": "Verplaatsen van het punt"
+    },
+    {
+      "source": "Перемещай кисть, стопу или таз. Для этого сустава выбери инструмент «Вращение».",
+      "value": "Verplaats de handdoek, de voet of het been."
+    },
+    {
+      "source": "Перемещение",
+      "value": "Verplaatsen"
+    },
+    {
+      "source": "Перемотай кадр и исправь кости в 3D или Scene. Во время перетаскивания воспроизведение приостанавливается. Исходное движение остальных костей сохраняется.",
+      "value": "Draag het scherm om en maak de botten 3D of Scene."
+    },
+    {
+      "source": "Перенесено правок: {0}.",
+      "value": "Gekopieerde wijzigingen: {0}."
+    },
+    {
+      "source": "Перенести клипы из библиотеки…",
+      "value": "De video's van de bibliotheek..."
+    },
+    {
+      "source": "Перенести оружие",
+      "value": "Verplaatsen van wapens"
+    },
+    {
+      "source": "Перетащи кость из Hierarchy в нужную роль. Или выбери её в 3D и нажми ← у роли. * — обязательный сустав. Соответствие сохраняется на объекте ручного скелета.",
+      "value": "Trek het been van hierarchie naar de juiste rol. Of kies het in 3D en klik op ← bij de rol."
+    },
+    {
+      "source": "Перетащи модель в поле «Персонаж» сверху или выбери объект в Hierarchy и нажми «Из Hierarchy». Затем выбери инструмент слева.",
+      "value": "Draag het model naar het veld “Persoon” boven of kies een object in Hierarchy en klik op “Van Hierarchy”. Kies vervolgens het instrument links."
+    },
+    {
+      "source": "Перетащи модель из Project или персонажа из Hierarchy в поле сверху.",
+      "value": "Sleep een model uit Project of een personage uit Hierarchy naar het veld hierboven."
+    },
+    {
+      "source": "Перетащи модель со скелетом в сцену и выбери объект с Animator.",
+      "value": "Trek het model met het skelet naar het podium en kies het voorwerp uit de Animator."
+    },
+    {
+      "source": "Перетащи оружие в 3D-окне.",
+      "value": "Sleep het wapen in de 3D-weergave."
+    },
+    {
+      "source": "Перетащи папку из Project в источник. FBX, .anim и клипы контроллеров собираются без повторов. Выбери персонажа: несовместимые клипы оружия не будут добавлены к телу. Для каждого клипа можно выбрать отдельную часть тела.",
+      "value": "Draag de folder van Project naar de bron. FBX,.anim en controller clips worden zonder herhaling verzameld. Kies een personage: niet-compatibele wapen clips worden niet toegevoegd aan het lichaam. Voor elke clip kun je een afzonderlijk lichaamsdeel kiezen."
+    },
+    {
+      "source": "Перетащи разделитель слева, чтобы изменить ширину панели.",
+      "value": "Trek de splitter naar links om de breedte van het paneel te veranderen."
+    },
+    {
+      "source": "Перетащи сюда корень персонажа из Hierarchy или модель из Project.",
+      "value": "Trek hier de wortel van een personage uit de Hiërarchie of een model uit het Project naartoe."
+    },
+    {
+      "source": "Переход IK/FK, сек.",
+      "value": "IK/FK overstap, sec."
+    },
+    {
+      "source": "Переход, сек.",
+      "value": "De overstap, sec."
+    },
+    {
+      "source": "Персонаж",
+      "value": "Personage"
+    },
+    {
+      "source": "Персонаж в сцене",
+      "value": "Een personage op het toneel"
+    },
+    {
+      "source": "Персонаж не выбран",
+      "value": "Persoon niet geselecteerd"
+    },
+    {
+      "source": "Плавность переходов",
+      "value": "Vloeibaarheid van overgangen"
+    },
+    {
+      "source": "Плавность, сек.",
+      "value": "Vloeiend, sec."
+    },
+    {
+      "source": "По отдельности",
+      "value": "Afzonderlijk"
+    },
+    {
+      "source": "По отдельности меняются выбранные кости. Зеркально правка повторяется на противоположной стороне.",
+      "value": "De gewenste botten veranderen afzonderlijk."
+    },
+    {
+      "source": "Повернуть оружие",
+      "value": "Wapen draaien"
+    },
+    {
+      "source": "Поворот",
+      "value": "Draaien"
+    },
+    {
+      "source": "Поворот (град.)",
+      "value": "Draai (stad)"
+    },
+    {
+      "source": "Поворот в мире",
+      "value": "De ommekeer van de wereld"
+    },
+    {
+      "source": "Поворот вокруг оси °",
+      "value": "Draai om de as °"
+    },
+    {
+      "source": "Поворот головы • скелет",
+      "value": "Draaiing van het hoofd • skelet"
+    },
+    {
+      "source": "Поворот головы, °",
+      "value": "Draaiing van het hoofd"
+    },
+    {
+      "source": "Поворот корпуса, °",
+      "value": "Draaiing van het hoes, °"
+    },
+    {
+      "source": "Поворот кости (лок.), град.",
+      "value": "De omkering van de botten (lok.), de neerslag."
+    },
+    {
+      "source": "Поворот крепления",
+      "value": "Bevestigingsomkeer"
+    },
+    {
+      "source": "Поворот рига",
+      "value": "Rijga omdraai"
+    },
+    {
+      "source": "Поворот сустава",
+      "value": "Gelenk omdraai"
+    },
+    {
+      "source": "Поворот, °",
+      "value": "Draaiing, °"
+    },
+    {
+      "source": "Повторяет клип по кругу и удерживает персонажа в кадре. Высота прыжка сохраняется.",
+      "value": "Herhaalt de clip rond en houdt de personage in beeld. De hoogte van de sprong blijft."
+    },
+    {
+      "source": "Повторяется имя кости: ",
+      "value": "Herhaal de naam van het bot: "
+    },
+    {
+      "source": "Повторяется имя кости: {0}",
+      "value": "Herhaal de naam van de bot: {0}"
+    },
+    {
+      "source": "Повторяется имя объекта: ",
+      "value": "Herhaal de naam van het object: "
+    },
+    {
+      "source": "Повторяется имя объекта: {0}",
+      "value": "Herhaaldelijk het object: {0}"
+    },
+    {
+      "source": "Повторяется роль: ",
+      "value": "Herhaaldelijk: "
+    },
+    {
+      "source": "Повторяется роль: {0}",
+      "value": "Herhaalde rol: {0}"
+    },
+    {
+      "source": "Повторять по кругу",
+      "value": "Herhalen in een cirkel"
+    },
+    {
+      "source": "Подгони суставы, проверь опорную позу и сохрани готового персонажа.",
+      "value": "Pas de gewrichten aan, controleer de rustpose en sla je personage op."
+    },
+    {
+      "source": "Подгонка по анатомическим точкам",
+      "value": "Verkrijging op anatomische punten"
+    },
+    {
+      "source": "Подгонка применена: положение тела и суставов сохранено. Теперь можно проверять анимации.",
+      "value": "Het is de vormgeving die gebruikt wordt om de lichaams- en gewrichtspositie te behouden."
+    },
+    {
+      "source": "Подгонка скелета",
+      "value": "Skelet passend maken"
+    },
+    {
+      "source": "Подгонка скелета не применена. В Character Studio открой «Подгонка скелета» и нажми «Применить новые суставы».",
+      "value": "In Character Studio open je 'Skelettestorting' en klik op 'Nieuwe gewrichten toepassen'."
+    },
+    {
+      "source": "Подгонка суставов ещё не применена. Тело зафиксировано, Animator приостановлен.",
+      "value": "We hebben nog geen gewrichtssnijding, het lichaam is aangetroffen, Animator is opgeschort."
+    },
+    {
+      "source": "Подгонка: копия меша",
+      "value": "Verpakking: kopieën belemmeren"
+    },
+    {
+      "source": "Подготовка персонажа",
+      "value": "Personage instellen"
+    },
+    {
+      "source": "Подготовлены отдельные Humanoid-копии: ",
+      "value": "Er zijn afzonderlijke Humanoid-kopieën bereid: "
+    },
+    {
+      "source": "Подготовлены отдельные Humanoid-копии: {0}. Исходники сохранены.",
+      "value": "{0} is een afzonderlijke Humanoid-kopie."
+    },
+    {
+      "source": "Подготовь персонажа, посмотри движение и сохрани результат.",
+      "value": "Stel je personage in, bekijk de beweging en sla je werk op."
+    },
+    {
+      "source": "Поддерживаются FBX и .anim. Другие форматы сначала импортируй в Unity подходящим импортёром.",
+      "value": "Het ondersteunt FBX en.anim. De andere formaten moeten eerst door een geschikte importeur in Unity worden ingevoerd."
+    },
+    {
+      "source": "Подогнать Manny под мою модель…",
+      "value": "Manny's model te volgen..."
+    },
+    {
+      "source": "Подогнать пальцы к коллайдерам оружия",
+      "value": "Je vingers naar de wapen-collaïders."
+    },
+    {
+      "source": "Подогнать пальцы к рукоятке",
+      "value": "De vingers aan de handvat trekken"
+    },
+    {
+      "source": "Подогнать по анатомическим точкам",
+      "value": "Op de anatomische punten achtervolgen"
+    },
+    {
+      "source": "Подогнать родной скелет Manny",
+      "value": "De skelet van Manny halen."
+    },
+    {
+      "source": "Подогнать скелет вручную",
+      "value": "Het skelet handmatig achterhalen"
+    },
+    {
+      "source": "Подогнать скелет по точкам",
+      "value": "Het skelet achtervolgen op de punten"
+    },
+    {
+      "source": "Подогнать суставы без деформации",
+      "value": "De gewrichten zonder vervorming achterhalen"
+    },
+    {
+      "source": "Подогнать суставы по Humanoid",
+      "value": "De gewrichten volgen via Humanoid"
+    },
+    {
+      "source": "Подогнать суставы под меш",
+      "value": "De gewrichten onder het zakje halen"
+    },
+    {
+      "source": "Подсказка локтя",
+      "value": "De aanwijzing van de elleboog"
+    },
+    {
+      "source": "Подстраивает родные кости Manny под модель и назначает клипы Manny в формате Humanoid.",
+      "value": "Hij past Manny's eigen botten op een model en geeft Manny's clips in Humanoid-formaat."
+    },
+    {
+      "source": "Подъём с живота",
+      "value": "Opstaan uit de buik"
+    },
+    {
+      "source": "Подъём со спины",
+      "value": "Opstaan van achteren."
+    },
+    {
+      "source": "Поза и IK",
+      "value": "Pose en IK"
+    },
+    {
+      "source": "Поза изменена. Нажми «Записать позу», чтобы сохранить её в текущем кадре.",
+      "value": "De houding is veranderd. Klik op  · Leg de houding op om deze in het huidige beeld te bewaren."
+    },
+    {
+      "source": "Поза сохранена. Выбирай и вращай отдельные кости. Для IK нажми «IK • без скачка».",
+      "value": "Selecteer en draai de verschillende botten."
+    },
+    {
+      "source": "Позвоночник",
+      "value": "De ruggengraat"
+    },
+    {
+      "source": "Позиция",
+      "value": "Positie"
+    },
+    {
+      "source": "Позиция (лок.)",
+      "value": "Positie (lok.)"
+    },
+    {
+      "source": "Позиция в мире",
+      "value": "Positie in de wereld"
+    },
+    {
+      "source": "Позиция сустава",
+      "value": "Gelijkpositie"
+    },
+    {
+      "source": "Поиск",
+      "value": "Zoeken"
+    },
+    {
+      "source": "Показать в Scene",
+      "value": "Tonen in Scene"
+    },
+    {
+      "source": "Показать демо ходьбы",
+      "value": "Een demo van het lopen laten zien"
+    },
+    {
+      "source": "Показать состояние",
+      "value": "Voorbeeld van toestand"
+    },
+    {
+      "source": "Показывать",
+      "value": "Het tonen"
+    },
+    {
+      "source": "Показывать крепления и IK-цели",
+      "value": "Vertoon bevestigingen en IK-doelstellingen"
+    },
+    {
+      "source": "Показывать цвета весов",
+      "value": "Kleuren van gewichten weergeven"
+    },
+    {
+      "source": "Покачивание",
+      "value": "Winkelen"
+    },
+    {
+      "source": "Положение крепления в кисти",
+      "value": "De plaats van de bevestiging in de borstel"
+    },
+    {
+      "source": "Положение предмета",
+      "value": "De plaats van het voorwerp"
+    },
+    {
+      "source": "Полуширина плеч / рост",
+      "value": "Halve schouderbreedte / hoogte"
+    },
+    {
+      "source": "Помощь всего тела",
+      "value": "Het hele lichaam helpt"
+    },
+    {
+      "source": "После подгонки поверхность сжимается сильнее в движении («",
+      "value": "Na het aanpakken wordt het oppervlak sterker in beweging samengeperst ( ⁇"
+    },
+    {
+      "source": "После подгонки поверхность сжимается сильнее в движении («{0}»). Уточни суставы или отмени подгонку. Черновик сохранён.",
+      "value": "Na het aanpassen wordt het oppervlak sterker in beweging samengeperst ( “{0}” )."
+    },
+    {
+      "source": "Поставь время → поверни кость в 3D-окне или Scene → «Записать позу». Повтори в другом кадре. Между ключами строится плавное движение. Выбранная область определяет, какие части тела записывать.",
+      "value": "Plaats de tijd → draai het bot in een 3D-venster of Scene →  · Teken de houding op. Herhaal in een ander beeld."
+    },
+    {
+      "source": "Поставь время, измени позу и запиши ключевой кадр.",
+      "value": "Kies een tijdstip, pas de pose aan en leg een keyframe vast."
+    },
+    {
+      "source": "Потяни кисть или цветную стрелку, чтобы переместить руку.",
+      "value": "Sleep de hand of een gekleurde pijl om de arm te verplaatsen."
+    },
+    {
+      "source": "Правая ",
+      "value": "Rechts "
+    },
+    {
+      "source": "Правая кисть",
+      "value": "De rechterborsel"
+    },
+    {
+      "source": "Правая рука",
+      "value": "Rechterarm"
+    },
+    {
+      "source": "Правая стопа",
+      "value": "De rechtervoet"
+    },
+    {
+      "source": "Правки сохранены для следующих запусков.",
+      "value": "Wijzigingen opgeslagen voor de volgende sessie."
+    },
+    {
+      "source": "Правое бедро",
+      "value": "Rechts heup."
+    },
+    {
+      "source": "Правое колено",
+      "value": "De rechterknie"
+    },
+    {
+      "source": "Правое плечо",
+      "value": "De rechter schouder"
+    },
+    {
+      "source": "Правые пальцы стопы",
+      "value": "De rechtervinger"
+    },
+    {
+      "source": "Правый локоть",
+      "value": "De rechter nek"
+    },
+    {
+      "source": "Правь готовый клип на выбранном кадре. Автоключ сохраняет изменения выбранных костей после перетаскивания; остальные каналы продолжают исходное движение.",
+      "value": "De auto-sleutel bewaart de veranderingen in de geselecteerde botten na het overtrekken; de rest van de kanalen blijft de oorspronkelijke beweging."
+    },
+    {
+      "source": "Предел наклона звена °",
+      "value": "Behoek limiet °"
+    },
+    {
+      "source": "Предел разрешения 3D-кадра. Пропорции сохраняются при любом размере окна.",
+      "value": "De 3D-resolutie is beperkt. De verhoudingen blijven bij alle ramen."
+    },
+    {
+      "source": "Предел сдвига таза, м",
+      "value": "Beekverplaatsingsgrens, m"
+    },
+    {
+      "source": "Предел угла, °",
+      "value": "Hoekgraad, °"
+    },
+    {
+      "source": "Предмет / prefab",
+      "value": "Voorwerp / prefab"
+    },
+    {
+      "source": "Предмет должен быть прикреплён к правой кисти этого персонажа.",
+      "value": "Het voorwerp moet aan de rechterborsel van het personage worden bevestigd."
+    },
+    {
+      "source": "Предмет следует выбранной кости. Ниже можно настроить IK левой руки для предмета, прикреплённого к правой кисти. IK проверяется в Play Mode.",
+      "value": "Het voorwerp wordt gevolgd door het gekozen bot. Hieronder kunt u de IK van de linkerhand instellen voor het voorwerp dat aan de rechterborsel is bevestigd."
+    },
+    {
+      "source": "Предметы и оружие",
+      "value": "Voorwerpen en wapens"
+    },
+    {
+      "source": "Предпросмотр в 3D",
+      "value": "Voorbeeld in 3D"
+    },
+    {
+      "source": "Предпросмотр в Scene. Можно поставить паузу и двигать ползунок. «Восстановить позу» отменяет временные изменения.",
+      "value": "Preview in Scene. Je kunt een pauze zetten en de glijbaan bewegen."
+    },
+    {
+      "source": "Предпросмотр идёт в 3D-окне и Scene. Пауза сохраняет кадр, Стоп возвращает исходную позу.",
+      "value": "De preview gaat in 3D-venster en Scene, de pauze houdt het beeld vast, de stop geeft de oorspronkelijke houding terug."
+    },
+    {
+      "source": "Предпросмотр остановлен. Настройки целей сохраняются; в игре действует переключатель ниже.",
+      "value": "De doelinstellingen worden bewaard; de schakelaar werkt hieronder in het spel."
+    },
+    {
+      "source": "Предпросмотр сохранённых целей IK",
+      "value": "Voorbekijk van de bewaarde doelstellingen van IK"
+    },
+    {
+      "source": "При перезаписи сохраняется ссылка на .anim; резервная копия остаётся в EditedAnimations.",
+      "value": "Bij het opnieuw opnemen wordt een verwijzing naar.anim bewaard; de reservekopie blijft in EditedAnimations."
+    },
+    {
+      "source": "При расчёте новых весов учитываются цепочки костей и связность поверхности. Старые веса можно перенести по ролям Humanoid и именам. Проверь результат в движении и при необходимости поправь веса вручную. Исходные меши и старые веса сохраняются. При повторной привязке SkinnedMesh используется снимок текущей позы; лицевые blend shapes этой копии не переносятся.",
+      "value": "Bij het berekenen van nieuwe gewichten worden de bottenketens en de verbinding van het oppervlak in rekening gebracht. Oude gewichten kunnen worden overgedragen door Humanoid rollen en namen. Controleer het resultaat in beweging en indien nodig handmatig het gewicht aan te passen. De oorspronkelijke messen en oude gewichten worden bewaard. Bij het herbinden van SkinnedMesh wordt een beeld van de huidige houding gebruikt; de gezichtsblend vormen van deze kopie worden niet overgedragen."
+    },
+    {
+      "source": "Приветствие",
+      "value": "Een groet."
+    },
+    {
+      "source": "Приветствие • скелет",
+      "value": "Groet • skelet"
+    },
+    {
+      "source": "Привязать копию меша",
+      "value": "Een kopie koppelen"
+    },
+    {
+      "source": "Привязка",
+      "value": "De banden"
+    },
+    {
+      "source": "Привязка модели",
+      "value": "Model binden"
+    },
+    {
+      "source": "Привязка отменена. Исходная модель сохранена.",
+      "value": "De band is afgebroken, het originele model is bewaard gebleven."
+    },
+    {
+      "source": "Привязка по поверхности",
+      "value": "Bind op het oppervlak"
+    },
+    {
+      "source": "Привязка сохранена в библиотеке. Нажми «Применить клавиши персонажу».",
+      "value": "De binding is opgeslagen in de bibliotheek."
+    },
+    {
+      "source": "Прикрепить предмет",
+      "value": "Het voorwerp bevestigen"
+    },
+    {
+      "source": "Прикрепляй предметы к костям и настраивай двуручный хват.",
+      "value": "Bevestig voorwerpen aan botten en stel een tweehandige greep in."
+    },
+    {
+      "source": "Применено привязок: ",
+      "value": "Gebruikte banden: "
+    },
+    {
+      "source": "Применено привязок: {0}. Сохрани сцену. Клавиши работают в Play с фокусом на Game.",
+      "value": "{0} is in Play, de knoppen werken met een focus op Game."
+    },
+    {
+      "source": "Примени или отмени текущую подгонку исходного персонажа.",
+      "value": "Gebruik of stop de huidige aanpassing van het personage."
+    },
+    {
+      "source": "Примени или отмени текущую подгонку перед сохранением prefab.",
+      "value": "Gebruik of stop de huidige aanpassing voordat je de prefab bewaart."
+    },
+    {
+      "source": "Примени набор и включи Play.",
+      "value": "Gebruik de set en speel."
+    },
+    {
+      "source": "Примени набор, включи Play и выбери того же персонажа.",
+      "value": "Gebruik de set, speel en kies dezelfde personage."
+    },
+    {
+      "source": "Применить библиотеку анимаций",
+      "value": "Gebruik de animatiebibliotheek"
+    },
+    {
+      "source": "Применить клавиши персонажу",
+      "value": "Gebruik de personage-toetsen"
+    },
+    {
+      "source": "Применить назначения к этому скелету",
+      "value": "Gebruik de toewijzingen voor dit skelet"
+    },
+    {
+      "source": "Применить новые суставы",
+      "value": "Gewrichtswijzigingen toepassen"
+    },
+    {
+      "source": "Применить новый Avatar",
+      "value": "Een nieuwe Avatar toepassen"
+    },
+    {
+      "source": "Применить подгонку",
+      "value": "Gebruik de aanpassing"
+    },
+    {
+      "source": "Применить ручное соответствие",
+      "value": "Handmatig toepassen"
+    },
+    {
+      "source": "Применять IK в игре",
+      "value": "IK gebruiken in het spel"
+    },
+    {
+      "source": "Приостановить Animator для подгонки",
+      "value": "Animator opschorten om te passen"
+    },
+    {
+      "source": "Прицеливание",
+      "value": "Doelstelling"
+    },
+    {
+      "source": "Проверить качество весов",
+      "value": "Gewichtkwaliteit controleren"
+    },
+    {
+      "source": "Продолжить подгонку",
+      "value": "Doorgaan met het aanpassen"
+    },
+    {
+      "source": "Продолжить подгонку скелета",
+      "value": "Het skelet verder aanpakken"
+    },
+    {
+      "source": "Пропускать повторные клипы и части тела",
+      "value": "Herhalende clips en lichaamsdelen missen"
+    },
+    {
+      "source": "Профили скелетов",
+      "value": "Profielen van skeletten"
+    },
+    {
+      "source": "Профиль имён",
+      "value": "Naamprofiel"
+    },
+    {
+      "source": "Профиль перезарядки",
+      "value": "Verladen profiel"
+    },
+    {
+      "source": "Проходы сглаживания",
+      "value": "Glijden doorgangen"
+    },
+    {
+      "source": "Процедурная заготовка для Humanoid или Generic с CharacterAnimationRig. Ходьба на месте, без фиксации стоп.",
+      "value": "Procedure voor een Humanoid of Generic met CharacterAnimationRig."
+    },
+    {
+      "source": "Пружины костей",
+      "value": "Bestenbrood"
+    },
+    {
+      "source": "Прыжок",
+      "value": "Springen."
+    },
+    {
+      "source": "Пульсация мышц",
+      "value": "Pulsatie van spieren"
+    },
+    {
+      "source": "Пустой Humanoid",
+      "value": "Lege Humanoid"
+    },
+    {
+      "source": "Пустой клип.",
+      "value": "Een lege video."
+    },
+    {
+      "source": "Пустой клип: ",
+      "value": "Een videoclip: "
+    },
+    {
+      "source": "Пустой клип: {0}",
+      "value": "Vrije video: {0}"
+    },
+    {
+      "source": "РАЗМЕЩЕНИЕ И ОСИ",
+      "value": "De Axis en de Oeksen"
+    },
+    {
+      "source": "РАСШИРЕННЫЙ HUMANOID",
+      "value": "GESTEED HUMANOID"
+    },
+    {
+      "source": "РУЧНАЯ КИСТЬ ВЕСОВ",
+      "value": "HANDBOEK VESEN"
+    },
+    {
+      "source": "Радиус в мире",
+      "value": "Radius in de wereld"
+    },
+    {
+      "source": "Размер массива весов не соответствует мешу.",
+      "value": "Het gewichtsmassa is niet goed voor de schors."
+    },
+    {
+      "source": "Разместить twist-кости",
+      "value": "Verplaats de twist-boten"
+    },
+    {
+      "source": "Ракурс",
+      "value": "Camerahoek"
+    },
+    {
+      "source": "Распаковать этот риг для изменения иерархии",
+      "value": "Deze rijk te verwisselen om de hiërarchie te veranderen"
+    },
+    {
+      "source": "Распределение по цепочкам костей",
+      "value": "Verdeling over bottenketens"
+    },
+    {
+      "source": "Рассчитать новые веса",
+      "value": "Nieuwe gewichten berekenen"
+    },
+    {
+      "source": "Редактировать кости и ключи…",
+      "value": "Bewerken van botten en sleutels..."
+    },
+    {
+      "source": "Редактируй библиотеку вне режима Play.",
+      "value": "Bewerk de bibliotheek buiten Play."
+    },
+    {
+      "source": "Редактор",
+      "value": "Editor"
+    },
+    {
+      "source": "Редактор анимации",
+      "value": "Animatie-editor"
+    },
+    {
+      "source": "Режим «На месте» включён. Клип повторяется по кругу.",
+      "value": "De “In plaats” -modus is ingeschakeld."
+    },
+    {
+      "source": "Режим «На месте» выключен.",
+      "value": "De 'On the spot' is uitgeschakeld."
+    },
+    {
+      "source": "Режим: FK · поза редактируется",
+      "value": "Modus: FK · stand wordt bewerkt"
+    },
+    {
+      "source": "Режим: IK · предпросмотр включён",
+      "value": "Modus: IK · voorbekijk ingeschakeld"
+    },
+    {
+      "source": "Риг для модели…",
+      "value": "Model riggen…"
+    },
+    {
+      "source": "Риг распакован в сцене. Теперь можно менять родительские связи. Файл исходного prefab сохранён.",
+      "value": "De rig is ontdoofd in de scène, je kunt nu je ouderschapsverbindingen veranderen, het originele prefab bestand is bewaard gebleven."
+    },
+    {
+      "source": "Рисовать веса",
+      "value": "Gewicht tekenen"
+    },
+    {
+      "source": "Родитель должен быть другой костью этого рига. Циклическая связь запрещена.",
+      "value": "De ouder moet een ander bot van deze rijk zijn."
+    },
+    {
+      "source": "Родитель должен находиться внутри ручного скелета.",
+      "value": "De ouder moet in het handskelet zitten."
+    },
+    {
+      "source": "Родитель кости изменён с сохранением её положения в мире.",
+      "value": "De ouder van het bot is veranderd met het behoud van haar positie in de wereld."
+    },
+    {
+      "source": "Родитель оружия",
+      "value": "De vader van het wapen"
+    },
+    {
+      "source": "Родитель сустава",
+      "value": "Ouders van het gewricht"
+    },
+    {
+      "source": "Родной скелет Manny подогнан. Новый prefab сохранён, Humanoid-клипы готовы к просмотру.",
+      "value": "Manny's eigen skelet is opgedraaid, de nieuwe prefab is bewaard gebleven, de Humanoid-clips zijn klaar om te zien."
+    },
+    {
+      "source": "Розовые цели — кисти и стопы, жёлтые — локти и колени, зелёная — таз. Перемещай их в 3D или Scene. Сгиб управляется отдельной жёлтой целью.",
+      "value": "Roze doelen  ·  brushes en voeten, gele doelen en knieën, groene doelen  ·  vaas. Verplaats ze naar 3D of Scene."
+    },
+    {
+      "source": "Роли костей отличаются от черновика. Открой исходный клип для правки на текущем персонаже.",
+      "value": "De rol van de botten is anders dan de schets."
+    },
+    {
+      "source": "Ручной скелет",
+      "value": "Handskelet"
+    },
+    {
+      "source": "СКЕЛЕТ И МЕШ",
+      "value": "SCHELET en MES"
+    },
+    {
+      "source": "Сбоку",
+      "value": "Zijkant"
+    },
+    {
+      "source": "Сбросить выбранное",
+      "value": "Selectie herstellen"
+    },
+    {
+      "source": "Сбросить клавишу",
+      "value": "Schakelaar verwijderen"
+    },
+    {
+      "source": "Свободно",
+      "value": "Vrije."
+    },
+    {
+      "source": "Свободное вращение трекболом, выбранная ось в системе координат сверху или крен вокруг направления взгляда. Цветные кольца можно перетаскивать.",
+      "value": "Vrije rotatie van een trekboel, een gekozen as in het coördinatenstelsel van boven of een scharnier rond de richting van het oog."
+    },
+    {
+      "source": "Свои кости и иерархия",
+      "value": "Zijn beenderen en hiërarchie"
+    },
+    {
+      "source": "Свой Humanoid-шаблон",
+      "value": "Mijn Humanoid-sjabloon"
+    },
+    {
+      "source": "Сгиб",
+      "value": "Buig"
+    },
+    {
+      "source": "Сгладить веса",
+      "value": "Gewicht verzachten"
+    },
+    {
+      "source": "Сгладить веса на новой копии",
+      "value": "Gewicht op een nieuwe kopie"
+    },
+    {
+      "source": "Сглаживание весов",
+      "value": "Gewichten gladderen"
+    },
+    {
+      "source": "Сглаживание отменено. Веса не изменены.",
+      "value": "Het glijden is ingetrokken, het gewicht is niet veranderd."
+    },
+    {
+      "source": "Сглаживание по поверхности: ",
+      "value": "Glijden op de oppervlakte: "
+    },
+    {
+      "source": "Сглаживание по поверхности: {0} / {1}",
+      "value": "Glijden op de oppervlakte: {0} / {1}"
+    },
+    {
+      "source": "Сдвиг вглубь, м",
+      "value": "Verplaatst diep, m"
+    },
+    {
+      "source": "Сдвиг всего рига",
+      "value": "Verplaatsing van de hele rijk"
+    },
+    {
+      "source": "Сдвиг при наклоне",
+      "value": "Schuif bij helling"
+    },
+    {
+      "source": "Сдвинуть ключи части тела",
+      "value": "De sleutels van het lichaamsdeel verplaatsen"
+    },
+    {
+      "source": "Сдвинуть на кадр позже",
+      "value": "Verplaats later naar de scherm"
+    },
+    {
+      "source": "Сдвинуть на кадр раньше",
+      "value": "Vervolgens naar het scherm"
+    },
+    {
+      "source": "Сделать базовым",
+      "value": "Maak het basis"
+    },
+    {
+      "source": "Сегмент",
+      "value": "Segment"
+    },
+    {
+      "source": "Сзади",
+      "value": "Achterkant"
+    },
+    {
+      "source": "Сила",
+      "value": "Kracht"
+    },
+    {
+      "source": "Сила поворота",
+      "value": "Draaiend vermogen"
+    },
+    {
+      "source": "Сила позиции",
+      "value": "Kracht van de positie"
+    },
+    {
+      "source": "Сила тяжести",
+      "value": "De zwaartekracht"
+    },
+    {
+      "source": "Синий — вес выбранной кости 0, красный — 1. Создай редактируемую копию меша, включи кисть и рисуй ЛКМ по поверхности в Scene. Alt оставляет управление камерой. Ctrl+Z отменяет мазок. До четырёх костей на вершину; сумма весов нормализуется.",
+      "value": "Blauw  ·  gewicht van het geselecteerde bot 0, rood  ·  1. Maak een bewerkbare kopie van de hindernis door de borst en het teken van de LCM op de oppervlakte in Scene te plaatsen. Alt laat de controle van de camera achter. Ctrl+Z verwijdert de smeer. Tot vier botten aan de top; de hoeveelheid gewichten normaliseert."
+    },
+    {
+      "source": "Система координат вращения и перемещения. Свободно — трекбол; цветные кольца — вращение вокруг конкретной оси.",
+      "value": "Het is een systeem van coördinaten van rotatie en verplaatsing."
+    },
+    {
+      "source": "Сканировать",
+      "value": "Scannen"
+    },
+    {
+      "source": "Скелет",
+      "value": "Skelet"
+    },
+    {
+      "source": "Скелет + меш",
+      "value": "Skelet + zak"
+    },
+    {
+      "source": "Скелет отдельно",
+      "value": "Skelet apart"
+    },
+    {
+      "source": "Скелет сохранён: ",
+      "value": "Het skelet is bewaard: "
+    },
+    {
+      "source": "Скелет сохранён: {0}",
+      "value": "Het skelet is opgeslagen: {0}"
+    },
+    {
+      "source": "Скелет уже есть → открыть в Studio",
+      "value": "Het skelet is al beschikbaar → open in Studio"
+    },
+    {
+      "source": "Скорость",
+      "value": "Snelheid"
+    },
+    {
+      "source": "Скорость реакции",
+      "value": "Reactie snelheid"
+    },
+    {
+      "source": "Скрыть использованный черновик",
+      "value": "Verberg het gebruikte schema"
+    },
+    {
+      "source": "Скрыть исходную модель",
+      "value": "Verberg het model"
+    },
+    {
+      "source": "Скрыть исходную модель после создания",
+      "value": "Verberg het model na het maken"
+    },
+    {
+      "source": "Скрыть исходную модель после создания копии",
+      "value": "Verberg het model na het maken van een kopie"
+    },
+    {
+      "source": "Слои поверхности",
+      "value": "Oppervlakte lagen"
+    },
+    {
+      "source": "Слой ECA_WeaponIK должен быть последним, с IK Pass. Пересоздай контроллер через Studio.",
+      "value": "De ECA_WeaponIK-laag moet de laatste zijn met de IK Pass."
+    },
+    {
+      "source": "Слой действия отсутствует в контроллере.",
+      "value": "Er is geen actielaag in de controller."
+    },
+    {
+      "source": "Смещение",
+      "value": "Verplaatsing"
+    },
+    {
+      "source": "Смещение (лок.)",
+      "value": "Lokale offset"
+    },
+    {
+      "source": "Смещение вращения °",
+      "value": "Verplaatsing van de omloop °"
+    },
+    {
+      "source": "Смещение крепления",
+      "value": "Verplaatsing van de bevestiging"
+    },
+    {
+      "source": "Смещение позиции",
+      "value": "Positie verplaatsen"
+    },
+    {
+      "source": "Сначала выбери библиотеку анимаций.",
+      "value": "Kies eerst een bibliotheek met animaties."
+    },
+    {
+      "source": "Сначала выбери персонажа в сцене.",
+      "value": "Kies eerst een personage."
+    },
+    {
+      "source": "Сначала выйди из Play.",
+      "value": "Kom eerst uit Play."
+    },
+    {
+      "source": "Сначала добавь скелет через «Добавить Humanoid».",
+      "value": "Voeg eerst het skelet toe via “Voeg Humanoid”."
+    },
+    {
+      "source": "Сначала заверши текущую подгонку.",
+      "value": "Eerst moet je de huidige training afmaken."
+    },
+    {
+      "source": "Сначала исправь стороны Humanoid.",
+      "value": "Eerst moet je de zijde van de Humanoid rechtzetten."
+    },
+    {
+      "source": "Сначала останови предпросмотр в окне Animation Unity.",
+      "value": "Eerst stop je de preview in het Animation Unity-venster."
+    },
+    {
+      "source": "Сначала отметь точки на модели и назначь роли скелета.",
+      "value": "Maak eerst de punten op het model en bepaal de rol van het skelet."
+    },
+    {
+      "source": "Сначала прикрепи предмет к правой кисти через сокет.",
+      "value": "Je moet het voorwerp eerst aan je rechterborsel bevestigen via een sok."
+    },
+    {
+      "source": "Сначала примени библиотеку Studio. AnimatorOverrideController здесь не поддерживается.",
+      "value": "Gebruik eerst de Studio-bibliotheek. AnimatorOverrideController wordt hier niet ondersteund."
+    },
+    {
+      "source": "Сначала примени или отмени подгонку в разделе «01 Подгонка скелета».",
+      "value": "Gebruik of stop eerst de training in de rubriek “01 Skeletontwikkeling”."
+    },
+    {
+      "source": "Сначала примени или отмени текущую подгонку меша.",
+      "value": "Eerst kan je de huidige aanpassing gebruiken of annuleren."
+    },
+    {
+      "source": "Сначала примени подгонку скелета в разделе «01 Подгонка скелета».",
+      "value": "Gebruik het skelet eerst in de rubriek  · 01 Skeletten aanpassen."
+    },
+    {
+      "source": "Сначала примени положительный ненулевой масштаб модели. Отрицательный масштаб для автопривязки не поддерживается.",
+      "value": "Eerst gebruik je een positief niet-nul schaal model."
+    },
+    {
+      "source": "Сначала примени эту библиотеку в Studio, затем назначь клавиши.",
+      "value": "Gebruik deze bibliotheek eerst in de Studio, en zet de toetsen toe."
+    },
+    {
+      "source": "Сначала создай IK-контролы.",
+      "value": "Maak eerst IK-controles."
+    },
+    {
+      "source": "Сначала создай библиотеку.",
+      "value": "Maak eerst een bibliotheek."
+    },
+    {
+      "source": "Сначала создай или выбери библиотеку.",
+      "value": "Maak of kies eerst een bibliotheek."
+    },
+    {
+      "source": "Сначала создай редактируемую копию меша.",
+      "value": "Maak eerst een bewerkbare kopie van de hindernis."
+    },
+    {
+      "source": "Сначала создай риг или выбери готового персонажа в Hierarchy.",
+      "value": "Maak eerst een rig of kies een klaar karakter in de Hierarchy."
+    },
+    {
+      "source": "Снять выбор",
+      "value": "De keuze verwijderen"
+    },
+    {
+      "source": "Снять жесты",
+      "value": "Gesten verwijderen"
+    },
+    {
+      "source": "События деталей",
+      "value": "De gebeurtenissen van de details"
+    },
+    {
+      "source": "События требуют компонентов исходного набора. Отключение действует на экспортированную копию.",
+      "value": "De gebeurtenissen vereisen de componenten van de oorspronkelijke set. De schakeling werkt op de uitgevoerde kopie."
+    },
+    {
+      "source": "Совмести новый меш с Manny в его исходной позе. Команда создаёт prefab с родными костями и клипами.",
+      "value": "Het team maakt een prefab met eigen botten en clips."
+    },
+    {
+      "source": "Совместить IK-цели с позой",
+      "value": "IK-doelstellingen combineren met een houding"
+    },
+    {
+      "source": "Совместить ручной риг",
+      "value": "Handmatige rijgen combineren"
+    },
+    {
+      "source": "Совместить скелет с моделью",
+      "value": "Schakel samen met model"
+    },
+    {
+      "source": "Совпадающие точки получат новые смещения. Остальные правки в целевом состоянии сохранятся.",
+      "value": "Overeenkomende punten krijgen nieuwe offsets. Andere wijzigingen in de doeltoestand blijven behouden."
+    },
+    {
+      "source": "Создай библиотеку и демо-персонажа или выбери свою модель со скелетом.",
+      "value": "Maak een bibliotheek en een demo of kies een model met een skelet."
+    },
+    {
+      "source": "Создай библиотеку, чтобы начать",
+      "value": "Maak een bibliotheek om te beginnen."
+    },
+    {
+      "source": "Создай и настрой точки хвата.",
+      "value": "Maak ook een puntje van de hand."
+    },
+    {
+      "source": "Создай независимый черновик, выставь суставы поверх модели, затем привяжи копию тела. Left — левая сторона персонажа; +Y вверх, +Z вперёд.",
+      "value": "Maak een onafhankelijke tekening, zet de gewrichten boven het model en bind een kopie van het lichaam aan."
+    },
+    {
+      "source": "Создай новый риг или назначь роли уже существующим костям. После привязки здесь появятся инструменты выбранного раздела.",
+      "value": "Maak een nieuwe rijg, of zet de rollen aan de bestaande botten."
+    },
+    {
+      "source": "Создай позвоночник, пальцы и twist-кости. Подгони риг под модель.",
+      "value": "Maak de ruggengraat, vingers en twistbotten. Pas de rig aan het model aan."
+    },
+    {
+      "source": "Создай физический риг в режиме редактирования.",
+      "value": "Maak een fysieke rit in redigering."
+    },
+    {
+      "source": "Создан Humanoid Avatar по твоим назначениям. Веса существующих мешей не изменены.",
+      "value": "Het is een Humanoid Avatar gemaakt op jouw wijze."
+    },
+    {
+      "source": "Создана копия с твоим скелетом. Проверь движение, поправь веса во вкладке «03 Веса», затем примени анимации через Studio и сохрани prefab.",
+      "value": "Je hebt een kopie gemaakt van je skelet, controleer je beweging, maak een weegschaal in het tabblad “03 Weegschaal”, gebruik de animaties via Studio en bewaar de prefab."
+    },
+    {
+      "source": "Создать Humanoid-копию FBX",
+      "value": "Een Humanoid-kopie van FBX maken"
+    },
+    {
+      "source": "Создать Humanoid-шаблон",
+      "value": "Een Humanoid-sjabloon maken"
+    },
+    {
+      "source": "Создать IK-контролы",
+      "value": "IK-controles maken"
+    },
+    {
+      "source": "Создать Unity под меш",
+      "value": "Unity maken voor een zak"
+    },
+    {
+      "source": "Создать ragdoll",
+      "value": "Een ragdoll maken"
+    },
+    {
+      "source": "Создать анимацию ключами",
+      "value": "Een animatie maken met sleutels"
+    },
+    {
+      "source": "Создать и применить весь набор",
+      "value": "Maak en toepassen van de volledige set"
+    },
+    {
+      "source": "Создать копию весов",
+      "value": "Een kopie maken van de gewichten"
+    },
+    {
+      "source": "Создать крепление",
+      "value": "Een bevestiging maken"
+    },
+    {
+      "source": "Создать крепление и прикрепить предмет",
+      "value": "Een bevestiging maken en een voorwerp bevestigen"
+    },
+    {
+      "source": "Создать новый расширенный скелет",
+      "value": "Een nieuw uitgebreid skelet maken"
+    },
+    {
+      "source": "Создать отдельный скелет",
+      "value": "Een aparte skelet maken"
+    },
+    {
+      "source": "Создать персонажа со скелетом",
+      "value": "Een personage met een skelet maken"
+    },
+    {
+      "source": "Создать привязанную копию персонажа",
+      "value": "Een gekoppelde personage kopie maken"
+    },
+    {
+      "source": "Создать профиль перезарядки",
+      "value": "Een herladen profiel maken"
+    },
+    {
+      "source": "Создать расширенный Humanoid",
+      "value": "Een uitgebreid Humanoid maken"
+    },
+    {
+      "source": "Создать редактируемую копию меша",
+      "value": "Het maken van een bewerkte kopie is onmogelijk"
+    },
+    {
+      "source": "Создать скелет",
+      "value": "Een skelet maken"
+    },
+    {
+      "source": "Создать скелет Unity под меш",
+      "value": "Een Unity-skelet maken voor een zak"
+    },
+    {
+      "source": "Создать скелет и привязать копию модели",
+      "value": "Skelet maken en modelkopie binden"
+    },
+    {
+      "source": "Создать точки кисти и локтя на предмете",
+      "value": "Brush- en kniepunten maken op het voorwerp"
+    },
+    {
+      "source": "Создать точки хвата",
+      "value": "Het creëren van een aanhangpunt"
+    },
+    {
+      "source": "Создать физические тела Humanoid",
+      "value": "Het maken van fysieke lichamen Humanoid"
+    },
+    {
+      "source": "Создать черновик Humanoid под модель",
+      "value": "Een Humanoid schets maken voor een model"
+    },
+    {
+      "source": "Создать черновик из профиля",
+      "value": "Een profiel schets maken"
+    },
+    {
+      "source": "Создать шарнирного персонажа",
+      "value": "Schrijf een personage op"
+    },
+    {
+      "source": "Состояние анимации",
+      "value": "Animatietoestand"
+    },
+    {
+      "source": "Состояние действия отсутствует в локальном контроллере.",
+      "value": "De actie staat niet in de lokale controller."
+    },
+    {
+      "source": "Сохранение take сохраняет ключи; экспорт создаёт отдельный AnimationClip. После добавления в библиотеку примени набор в Studio. Частичные take будут играть отдельным слоем. Для цикла запиши одинаковую позу в начале и конце.",
+      "value": "De take-opslag bewaart de sleutels; de export creëert een aparte AnimationClip. Na het toevoegen aan de bibliotheek, gebruik de set in Studio."
+    },
+    {
+      "source": "Сохранение применяет новый контроллер. Название, клавиша и слой заменяемого действия сохраняются. Черновик можно продолжить через поле Take.",
+      "value": "De opslag wordt uitgevoerd door een nieuwe controller. De naam, de toetsen en de laag van de vervangende actie worden bewaard."
+    },
+    {
+      "source": "Сохранено и применено: ",
+      "value": "Ge bewaard en gebruikt: "
+    },
+    {
+      "source": "Сохранено и применено: {0}",
+      "value": "Ge bewaard en gebruikt: {0}"
+    },
+    {
+      "source": "Сохранено: ",
+      "value": "Gespaard: "
+    },
+    {
+      "source": "Сохранено: {0}",
+      "value": "Gestoord: {0}"
+    },
+    {
+      "source": "Сохранить",
+      "value": "Opslaan"
+    },
+    {
+      "source": "Сохранить take",
+      "value": "Bewaar take"
+    },
+    {
+      "source": "Сохранить веса",
+      "value": "Gewicht bewaren"
+    },
+    {
+      "source": "Сохранить дочерние суставы",
+      "value": "Bewaren van dochtergewrichten"
+    },
+    {
+      "source": "Сохранить мировую позу",
+      "value": "Het behoud van de wereldpositie"
+    },
+    {
+      "source": "Сохранить новым действием и применить",
+      "value": "Het bewaren en toepassen van een nieuwe actie"
+    },
+    {
+      "source": "Сохранить опорную позу twist",
+      "value": "Bewaren van de twist-opstand"
+    },
+    {
+      "source": "Сохранить персонажа в отдельный prefab",
+      "value": "Een personage in een aparte prefab bewaren"
+    },
+    {
+      "source": "Сохранить положение скелета",
+      "value": "Bewaar het schakel"
+    },
+    {
+      "source": "Сохранить правки",
+      "value": "Wijzigingen opslaan"
+    },
+    {
+      "source": "Сохранить редакцию клипа",
+      "value": "Het bewerken van de video bewaren"
+    },
+    {
+      "source": "Сохранить скелет как prefab",
+      "value": "Het skelet als prefab bewaren"
+    },
+    {
+      "source": "Сохранить сторону крепления",
+      "value": "Bewaren van de kant van de bevestiging"
+    },
+    {
+      "source": "Сохранить существующие веса",
+      "value": "Het bewaren van bestaande gewichten"
+    },
+    {
+      "source": "Сохранить сцену",
+      "value": "Scène opslaan"
+    },
+    {
+      "source": "Сохранить текущее смещение",
+      "value": "Bewaar het huidige verschuiving"
+    },
+    {
+      "source": "Сохранить черновик новым профилем",
+      "value": "Het schetsje bewaren met een nieuw profiel"
+    },
+    {
+      "source": "Сохраняй наборы движений как отдельные библиотеки и используй их повторно.",
+      "value": "Houd de bewegingen als een aparte bibliotheek en gebruik ze opnieuw."
+    },
+    {
+      "source": "Сохранять дочерние суставы на месте",
+      "value": "Je dochter gewrichten op hun plaats houden"
+    },
+    {
+      "source": "Сохранённый профиль",
+      "value": "Gestoorde profiel"
+    },
+    {
+      "source": "Спереди",
+      "value": "Voorkant"
+    },
+    {
+      "source": "Ставить точки ЛКМ",
+      "value": "LKM-punten plaatsen"
+    },
+    {
+      "source": "Стандарт скелета",
+      "value": "Skeletstandaard"
+    },
+    {
+      "source": "Стороны Humanoid уже правильные.",
+      "value": "De zijkanten van Humanoid zijn al goed."
+    },
+    {
+      "source": "Стороны исправлены. Avatar смотрит вдоль +Z; геометрия и веса сохранены. Повторно примени библиотеку в Studio для обновления старых заготовок.",
+      "value": "Avatar kijkt langs +Z, de geometrie en het gewicht zijn bewaard."
+    },
+    {
+      "source": "Стороны скелета",
+      "value": "De zijkanten van het skelet"
+    },
+    {
+      "source": "Студия движений",
+      "value": "Animatiestudio"
+    },
+    {
+      "source": "Сустав",
+      "value": "Gevoeg"
+    },
+    {
+      "source": "Сустав «",
+      "value": "Gelijk  ⁇"
+    },
+    {
+      "source": "Сустав «{0}» изменён. Сначала нажми «Привязать тело к новым суставам» или верни T-позу Avatar.",
+      "value": "Het “{0}” is veranderd. Klik eerst op “Bind het lichaam aan de nieuwe gewrichten” of terug in de T-positie van Avatar."
+    },
+    {
+      "source": "Сустав: поворот",
+      "value": "Gelijk: draaien"
+    },
+    {
+      "source": "Сустав: позиция",
+      "value": "Bestanddeel: positie"
+    },
+    {
+      "source": "Суставы Manny будут выставлены по размеру меша и выбранной T/A-позе. Авто оценивает наклон рук по геометрии. Для сложной одежды лучше проверить локти и кисти вручную.",
+      "value": "Manny's gewrichten worden getoond op de grootte van de hammer en de geselecteerde T/A-positie."
+    },
+    {
+      "source": "Суставы спины (1–8)",
+      "value": "De ruggengraat (1 · 8)"
+    },
+    {
+      "source": "Суставы уже подгоняются. Примени новую привязку или отмени подгонку перед анимацией.",
+      "value": "De gewrichten zijn al klaar, maak een nieuwe band aan of stop de band voordat je het doet."
+    },
+    {
+      "source": "Существующие веса переносятся по ролям Humanoid и именам костей, без сглаживания. Для нового распределения учитываются цепочки суставов и соседство вершин; UV-швы объединяются. Выход — до четырёх влияний на вершину.",
+      "value": "De bestaande gewichten worden overgedragen door de rollen van de Humanoid en de naam van de botten, zonder gladheid."
+    },
+    {
+      "source": "Сцена сохранена.",
+      "value": "Scène opgeslagen."
+    },
+    {
+      "source": "Сцены",
+      "value": "Scènes"
+    },
+    {
+      "source": "Сцены/{0}/{1}",
+      "value": "Scenes / {0} / {1}"
+    },
+    {
+      "source": "Таз",
+      "value": "- Dat is niet waar."
+    },
+    {
+      "source": "Текущий персонаж",
+      "value": "Huidige personage"
+    },
+    {
+      "source": "Тело",
+      "value": "Lichaam"
+    },
+    {
+      "source": "Тип",
+      "value": "Het type"
+    },
+    {
+      "source": "Только выбранная кость",
+      "value": "Alleen het geselecteerde bot"
+    },
+    {
+      "source": "Только выбранная точка",
+      "value": "Alleen het geselecteerde punt"
+    },
+    {
+      "source": "Только выбранный сустав (дочерние на месте)",
+      "value": "Alleen geselecteerd gewricht (zoogkinderen op de plaats)"
+    },
+    {
+      "source": "Точка левой кисти",
+      "value": "Linkspunt van de borstel"
+    },
+    {
+      "source": "Точка хвата",
+      "value": "Het punt is genoeg."
+    },
+    {
+      "source": "Точки созданы у текущих кисти и локтя. Подгони LeftHandGrip под оружие перед включением IK.",
+      "value": "De punten zijn aan de huidige borsten en de knie."
+    },
+    {
+      "source": "Точки хвата",
+      "value": "De punten zijn genoeg."
+    },
+    {
+      "source": "У выбранного меша нет этой кости. Выбери другой меш или другую кость.",
+      "value": "De gewenste hamster heeft geen bot, dus kies een andere zak of een ander bot."
+    },
+    {
+      "source": "У выбранного меша нет этой кости. Выбери другую кость или другой меш.",
+      "value": "De gewenste hamster heeft geen bot, dus kies een ander bot of een andere zak."
+    },
+    {
+      "source": "У выбранного объекта нет костей. Выбери корень скелета.",
+      "value": "De voorwerp heeft geen botten."
+    },
+    {
+      "source": "У выбранных костей нет каналов в области этого клипа. Выбери кость анимируемой части тела.",
+      "value": "De gewenste botten hebben geen kanalen in het gebied van deze video."
+    },
+    {
+      "source": "У меша «",
+      "value": "Het gaat niet goed."
+    },
+    {
+      "source": "У меша не назначены кости или повреждена исходная привязка.",
+      "value": "Er zijn geen botten of een beschadigd aanhangsel."
+    },
+    {
+      "source": "У меша нет полных весов для кисти.",
+      "value": "Het is niet genoeg gewicht om te borsten."
+    },
+    {
+      "source": "У модели нет доступных костей. Начни с автоматической привязки модели в нейтральной позе или расставь суставы вручную.",
+      "value": "Het model heeft geen benen beschikbaar. Begin met het model automatisch te binden in een neutrale houding of leg je gewrichten met de hand op."
+    },
+    {
+      "source": "У модели уже есть привязка к костям. Не пересоздавай её: перетащи модель в сцену и используй существующий Animator/Avatar. Для Generic назначь CharacterAnimationRig.",
+      "value": "Het model heeft al een knop aan de botten. Maak het niet opnieuw. Trek het model naar het toneel en gebruik de bestaande Animator/Avatar."
+    },
+    {
+      "source": "У нескольких анимаций одинаковая клавиша: ",
+      "value": "Meerdere animaties hebben dezelfde sleutel: "
+    },
+    {
+      "source": "У нескольких анимаций одинаковая клавиша: {0}",
+      "value": "Meerdere animaties hebben dezelfde sleutel: {0}"
+    },
+    {
+      "source": "У старого автоскелета перепутаны стороны. Исправь Humanoid перед переносом анимаций.",
+      "value": "Het oude skelet is verward aan de zijkanten."
+    },
+    {
+      "source": "У старого рига перепутаны стороны. Открой «01 Скелет» → «Исправить стороны Humanoid».",
+      "value": "De oude rijk is verward aan de zijkanten."
+    },
+    {
+      "source": "У этого персонажа нет назначенных суставов пальцев. Сначала привяжи расширенный риг с пальцами.",
+      "value": "Dit personage heeft geen vaste vingers."
+    },
+    {
+      "source": "У этого скелета ещё нет Humanoid Avatar. Назначь роли вручную.",
+      "value": "Dit skelet heeft nog geen Humanoid Avatar."
+    },
+    {
+      "source": "Убрать клавишу",
+      "value": "Schakelaar verwijderen"
+    },
+    {
+      "source": "Угол наклона, °",
+      "value": "Hoek van de helling, °"
+    },
+    {
+      "source": "Угол рук, градусы",
+      "value": "Hoek van de handen, graden"
+    },
+    {
+      "source": "Угол → вес формы",
+      "value": "Hoek → gewicht van vorm"
+    },
+    {
+      "source": "Удаление: ",
+      "value": "Verwijder: "
+    },
+    {
+      "source": "Удаление: {0}",
+      "value": "Verwijder: {0}"
+    },
+    {
+      "source": "Удалить",
+      "value": "Verwijderen"
+    },
+    {
+      "source": "Удалить ключи всех частей в кадре",
+      "value": "De sleutels van alle onderdelen van het beeld verwijderen"
+    },
+    {
+      "source": "Удалить ключи всех частей в этом кадре",
+      "value": "De sleutels van alle onderdelen van dit beeld verwijderen"
+    },
+    {
+      "source": "Удалить ключи всех частей тела в кадре или во всём клипе. Ctrl+Z — отмена.",
+      "value": "De sleutels van alle lichaamsdelen in het beeld of de hele video verwijderen."
+    },
+    {
+      "source": "Удалить ключи дорожек",
+      "value": "Schakels verwijderen"
+    },
+    {
+      "source": "Удалить ключи этой части",
+      "value": "De sleutels van dit deel verwijderen"
+    },
+    {
+      "source": "Удалить ограничение",
+      "value": "Beperking verwijderen"
+    },
+    {
+      "source": "Удалить…",
+      "value": "Verwijderen…"
+    },
+    {
+      "source": "Ударить выбранную кость",
+      "value": "Een gewenste bot slaan"
+    },
+    {
+      "source": "Удерживать конечную позу",
+      "value": "Behoud de laatste houding"
+    },
+    {
+      "source": "Удерживать левой рукой",
+      "value": "Houd je linkerhand vast"
+    },
+    {
+      "source": "Уже есть кости — назначить роли",
+      "value": "Er zijn al botten om rollen aan te geven."
+    },
+    {
+      "source": "Укажи время события, деталь и опору. Позиция и поворот задаются относительно опоры. «Сохранить мировую позу» оставляет деталь на месте при смене опоры. Действие тела запускает клип на обоих персонажах.",
+      "value": "Geef de tijd van de gebeurtenis, het detail en de steun aan. De positie en de draai worden aangegeven ten opzichte van de steun. “Houd de wereldpositie aan.” Laat het detail op zijn plaats liggen bij het veranderen van de steun."
+    },
+    {
+      "source": "Управление с клавиатуры",
+      "value": "Toetsenbordbediening"
+    },
+    {
+      "source": "Управляемая кость",
+      "value": "Beheerbaar bot"
+    },
+    {
+      "source": "Участие позвоночника",
+      "value": "Deelneming van de ruggengraat"
+    },
+    {
+      "source": "ФИЗИКА И ДЕФОРМАЦИИ",
+      "value": "FYSIEK EN DEFORMATIE"
+    },
+    {
+      "source": "Файл с диска…",
+      "value": "Het bestand op de schijf..."
+    },
+    {
+      "source": "Физика персонажа",
+      "value": "Personagefysica"
+    },
+    {
+      "source": "Форма коллайдера",
+      "value": "De vorm van de collaider"
+    },
+    {
+      "source": "Хват",
+      "value": "Dragen"
+    },
+    {
+      "source": "Ходьба",
+      "value": "Een wandeling"
+    },
+    {
+      "source": "Ходьба на месте • скелет",
+      "value": "Wandelen op de plaats • skelet"
+    },
+    {
+      "source": "Целевой вес",
+      "value": "Doelgewicht"
+    },
+    {
+      "source": "Цель",
+      "value": "Doel"
+    },
+    {
+      "source": "Цель / позиция в мире",
+      "value": "Doel / positie in de wereld"
+    },
+    {
+      "source": "Цель взгляда",
+      "value": "Doel van het bekijken"
+    },
+    {
+      "source": "Цель левой кисти",
+      "value": "Doel van de linkerborsel"
+    },
+    {
+      "source": "Цикл",
+      "value": "Lus"
+    },
+    {
+      "source": "Частичное действие играет отдельным слоем поверх основного движения. Например: ходьба + правая рука + поворот головы.",
+      "value": "De partiële actie speelt een afzonderlijke laag boven de basisbeweging."
+    },
+    {
+      "source": "Частота кадров",
+      "value": "De frequentie van cadres"
+    },
+    {
+      "source": "Частота отрисовки 3D-кадра во время движения камеры или анимации. Пометка «фон» означает, что Unity считает приложение неактивным. Частота показа окна также зависит от редактора.",
+      "value": "De frequentie waarop een 3D-camera wordt weergegeven tijdens het bewegen van de camera of de animatie. De aanwijzing “фон” betekent dat Unity denkt dat de app inactief is. De frequentie waarop de venster wordt weergegeven is ook afhankelijk van de editor."
+    },
+    {
+      "source": "Часть тела",
+      "value": "Lichaamsdeel"
+    },
+    {
+      "source": "Черновик скелета",
+      "value": "Schedel van de scharnier"
+    },
+    {
+      "source": "Черновик создан. Перемещай голубые суставы по модели. Исходное тело остаётся неподвижным.",
+      "value": "De blauwe gewrichten worden verplaatst naar het model."
+    },
+    {
+      "source": "Черновик создан. Подгони суставы, затем создай привязанную копию.",
+      "value": "Scharnier is gemaakt, zet de gewrichten in elkaar en maak dan een kopie."
+    },
+    {
+      "source": "Что перенести",
+      "value": "Wat kopiëren"
+    },
+    {
+      "source": "Чужая кость: ",
+      "value": "Buitenzijns bot: "
+    },
+    {
+      "source": "Чужая кость: {0}",
+      "value": "Buitenzijns bot: {0}"
+    },
+    {
+      "source": "Чётко · 2048",
+      "value": "Zeker · 2048"
+    },
+    {
+      "source": "ШАГИ ПЕРЕЗАРЯДКИ",
+      "value": "DIE STAPEN VAN OVERWERPEN"
+    },
+    {
+      "source": "Шаблон",
+      "value": "Schema"
+    },
+    {
+      "source": "Шаблону нужен Animator с корректным Humanoid Avatar.",
+      "value": "De template heeft een Animator nodig met een juiste Humanoid Avatar."
+    },
+    {
+      "source": "Шарнирный персонаж готов. Создай библиотеку и примени набор.",
+      "value": "Maak een bibliotheek en doe een set."
+    },
+    {
+      "source": "Шарнирный персонаж покажет ходьбу прямо в этом окне. Демо можно отменить через Ctrl+Z.",
+      "value": "Het karakter van de scharnier toont de wandeling direct in dit venster."
+    },
+    {
+      "source": "Шея",
+      "value": "De nek."
+    },
+    {
+      "source": "Щёлкни по поверхности модели.",
+      "value": "Schuif op de oppervlakte van het model."
+    },
+    {
+      "source": "Экономно · 1024",
+      "value": "Economisch · 1024"
+    },
+    {
+      "source": "Экспорт модели и скелета в FBX",
+      "value": "Export van model en skelet in FBX"
+    },
+    {
+      "source": "Экспортировать .anim",
+      "value": "Exporteer.anim"
+    },
+    {
+      "source": "Экспортировать и добавить в библиотеку",
+      "value": "Uitvoeren en toevoegen aan de bibliotheek"
+    },
+    {
+      "source": "Элемент ",
+      "value": "Element "
+    },
+    {
+      "source": "Элемент {0}",
+      "value": "Element {0}"
+    },
+    {
+      "source": "Эта клавиша не поддерживается. Выбери букву, цифру или функциональную клавишу.",
+      "value": "Deze sleutel is niet ondersteund. Kies een letter, een cijfer of een functionele sleutel."
+    },
+    {
+      "source": "Эта команда исправляет автоскелет плагина. Для импортированного рига настрой соответствие в Rig → Configure.",
+      "value": "Deze opdracht herstelt het auto-skelet van de plug-in. Voor de ingevoerde rig instelt u de conformiteit in Rig → Configure."
+    },
+    {
+      "source": "Эта кость вне области клипа. Выбери кость анимируемой части тела.",
+      "value": "Dit bot is buiten het beeldschermgebied."
+    },
+    {
+      "source": "Эта часть — вся дорожка",
+      "value": "Dit deel is het hele pad."
+    },
+    {
+      "source": "Эта часть — текущий кадр",
+      "value": "Dit gedeelte  ·  het huidige beeld"
+    },
+    {
+      "source": "Эталон UE5 • FBX",
+      "value": "Etalon UE5 • FBX"
+    },
+    {
+      "source": "Это профиль имён и Humanoid с пальцами/twist. Точную иерархию и корректирующие кости UE5 копируй из своего эталонного FBX через «Добавить Humanoid → UE5». Сам FBX Epic в плагин не включён.",
+      "value": "Dit is het profiel van namen en de Humanoid met vingers/twist. De exacte hiërarchie en de aanpassing van de botten van de UE5 kopieer van uw referentiebestand FBX via “Voeg Humanoid → UE5”. De FBX Epic zelf is niet opgenomen in het plugin."
+    },
+    {
+      "source": "Этот take создан для другого типа рига.",
+      "value": "Deze take is gemaakt voor een ander type rig."
+    },
+    {
+      "source": "Этот слой ссылается на внешнюю машину состояний. Клипы можно сохранить в библиотеку отдельно.",
+      "value": "Deze laag verwijst naar een externe staatmachine. De clips kunnen apart in de bibliotheek worden opgeslagen."
+    },
+    {
+      "source": "Язык",
+      "value": "Taal"
+    },
+    {
+      "source": "Японский",
+      "value": "Japans"
+    },
+    {
+      "source": "выбери кость",
+      "value": "Kies een bot."
+    },
+    {
+      "source": "кисть",
+      "value": "borstel"
+    },
+    {
+      "source": "пальцы twist spine unity unreal manny quinn профиль",
+      "value": "vingers twist spine unity unreal manny quinn profiel"
+    },
+    {
+      "source": "скелет t поза prefab",
+      "value": "Schedel t achter de prefab"
+    },
+    {
+      "source": "стопа",
+      "value": "voet"
+    },
+    {
+      "source": "таймлайн ключи анимация запись",
+      "value": "Tijdlijn sleutels animatie opname"
+    },
+    {
+      "source": "Ⅱ Пауза",
+      "value": "Ⅱ Pauze"
+    },
+    {
+      "source": "■ Восстановить позу",
+      "value": "■ Herstellen van de houding"
+    },
+    {
+      "source": "■ Стоп / вернуть позу",
+      "value": "■ Stop / houding terug"
+    },
+    {
+      "source": "▶ / Пауза",
+      "value": "▶ / Pauze"
+    },
+    {
+      "source": "▶ В 3D плагина",
+      "value": "▶ In 3D-plugin"
+    },
+    {
+      "source": "▶ Смотреть",
+      "value": "▶ Afspelen"
+    },
+    {
+      "source": "◀ Кадр",
+      "value": "⁇  Kader"
+    },
+    {
+      "source": "● Записать выбранные кости",
+      "value": "● Selecteerde botten opschrijven"
+    },
+    {
+      "source": "● Записать позу",
+      "value": "● Pose als keyframe vastleggen"
+    }
+  ]
+}

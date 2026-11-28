@@ -1,0 +1,96 @@
+.studio { flex-grow: 1; background-color: #20242c; color: #eef1f7; padding: 16px; }
+.header { margin-bottom: 14px; }
+.title { font-size: 24px; -unity-font-style: bold; letter-spacing: 2px; }
+.subtitle { color: #aebbd0; margin-top: 4px; }
+.toolbar, .row { flex-direction: row; flex-wrap: wrap; }
+.toolbar { margin-bottom: 6px; }
+.grow { flex-grow: 1; }
+.rig-status { color: #8ec9be; margin-bottom: 12px; white-space: normal; }
+.columns { flex-direction: row; flex-grow: 1; min-height: 0; }
+.library-panel { width: 255px; padding: 12px; background-color: #282e39; border-radius: 8px; margin-right: 12px; }
+.detail-panel { flex-grow: 1; flex-basis: 0; padding: 12px; background-color: #282e39; border-radius: 8px; }
+.card-scroll { flex-grow: 1; min-height: 80px; margin-top: 8px; }
+.section { color: #a9c5fa; -unity-font-style: bold; margin-top: 12px; margin-bottom: 10px; }
+.muted { color: #bac5d7; white-space: normal; margin-top: 8px; margin-bottom: 8px; font-size: 11px; }
+.status { white-space: normal; background-color: #303b4e; padding: 10px; margin-top: 12px; border-radius: 6px; }
+Button { min-height: 28px; margin: 3px; padding-left: 10px; padding-right: 10px; }
+.motion-card { min-height: 66px; -unity-text-align: middle-left; white-space: normal; background-color: #333d4e; border-width: 1px; border-color: #475268; border-radius: 6px; }
+.motion-card.selected { background-color: #304f78; border-color: #8bb7ff; }
+.primary { background-color: #406ec5; color: white; min-height: 40px; -unity-font-style: bold; margin-top: 12px; }
+.runtime-actions { flex-direction: row; flex-wrap: wrap; }
+ObjectField, DropdownField, Slider, Toggle, TextField { margin-top: 7px; margin-bottom: 4px; }
+.workshop-tabs { flex-direction: row; flex-wrap: wrap; margin-top: 12px; margin-bottom: 12px; }
+.workshop-tab { flex-grow: 1; min-height: 38px; background-color: #303b4e; color: #c8d7f0; }
+.workshop-tab.selected { background-color: #406ec5; color: white; }
+.workshop-content { flex-grow: 1; background-color: #282e39; padding: 16px; border-radius: 8px; }
+.timeline-keys { flex-direction: row; flex-wrap: wrap; background-color: #20242c; padding: 10px; margin-top: 10px; margin-bottom: 10px; min-height: 45px; }
+.clock { font-size: 18px; color: #8ec9be; margin: 10px; }
+.import-card { padding: 12px; margin-bottom: 10px; border-width: 1px; border-color: #475268; border-radius: 6px; background-color: #303b4e; }
+.workshop-workspace { flex-direction: row; flex-grow: 1; min-height: 0; }
+.workshop-visual { flex-grow: 1; flex-basis: 0; min-width: 0; min-height: 0; margin-right: 12px; }
+.workshop-inspector { width: 390px; min-width: 0; flex-grow: 0; flex-shrink: 0; }
+.character-viewport { flex-grow: 1; flex-basis: 0; min-width: 0; min-height: 170px; background-color: #111823; border-radius: 8px; overflow: hidden; }
+.viewport-toolbar { flex-direction: row; flex-wrap: wrap; padding: 5px; background-color: #293447; }
+.viewport-toolbar DropdownField { min-width: 115px; flex-grow: 1; }
+.viewport-image { position: absolute; left: 0; right: 0; top: 0; bottom: 0; min-height: 0; min-width: 0; }
+.viewport-caption { color: #b8cce6; font-size: 10px; padding: 6px; white-space: normal; }
+.timeline-dock { padding: 8px; margin-top: 8px; background-color: #242e3f; border-radius: 6px; flex-shrink: 0; }
+.timeline-dock .clock { font-size: 14px; margin: 3px; }
+.timeline-dock Button { min-height: 25px; font-size: 11px; padding-left: 5px; padding-right: 5px; }
+.timeline-key-scroll { max-height: 55px; }
+.timeline-key-scroll .timeline-keys { flex-wrap: nowrap; padding: 3px; margin: 2px; min-height: 30px; }
+.is-hidden { display: none; }
+.character-timeline { margin-top: 5px; background-color: #192333; border-radius: 4px; padding: 5px; }
+.track-heading { font-size: 10px; color: #9db9e7; margin-bottom: 5px; }
+.track-scroll { height: 112px; }
+.track-row { flex-direction: row; height: 22px; flex-shrink: 0; }
+.track-name { width: 112px; font-size: 10px; color: #b8cce6; -unity-text-align: middle-left; }
+.track-lane { flex-grow: 1; margin-right: 10px; background-color: #24334b; border-bottom-width: 1px; border-bottom-color: #34465f; }
+.track-grid { position: absolute; top: 0; bottom: 0; width: 1px; background-color: #3a4962; }
+.track-key { position: absolute; top: 2px; margin-left: -6px; width: 12px; color: #86c9ff; font-size: 12px; }
+.track-cursor { position: absolute; top: 0; bottom: 0; width: 2px; background-color: #ffcc70; }
+.workshop-inspector .unity-base-field__label { min-width: 116px; width: 116px; }
+.workshop-inspector .unity-base-field__input { min-width: 0; }
+.workshop-inspector .unity-scroll-view__content-container { min-width: 0; }
+.workshop-inspector ObjectField { min-width: 0; }
+.workshop-page { min-height: 0; min-width: 0; }
+
+
+.viewport-surface { flex-grow: 1; flex-basis: 0; min-width: 0; min-height: 0; position: relative; overflow: hidden; }
+
+
+.viewport-toolbar > DropdownField { max-width: 260px; }
+.workshop-page.ui-large { font-size: 14px; }
+.workshop-page.ui-xl { font-size: 16px; }
+.ui-large .workshop-inspector { width: 450px; }
+.ui-xl .workshop-inspector { width: 510px; }
+.ui-large Button, .ui-xl Button { min-height: 32px; font-size: 13px; }
+.ui-large .muted, .ui-xl .muted { font-size: 13px; }
+.ui-large .viewport-caption, .ui-xl .viewport-caption { font-size: 12px; }
+.ui-large .track-name, .ui-xl .track-name { font-size: 12px; width: 128px; }
+.hotkey-row { flex-direction: row; align-items: center; flex-shrink: 0; margin-top: 5px; min-width: 0; }
+.hotkey-name { flex-grow: 1; flex-basis: 0; min-width: 0; white-space: normal; }
+.hotkey-capture { min-width: 110px; }
+.compact-height.workshop-page { padding: 10px; }
+.compact-height .title { font-size: 20px; }
+.compact-height .workshop-tabs { margin-top: 5px; margin-bottom: 5px; }
+.compact-height .workshop-tab { min-height: 30px; }
+.compact-height .track-scroll { height: 88px; }
+.compact-height .status { margin-top: 5px; padding: 5px; font-size: 11px; }
+.compact-height .timeline-dock .primary { min-height: 26px; margin-top: 3px; }
+.workshop-inspector .unity-composite-field__field > .unity-base-field__label { min-width: 12px; width: 12px; }
+.workshop-inspector .unity-composite-field__field { min-width: 0; flex-basis: 0; flex-grow: 1; }
+.pin-children .unity-toggle__text { white-space: normal; }
+.manual-role-row { flex-direction: row; align-items: center; min-width: 0; }
+.manual-role-row > ObjectField { min-width: 0; flex-basis: 0; }
+.manual-role-row > Button { min-width: 25px; padding-left: 4px; padding-right: 4px; }
+.workshop-tabs { flex-wrap: wrap; }
+.workshop-tab { flex-basis: 95px; min-width: 85px; font-size: 11px; }
+
+
+.track-header { flex-direction: row; align-items: center; margin-bottom: 4px; }
+.track-header .track-heading { flex-grow: 1; flex-shrink: 1; margin-bottom: 0; }
+.track-delete-all { flex-shrink: 0; height: 23px; }
+.track-delete-menu { width: 28px; min-width: 28px; height: 21px; flex-shrink: 0; margin: 0; }
+.track-row.selected .track-name { color: #8ce6d2; }
+.track-row.selected .track-lane { background-color: #294947; }

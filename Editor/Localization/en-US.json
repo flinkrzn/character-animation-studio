@@ -1,0 +1,5220 @@
+{
+  "entries": [
+    {
+      "source": "\nАктивная: ",
+      "value": "\nIt 's active. "
+    },
+    {
+      "source": "\nБез весов: ",
+      "value": "\nWithout weights: "
+    },
+    {
+      "source": "\nИсходные веса сохранены отдельным мешем. Ctrl+Z — вернуть назначение.",
+      "value": "\nThe original weights are saved by a separate mixture."
+    },
+    {
+      "source": "\nРодитель: ",
+      "value": "\nThe parent: "
+    },
+    {
+      "source": "\n… ещё ",
+      "value": "\n... more. "
+    },
+    {
+      "source": "\n… ещё {0}",
+      "value": "\n... another {0}"
+    },
+    {
+      "source": " s  ·  КАДР ",
+      "value": " s · CADR "
+    },
+    {
+      "source": " · влияний до ",
+      "value": " · influences to "
+    },
+    {
+      "source": " · доступно для персонажа: ",
+      "value": " · Available to the character: "
+    },
+    {
+      "source": " · импортируй формы из 3D-редактора",
+      "value": " · import the forms from the 3D editor"
+    },
+    {
+      "source": " · не нормализовано: ",
+      "value": " · not normalized: "
+    },
+    {
+      "source": " · неверных значений: ",
+      "value": " · incorrect values: "
+    },
+    {
+      "source": " · правка",
+      "value": " · correction"
+    },
+    {
+      "source": " · фон",
+      "value": " · background"
+    },
+    {
+      "source": " должна быть потомком: ",
+      "value": " must be a descendant of: "
+    },
+    {
+      "source": " должна находиться внутри root эталона.",
+      "value": " should be inside the root of the reference."
+    },
+    {
+      "source": " к/с",
+      "value": " The c/c"
+    },
+    {
+      "source": " каналов. Щелчок — кадр; ПКМ по ромбу — удаление ключа.",
+      "value": " The shell is a frame, the PCM is a ramble, the key is removed."
+    },
+    {
+      "source": " костей · ",
+      "value": " the bones. "
+    },
+    {
+      "source": " сек.",
+      "value": " I'm not going to."
+    },
+    {
+      "source": " сек.\nПКМ — удалить ключи этой части или всех частей в этом кадре.",
+      "value": " Sec. PCM  ·  remove the keys to this part or all parts in this frame."
+    },
+    {
+      "source": " сек. · ",
+      "value": " section. "
+    },
+    {
+      "source": " сек. Костей: ",
+      "value": " Section of bones: "
+    },
+    {
+      "source": " сек. Меняй время и цели, записывай следующие ключи.",
+      "value": " Change the time and goal, write down the following keys."
+    },
+    {
+      "source": " удалены в кадре ",
+      "value": " Deleted in the frame "
+    },
+    {
+      "source": " удалены в кадре {0}",
+      "value": " deleted in {0}"
+    },
+    {
+      "source": " удалены во всём клипе",
+      "value": " All the clips are deleted."
+    },
+    {
+      "source": " уже назначена: ",
+      "value": " already appointed: "
+    },
+    {
+      "source": " форм",
+      "value": " the forms"
+    },
+    {
+      "source": " через вкладку «Привязка».",
+      "value": "through the “Link” tab."
+    },
+    {
+      "source": " • Ручной скелет",
+      "value": " • Hand skeleton"
+    },
+    {
+      "source": " • Скелет",
+      "value": " • The skeleton"
+    },
+    {
+      "source": " • Скелет Manny",
+      "value": " • The skeleton of Manny"
+    },
+    {
+      "source": " • сгиб",
+      "value": " • bending"
+    },
+    {
+      "source": "+ Добавить действие",
+      "value": "+ Add the action"
+    },
+    {
+      "source": "+ Сторонние анимации",
+      "value": "+ Other animations"
+    },
+    {
+      "source": ". Ctrl+Z — отменить.",
+      "value": "Ctrl + Z canceled."
+    },
+    {
+      "source": ". Библиотека применена. Сохрани сцену в мастерской.",
+      "value": "Keep the scene in the workshop."
+    },
+    {
+      "source": ". Библиотека сохранена.",
+      "value": "The library is preserved."
+    },
+    {
+      "source": ". В источнике нет клипов; проверь Import Animation у FBX.",
+      "value": ". There are no clips in the source; check Import Animation at FBX."
+    },
+    {
+      "source": ". Выбери FBX Manny/Quinn с полным скелетом, не UE4 Mannequin.",
+      "value": "Pick the full-skeleton FBX Manny/Quinn, not the UE4 Mannequin."
+    },
+    {
+      "source": ". Выбери следующий сустав.",
+      "value": "Pick the next joint."
+    },
+    {
+      "source": ". Выбери часть тела в карточках.",
+      "value": "Pick a body part in the cards."
+    },
+    {
+      "source": ". Для новых сцен добавляй эту копию.",
+      "value": "For new scenes, add this copy."
+    },
+    {
+      "source": ". Если это только руки FPS, нужен полный исходный скелет или вручную настроенный Avatar.",
+      "value": "If it's just FPS hands, you need a full original skeleton or a manual Avatar."
+    },
+    {
+      "source": ". Запиши позу во вкладке таймлайна; проверь большой палец вручную.",
+      "value": "Write down your posture on the timeline tab; check your thumb manually."
+    },
+    {
+      "source": ". Импорт в Unreal и материалы проверь отдельно.",
+      "value": "Import to Unreal and check the materials separately."
+    },
+    {
+      "source": ". Исходники сохранены.",
+      "value": "The sources are preserved."
+    },
+    {
+      "source": ". Нажми ▶ для просмотра.",
+      "value": "Click ▶ to see."
+    },
+    {
+      "source": ". Проверь сбоку и вручную уточни глубину.",
+      "value": "Check the side and manually check the depth."
+    },
+    {
+      "source": ". Сохрани сцену. Клавиши работают в Play с фокусом на Game.",
+      "value": "The keys work in Play with a focus on Game."
+    },
+    {
+      "source": ". Черновик сохранён.",
+      "value": "The Chernobyl is preserved."
+    },
+    {
+      "source": "0.00 сек.",
+      "value": "0.00 s"
+    },
+    {
+      "source": "01  БИБЛИОТЕКА",
+      "value": "01  LIBRARY"
+    },
+    {
+      "source": "02  НАСТРОЙКА ДВИЖЕНИЯ",
+      "value": "02  MOTION SETTINGS"
+    },
+    {
+      "source": "03  ПРЕДПРОСМОТР В SCENE",
+      "value": "03  SCENE PREVIEW"
+    },
+    {
+      "source": "04  ПРИМЕНИТЬ НАБОР",
+      "value": "04  APPLY LIBRARY"
+    },
+    {
+      "source": "1  МОДЕЛЬ И ЧЕРНОВИК СКЕЛЕТА",
+      "value": "1 MODEL and the black of the skeleton"
+    },
+    {
+      "source": "1  ПОДГОНИ СКЕЛЕТ ПОД НЕПОДВИЖНОЕ ТЕЛО",
+      "value": "1  FIT THE SKELETON"
+    },
+    {
+      "source": "1 · жёсткая деталь",
+      "value": "1 · hard part"
+    },
+    {
+      "source": "1. ВЫБЕРИ ПЕРСОНАЖА",
+      "value": "1. CHOOSE A CHARACTER"
+    },
+    {
+      "source": "2  ВЫСТАВЬ СУСТАВЫ ПОД ТЕЛО",
+      "value": "2 Putting the organs under your body"
+    },
+    {
+      "source": "2  ПРИМЕНИ ПОДГОНКУ",
+      "value": "2  APPLY THE FIT"
+    },
+    {
+      "source": "2. ПОПРОБУЙ БЕЗ СВОЕЙ МОДЕЛИ",
+      "value": "2. TRY A DEMO"
+    },
+    {
+      "source": "3  НАЗНАЧЬ КОСТИ ГУМАНОИДА",
+      "value": "3 A Finding of Human Bones"
+    },
+    {
+      "source": "3  СОХРАНИ ГОТОВОГО ПЕРСОНАЖА",
+      "value": "3  SAVE THE CHARACTER"
+    },
+    {
+      "source": "3. СОХРАНИ РЕЗУЛЬТАТ",
+      "value": "3. SAVE YOUR WORK"
+    },
+    {
+      "source": "3D: {0} к/с{1}",
+      "value": "3D: {0} FPS{1}"
+    },
+    {
+      "source": "3D: покой",
+      "value": "3D: idle"
+    },
+    {
+      "source": "4  ПРИВЯЖИ ТЕЛО К РУЧНОМУ РИГУ",
+      "value": "4 RELATING the body to the hand"
+    },
+    {
+      "source": "4 · плавное тело",
+      "value": "4 · smooth body"
+    },
+    {
+      "source": "A-поза",
+      "value": "A-pose"
+    },
+    {
+      "source": "A-поза • руки опущены",
+      "value": "A-poses • hands down"
+    },
+    {
+      "source": "Avatar не принял положение суставов. Тело сохранено неподвижным. Исправь суставы или отмени подгонку.",
+      "value": "Avatar hasn't moved the joints, the body's still, so either fix the joints or cancel the training."
+    },
+    {
+      "source": "Avatar обновлён. Можно привязать копию модели.",
+      "value": "Avatar's updated, you can attach a copy of the model."
+    },
+    {
+      "source": "Body • Таз",
+      "value": "The body • The tail"
+    },
+    {
+      "source": "CHARACTER STUDIO  /  0.17  /  Библиотека и готовые действия",
+      "value": "CHARACTER STUDIO / 0.17 / The library and the ready actions"
+    },
+    {
+      "source": "Character — следует персонажу. World — остаётся в мире. Reference — следует опорному предмету. Недостижимая цель ограничена длиной конечности.",
+      "value": "Character  ·  follows the character. World  ·  stays in the world. Reference  ·  follows the supporting object."
+    },
+    {
+      "source": "Ctrl + клик добавляет или убирает кость. Перетаскивай любую выбранную кость, чтобы двигать всю группу.",
+      "value": "Click Ctrl+ to add or remove a bone. Drag any selected bone to move the entire group."
+    },
+    {
+      "source": "Ctrl + клик — несколько костей\nCtrl + Z — отмена",
+      "value": "Ctrl-click to select multiple bones\nCtrl+Z to undo"
+    },
+    {
+      "source": "Easy Character Animation/Библиотека анимаций",
+      "value": "Easy Character Animation / The animation library"
+    },
+    {
+      "source": "FBX Exporter не создал файл. Проверь Console.",
+      "value": "FBX Exporter didn't create the file."
+    },
+    {
+      "source": "FBX сохранился без привязки костей. Проверь настройки меша перед экспортом.",
+      "value": "FBX has been preserved unbound, so check the settings before export."
+    },
+    {
+      "source": "FK • оставить позу",
+      "value": "FK • Leave the pose"
+    },
+    {
+      "source": "GENERIC · РОДНАЯ ИЕРАРХИЯ КОСТЕЙ",
+      "value": "GENERIC · GROWTHER HYERARCHY of the bones"
+    },
+    {
+      "source": "Generic требует одинаковых путей костей. Для анимаций другого персонажа используй Humanoid-копию FBX.",
+      "value": "Generic requires the same bone paths, so use the Humanoid copy of FBX to animate another character."
+    },
+    {
+      "source": "Generic • суставы назначены",
+      "value": "Generic • joints appointed"
+    },
+    {
+      "source": "Get Up Front/Back State — имена готовых состояний подъёма в Animator. Без них выполняется плавный возврат к текущей анимации. Нужен пол с коллайдером.",
+      "value": "Get Up Front/Back State  ·  the names of the ready-to-raise states in Animator."
+    },
+    {
+      "source": "Humanoid найден. Скелет Manny подстроится по суставам твоей модели. В режиме «Сохранить существующие веса» привязка переносится по ролям костей.",
+      "value": "Manny's skeleton will build up on your model's joints, and in the \"Save the Weights\" mode, the bandage will be carried through the roles of the bones."
+    },
+    {
+      "source": "Humanoid: вращение суставов; перемещение кисти/стопы решается через IK, таз перемещается целиком. Для остальных суставов меняй вращение. Ctrl + клик — несколько костей, Ctrl + Z — отмена.",
+      "value": "Humanoid: rotation of joints; bristle/foot movement is resolved through IK, pelvis moves entirely. For the rest of the joints change rotation. Ctrl + click  ·  several bones, Ctrl + Z  ·  cancellation."
+    },
+    {
+      "source": "IK · ПОЗА ПЕРСОНАЖА",
+      "value": "IK · PERSONAL POSE"
+    },
+    {
+      "source": "IK настроен. Сохрани сцену и включи Play. Для отпускания руки отключи «Удерживать левой рукой» в WeaponGrip.",
+      "value": "Save the scene and turn on Play. To release the hand, turn off the left hand in WeaponGrip."
+    },
+    {
+      "source": "IK • без скачка",
+      "value": "IK • without jumping"
+    },
+    {
+      "source": "IK-коррекция кадра",
+      "value": "IK-correction of the frame"
+    },
+    {
+      "source": "IK-поза записана в ",
+      "value": "IK-poses are recorded in "
+    },
+    {
+      "source": "IK-поза записана в {0} сек. Меняй время и цели, записывай следующие ключи.",
+      "value": "The IK posture is recorded in {0} seconds. Change the time and goal, write down the following keys."
+    },
+    {
+      "source": "Left / Right — стороны самого персонажа. В виде спереди его правая рука находится слева на экране.",
+      "value": "Left/Right  ·  side of the character himself. As front, his right hand is on the left side of the screen."
+    },
+    {
+      "source": "LeftHandGrip — положение и ориентация левой кисти; LeftElbowHint — направление локтя. Цель должна находиться в пределах досягаемости руки. Начальные точки копируют текущую позу, а не угадывают геометрию оружия.",
+      "value": "LeftHandGrip  ·  position and orientation of the left brush; LeftElbowHint  ·  elbow direction. The target should be within reach of the hand."
+    },
+    {
+      "source": "Legacy Animation не поддерживается: нужен Animator.",
+      "value": "Legacy Animation is not supported: Animator is needed."
+    },
+    {
+      "source": "Legacy: подготовь Humanoid-копию исходного FBX.",
+      "value": "Legacy: make a Humanoid copy of the original FBX."
+    },
+    {
+      "source": "Studio Demo • шарнирный персонаж",
+      "value": "Studio Demo • a choreographed character"
+    },
+    {
+      "source": "T-поза",
+      "value": "T-pose"
+    },
+    {
+      "source": "T-поза • руки в стороны",
+      "value": "T-poses • hands to the side"
+    },
+    {
+      "source": "Twist на сегмент (0–3)",
+      "value": "Twist to segment (0 · 3)"
+    },
+    {
+      "source": "Twist распределяется на плечах, предплечьях, бёдрах и голенях. Позвоночник сверх трёх костей сохраняется как дополнительные взвешиваемые суставы.",
+      "value": "The twist is distributed on the shoulders, forearms, hips, and knees. The spine above the three bones is retained as an additional weighing joint."
+    },
+    {
+      "source": "UE5 Manny / Quinn • эталон",
+      "value": "UE5 Manny / Quinn · reference"
+    },
+    {
+      "source": "UNITY HUMANOID · +Y ВВЕРХ · +Z ВПЕРЁД",
+      "value": "UNITY HUMANOID · +Y on top · +Z on top"
+    },
+    {
+      "source": "Unity не принял Avatar копии. Настрой Rig → Configure у ",
+      "value": "Unity did not accept Avatar copies. "
+    },
+    {
+      "source": "Unity не принял Avatar копии. Настрой Rig → Configure у {0}",
+      "value": "Unity did not accept Avatar copies. Set Rig → Configure in {0}"
+    },
+    {
+      "source": "Unity не принял скелет. Проверь T/A-позу и назначения суставов.",
+      "value": "Unity didn't accept the skeleton."
+    },
+    {
+      "source": "Unity не смог создать Avatar. Проверь пропорции, масштаб и позу модели.",
+      "value": "Unity couldn't create the Avatar."
+    },
+    {
+      "source": "Unity не смог сохранить prefab персонажа.",
+      "value": "Unity couldn't keep the prefab character."
+    },
+    {
+      "source": "Unity не смог сохранить prefab скелета.",
+      "value": "Unity was unable to preserve the prefab skeleton."
+    },
+    {
+      "source": "fbx anim mixamo импорт клипы",
+      "value": "fbx anim mixamo import of clips"
+    },
+    {
+      "source": "fps tps reload перезарядка магазин отдача прицеливание",
+      "value": "fps tps reload recharging store yield targeting"
+    },
+    {
+      "source": "hotkey клавиши кнопки",
+      "value": "Hotkey keys button"
+    },
+    {
+      "source": "inverse kinematics руки ноги цели ограничения",
+      "value": "Inverse kinematics hands and feet goal limitation"
+    },
+    {
+      "source": "ragdoll rigidbody коллайдер волосы мышцы формы",
+      "value": "Ragdoll rigidbody hair collateral muscle shape"
+    },
+    {
+      "source": "rig bind скелет mesh модель",
+      "value": "rig bind skeleton mesh model"
+    },
+    {
+      "source": "skin weight кисть веса",
+      "value": "skin weight brush weight"
+    },
+    {
+      "source": "socket weapon grip оружие предметы",
+      "value": "Socket weapon grip weapon objects"
+    },
+    {
+      "source": "{0}\n{1} · {2} сек. · {3} FPS",
+      "value": "{0} {1} · {2} sec. · {3} FPS"
+    },
+    {
+      "source": "{0}\nИсходные веса сохранены отдельным мешем. Ctrl+Z — вернуть назначение.",
+      "value": "{0} The original weights are saved by a separate mixture."
+    },
+    {
+      "source": "{0} / {1} s  ·  КАДР {2}  ·  ×{3}",
+      "value": "{0} / {1} s · FRAME {2} · ×{3}"
+    },
+    {
+      "source": "{0} / {1} сек.",
+      "value": "{0} / {1} s"
+    },
+    {
+      "source": "{0} · {1} · {2} с",
+      "value": "{0} · {1} · {2} s"
+    },
+    {
+      "source": "{0} · {1} сек.\nПКМ — удалить ключи этой части или всех частей в этом кадре.",
+      "value": "{0} · {1} sec. PCM  ·  remove the keys to this part or all parts in this frame."
+    },
+    {
+      "source": "{0} · правка",
+      "value": "{0} · correction"
+    },
+    {
+      "source": "{0} должна быть потомком: {1}",
+      "value": "{0} must be a descendant of: {1}"
+    },
+    {
+      "source": "{0} каналов. Щелчок — кадр; ПКМ по ромбу — удаление ключа.",
+      "value": "{0} channels. Shovel  ·  frame; PCM on the rim  ·  key removal."
+    },
+    {
+      "source": "{0} костей · {1}",
+      "value": "Bones: {0} · {1}"
+    },
+    {
+      "source": "{0} с  /  КАДР {1}",
+      "value": "{0} s  /  FRAME {1}"
+    },
+    {
+      "source": "{0} с  /  КАДР {1}  /  КЛЮЧИ: {2}",
+      "value": "{0} s  /  FRAME {1}  /  KEYS: {2}"
+    },
+    {
+      "source": "{0} • Ручной скелет",
+      "value": "{0} • Hand skeleton"
+    },
+    {
+      "source": "{0} • Скелет",
+      "value": "{0} • The skeleton"
+    },
+    {
+      "source": "{0} • сгиб",
+      "value": "{0} • fold"
+    },
+    {
+      "source": "{0}: {1} форм{2}",
+      "value": "{0}: {1} form {2}"
+    },
+    {
+      "source": "{0}{1}\nРодитель: {2}",
+      "value": "{0}{1} Parent: {2}"
+    },
+    {
+      "source": "{0}{1}. Ctrl+Z — отменить.",
+      "value": "{0}{1}. Ctrl+Z  ·  to cancel."
+    },
+    {
+      "source": "{0}ЛКМ: править · Ctrl + клик: несколько костей · ПКМ + WASD: полёт · Q/E: высота · Shift: быстрее · F: весь персонаж",
+      "value": "{0}Left click: edit · Ctrl-click: multi-select · Right mouse + WASD: fly · Q/E: raise/lower · Shift: faster · F: frame all"
+    },
+    {
+      "source": "«Добавить и применить» назначает действия персонажу. Для ручных ключей сохрани черновик или экспортируй клип. Затем нажми «Сохранить сцену».",
+      "value": "“Add and apply” assigns actions to the character. For manual keys, save the sketch or export the clip. Then click “Save the scene”."
+    },
+    {
+      "source": "» изменён. Сначала нажми «Привязать тело к новым суставам» или верни T-позу Avatar.",
+      "value": "First, click \"Bind the body to the new joints\" or restore the Avatar T-posure."
+    },
+    {
+      "source": "» неполная привязка. Проверь кости и bind pose.",
+      "value": "Check the bones and bind pose."
+    },
+    {
+      "source": "» перенесены на кадр ",
+      "value": "⁇  Transferred to the frame "
+    },
+    {
+      "source": "»). Уточни суставы или отмени подгонку. Черновик сохранён.",
+      "value": "Repair the joints or cancel the groove."
+    },
+    {
+      "source": "». Generic-клип должен соответствовать иерархии персонажа.",
+      "value": "⁇. Generic clips must match the hierarchy of the character."
+    },
+    {
+      "source": "АНИМАЦИИ ПО КЛАВИШАМ",
+      "value": "I'm going to do it again."
+    },
+    {
+      "source": "АНИМАЦИЯ",
+      "value": "ANIMATION"
+    },
+    {
+      "source": "Авто",
+      "value": "Auto"
+    },
+    {
+      "source": "Авто по форме меша",
+      "value": "The car 's in the way."
+    },
+    {
+      "source": "Автоключ выбранных костей",
+      "value": "Auto-key of selected bones"
+    },
+    {
+      "source": "Активные мышцы",
+      "value": "The active muscles"
+    },
+    {
+      "source": "Амплитуда",
+      "value": "Amplitude"
+    },
+    {
+      "source": "Английский (Великобритания)",
+      "value": "English (UK)"
+    },
+    {
+      "source": "Английский (США)",
+      "value": "English (USA)"
+    },
+    {
+      "source": "Анимации FBX / AnimationClip",
+      "value": "Animated by FBX / AnimationClip"
+    },
+    {
+      "source": "БАЗОВОЕ  /  ",
+      "value": "I 'm going to be a little late.  "
+    },
+    {
+      "source": "Базовое действие должно анимировать всё тело. Перенеси ожидание на первое место.",
+      "value": "The basic action should animate the whole body."
+    },
+    {
+      "source": "Базовое ожидание",
+      "value": "Basic expectation"
+    },
+    {
+      "source": "Бег",
+      "value": "Run"
+    },
+    {
+      "source": "Без имени",
+      "value": "Untitled"
+    },
+    {
+      "source": "Без клавиши",
+      "value": "Unassigned"
+    },
+    {
+      "source": "Без скелета",
+      "value": "No skeleton"
+    },
+    {
+      "source": "Без скелета • доступны движения целиком",
+      "value": "Without a skeleton • complete movement is available"
+    },
+    {
+      "source": "Библиотека",
+      "value": "Library"
+    },
+    {
+      "source": "Библиотека Humanoid-клипов Manny отсутствует в Project.",
+      "value": "Manny's Humanoid video library is missing from Project."
+    },
+    {
+      "source": "Библиотека клипов",
+      "value": "Clip Library"
+    },
+    {
+      "source": "Библиотека создана. Выбери персонажа и настрой действия.",
+      "value": "The library's set up, so choose a character and a mood."
+    },
+    {
+      "source": "Библиотека сохранена. После изменения настроек повторно примени набор.",
+      "value": "The library is saved. Once you change the settings, reapply the set."
+    },
+    {
+      "source": "Библиотека, папка, .anim или FBX из Project.",
+      "value": "Library, folder,.anim or FBX from Project."
+    },
+    {
+      "source": "Ближний бой",
+      "value": "A close fight."
+    },
+    {
+      "source": "Боевые действия",
+      "value": "Fighting operations"
+    },
+    {
+      "source": "Быстрая камера",
+      "value": "Fast Camera"
+    },
+    {
+      "source": "Быстрый старт",
+      "value": "Quick Start"
+    },
+    {
+      "source": "В Avatar отсутствует кость: ",
+      "value": "Avatar doesn 't have a bone. "
+    },
+    {
+      "source": "В Avatar отсутствует кость: {0}",
+      "value": "Avatar doesn 't have a {0}."
+    },
+    {
+      "source": "В Avatar персонажа не назначены кости пальцев этой руки. Клип сохранён, но для сгибания пальцев сначала привяжи их к модели и обнови Avatar.",
+      "value": "In Avatar, the character's finger bones are not assigned to this hand, so the clip is saved, but to bend your fingers, first tie them to the model and update the Avatar."
+    },
+    {
+      "source": "В выбранном состоянии нет правок для переноса.",
+      "value": "The selected state has no edits to copy."
+    },
+    {
+      "source": "В запущенной сцене нет персонажа с профилем живой позы.",
+      "value": "No character in the running scene has a live pose profile."
+    },
+    {
+      "source": "В источнике нет клипов. Для FBX проверь Import Animation.",
+      "value": "There are no clips in the source."
+    },
+    {
+      "source": "В исходных весах есть неверные значения. Выбери расчёт новых весов.",
+      "value": "The original weights have the wrong values."
+    },
+    {
+      "source": "В режиме «Перемещение» тяни кисть или стрелку оси. Плечо и локоть последуют за кистью. Для правки одного сустава используй «Только выбранная кость».",
+      "value": "In Move mode, drag the hand or an axis arrow. The shoulder and elbow follow the hand. Use Selected bone only to edit a single joint."
+    },
+    {
+      "source": "В состояние",
+      "value": "Target state"
+    },
+    {
+      "source": "В списке нет Generic/Legacy FBX. Отдельному .anim без Humanoid нужен исходный FBX со скелетом.",
+      "value": "There's no Generic/Legacy FBX on the list."
+    },
+    {
+      "source": "В сцене демо отсутствует персонаж.",
+      "value": "There's no character in the demo scene."
+    },
+    {
+      "source": "В физическом риге отсутствуют сегменты или коллайдеры.",
+      "value": "There are no segments or colliders in the physical rig."
+    },
+    {
+      "source": "В шаблоне отсутствует или повторяется кость ",
+      "value": "No or repeated bone in the template "
+    },
+    {
+      "source": "В шаблоне отсутствует или повторяется кость {0}",
+      "value": "{0} is missing or repeated in the template"
+    },
+    {
+      "source": "В шаблоне перепутаны стороны. Открой его в Мастерской и нажми «Исправить стороны Humanoid».",
+      "value": "The template is confused by the sides. Open it in the Workshop and click \"Right the sides of Humanoid\"."
+    },
+    {
+      "source": "В эталоне нет костей UE5: ",
+      "value": "There are no UE5 bones in the reference. "
+    },
+    {
+      "source": "В эталоне нет костей UE5: {0}. Выбери FBX Manny/Quinn с полным скелетом, не UE4 Mannequin.",
+      "value": "There are no UE5 bones in the standard, {0}."
+    },
+    {
+      "source": "В эталоне нужен один скелет UE5 с иерархией root → pelvis.",
+      "value": "The standard needs one UE5 skeleton with the root → pelvis hierarchy."
+    },
+    {
+      "source": "В эталоне ожидается иерархия root → pelvis.",
+      "value": "The root → pelvis hierarchy is expected."
+    },
+    {
+      "source": "В эталоне повторяются имена объектов. Используй FBX одного персонажа с уникальными именами.",
+      "value": "Use the FBX of a single character with unique names."
+    },
+    {
+      "source": "В этом движении нет кривых выбранной части тела. Выбери скелетное движение или «Всё тело».",
+      "value": "There's no curve in this movement of a selected part of the body."
+    },
+    {
+      "source": "ВТОРИЧНОЕ ДВИЖЕНИЕ",
+      "value": "The second marriage."
+    },
+    {
+      "source": "ВЫБРАНО: ",
+      "value": "It 's all right. "
+    },
+    {
+      "source": "ВЫБРАНО: {0}",
+      "value": "Selected: {0}"
+    },
+    {
+      "source": "Вернуть Animator",
+      "value": "Returning the Animator"
+    },
+    {
+      "source": "Вернуть T-позу Avatar",
+      "value": "Returning the Avatar T-posure"
+    },
+    {
+      "source": "Вернуть T-позу Avatar и вид спереди",
+      "value": "Returning the Avatar T-posure and the front view."
+    },
+    {
+      "source": "Вернуть исходную позу",
+      "value": "Returning the original posture"
+    },
+    {
+      "source": "Вернуть исходный меш",
+      "value": "Returning the original bag"
+    },
+    {
+      "source": "Вернуть сохранённое",
+      "value": "Reload saved pose"
+    },
+    {
+      "source": "Вернуть суставы",
+      "value": "Returning the joints"
+    },
+    {
+      "source": "Вернуть управление игре",
+      "value": "Resume gameplay"
+    },
+    {
+      "source": "Верх груди",
+      "value": "Top of the chest"
+    },
+    {
+      "source": "Верх тела",
+      "value": "Upper Body"
+    },
+    {
+      "source": "Вершин: ",
+      "value": "The top: "
+    },
+    {
+      "source": "Вершин: {0} · влияний до {1}\nБез весов: {2} · неверных значений: {3} · не нормализовано: {4}",
+      "value": "Tops: {0} · effects up to {1} Weightless: {2} · incorrect values: {3} · not normalized: {4}"
+    },
+    {
+      "source": "Вес",
+      "value": "Weight"
+    },
+    {
+      "source": "Вес поворота",
+      "value": "Weight of the turn"
+    },
+    {
+      "source": "Вес позиции",
+      "value": "Weight of the position"
+    },
+    {
+      "source": "Вес таза",
+      "value": "Weight of the thigh"
+    },
+    {
+      "source": "Вес физики",
+      "value": "Weight of physics"
+    },
+    {
+      "source": "Веса и деформации",
+      "value": "Weights & Deformation"
+    },
+    {
+      "source": "Веса распределяются по цепочкам костей и сглаживаются по поверхности. Проверь плечи, таз, кисти и одежду в движении. Для независимого сгибания пальцев нужны кости пальцев и подходящий шаблон. Каждый запуск создаёт новую копию и файлы; исходный меш не меняется.",
+      "value": "Weights are distributed along the chain of bones and smoothed across the surface. Check the shoulders, pelvis, brushes, and clothing in motion. For independent bending of the fingers, you need the bones of the fingers and a suitable pattern. Each start creates a new copy and files; the original mesh does not change."
+    },
+    {
+      "source": "Взгляд, положение, вращение, следование",
+      "value": "Look, position, turn, follow"
+    },
+    {
+      "source": "Взять выделенную модель",
+      "value": "Take the designated model"
+    },
+    {
+      "source": "Взять из Avatar",
+      "value": "Use Avatar Mapping"
+    },
+    {
+      "source": "Взять назначения Avatar",
+      "value": "Taking the Avatar assignment"
+    },
+    {
+      "source": "Взять текущую позу за ноль",
+      "value": "Take the current position for zero"
+    },
+    {
+      "source": "Вид",
+      "value": "View"
+    },
+    {
+      "source": "Видимость",
+      "value": "The visibility"
+    },
+    {
+      "source": "Включено",
+      "value": "It 's on."
+    },
+    {
+      "source": "Включено: соседние дочерние суставы остаются на месте. Выключено: кость перемещает всю свою ветку.",
+      "value": "It's on: the neighboring daughter joints stay in place."
+    },
+    {
+      "source": "Включи «Заменить контроллер», чтобы назначить новый набор. Исходный файл сохранится.",
+      "value": "Turn on “Remove controller” to assign a new set."
+    },
+    {
+      "source": "Включи персонажа в Hierarchy перед редактированием.",
+      "value": "Put the character in the hierarchy before you edit."
+    },
+    {
+      "source": "Включи персонажа в Hierarchy.",
+      "value": "Put the character in the hierarchy."
+    },
+    {
+      "source": "Включить двуручный хват на персонаже",
+      "value": "Turn on the two-handed grip on the character"
+    },
+    {
+      "source": "Влияние",
+      "value": "The effect"
+    },
+    {
+      "source": "Влияние прицела",
+      "value": "The effect of the target"
+    },
+    {
+      "source": "Влияние физики",
+      "value": "The influence of physics"
+    },
+    {
+      "source": "Влияний на вершину",
+      "value": "Effects on the top"
+    },
+    {
+      "source": "Во время подгонки изменился список костей меша. Отмени подгонку и назначь кости заново.",
+      "value": "During the training, the list of bones has changed, so cancel the training and reapply the bones."
+    },
+    {
+      "source": "Во все остальные",
+      "value": "All other states"
+    },
+    {
+      "source": "Возврат к базовому после одноразового действия",
+      "value": "Return to base after a single action"
+    },
+    {
+      "source": "Возврат после отдачи",
+      "value": "Returns after delivery"
+    },
+    {
+      "source": "Возврат после удара, с",
+      "value": "Back after the impact, with"
+    },
+    {
+      "source": "Восстановить анимацию / подъём",
+      "value": "Restore the animation / lift"
+    },
+    {
+      "source": "Восстановление, с",
+      "value": "Restoration, with"
+    },
+    {
+      "source": "Вписать · F",
+      "value": "Frame All · F"
+    },
+    {
+      "source": "Вращение",
+      "value": "Rotate"
+    },
+    {
+      "source": "Время",
+      "value": "Time"
+    },
+    {
+      "source": "Время клипа",
+      "value": "Time of the video"
+    },
+    {
+      "source": "Время, с",
+      "value": "Time, with"
+    },
+    {
+      "source": "Время, сек.",
+      "value": "It's about time."
+    },
+    {
+      "source": "Все изменённые точки",
+      "value": "All edited points"
+    },
+    {
+      "source": "Все обязательные роли назначены. Проверь расположение суставов на модели.",
+      "value": "All roles are assigned, so check the joints on the model."
+    },
+    {
+      "source": "Все пальцы (30 костей)",
+      "value": "All the fingers (30 bones)"
+    },
+    {
+      "source": "Все суставы CharacterAnimationRig должны находиться внутри выбранного персонажа.",
+      "value": "All of the CharacterAnimationRig joints must be inside the chosen character."
+    },
+    {
+      "source": "Все части — весь клип",
+      "value": "All Parts — Entire Clip"
+    },
+    {
+      "source": "Все части — текущий кадр",
+      "value": "All Parts — Current Frame"
+    },
+    {
+      "source": "Всё тело",
+      "value": "Full Body"
+    },
+    {
+      "source": "Выбери .anim или FBX в Project.",
+      "value": "Select.anim or FBX from Project."
+    },
+    {
+      "source": "Выбери FBX, prefab или Mesh из Project.",
+      "value": "Choose FBX, prefab or Mesh from Project."
+    },
+    {
+      "source": "Выбери Humanoid-персонажа в сцене.",
+      "value": "Pick a Humanoid character on the stage."
+    },
+    {
+      "source": "Выбери Manny и новый меш.",
+      "value": "Pick Manny and a new bag."
+    },
+    {
+      "source": "Выбери Mesh, FBX, prefab или объект модели из Hierarchy.",
+      "value": "Choose a Mesh, FBX, prefab or object model from Hierarchy."
+    },
+    {
+      "source": "Выбери SkinnedMeshRenderer.",
+      "value": "Choose the SkinnedMeshRenderer."
+    },
+    {
+      "source": "Выбери библиотеку действия перед сохранением.",
+      "value": "Select the action library before you save it."
+    },
+    {
+      "source": "Выбери библиотеку для сохранения правки.",
+      "value": "Choose a library to keep the edit."
+    },
+    {
+      "source": "Выбери библиотеку или создай новую.",
+      "value": "Choose a library or build a new one."
+    },
+    {
+      "source": "Выбери библиотеку.",
+      "value": "Choose the library."
+    },
+    {
+      "source": "Выбери готовый AnimationClip.",
+      "value": "Choose a ready-made animation clip."
+    },
+    {
+      "source": "Выбери действие в библиотеке.",
+      "value": "Choose the action in the library."
+    },
+    {
+      "source": "Выбери добавленную анимацию из библиотеки или перетащи .anim / FBX из Project. Управление находится прямо под персонажем. Предпросмотр работает вне Play и одновременно виден в Scene.",
+      "value": "Select the added animation from the library or drag.anim / FBX from Project. The control is directly under the character. The preview runs outside of Play and is simultaneously visible in Scene."
+    },
+    {
+      "source": "Выбери другую библиотеку назначения или оставь поле пустым.",
+      "value": "Choose another destination library or leave the field blank."
+    },
+    {
+      "source": "Выбери или создай ручной скелет.",
+      "value": "Choose or create a manual skeleton."
+    },
+    {
+      "source": "Выбери корень своего 3D-персонажа. Подойдут объект сцены, prefab или FBX из Project.",
+      "value": "Choose your 3D character's roots, whether it's a stage object, prefab or Project FBX."
+    },
+    {
+      "source": "Выбери корень скелета или prefab с костями.",
+      "value": "Choose a skeleton root or a prefab with bones."
+    },
+    {
+      "source": "Выбери корневой объект только персонажа — без пола, камеры и окружения.",
+      "value": "Choose the root object only for the character  ·  without the gender, camera and surroundings."
+    },
+    {
+      "source": "Выбери кость волос, ремня или рюкзака в списке сверху и добавь пружину. Нужны отдельные кости с весами либо прикреплённые предметы. Задай направление кончика, жёсткость, затухание и предел угла.",
+      "value": "Select a hair bone, belt or backpack from the list above and add a spring. You need separate bones with weights or attached items."
+    },
+    {
+      "source": "Выбери кость голубой точкой или списком сверху, затем добавь ограничение. Углы задаются относительно сохранённой опорной позы. Ограничения могут уменьшать точность попадания в IK-цель.",
+      "value": "Select the bone with a blue dot or a list at the top, then add the limitation. The angles are set relative to the retained support position."
+    },
+    {
+      "source": "Выбери кость и настрой её влияние на поверхность тела.",
+      "value": "Select a bone and adjust its influence on the mesh."
+    },
+    {
+      "source": "Выбери кость или контрол текущего инструмента.",
+      "value": "Select the bone or control of the current instrument."
+    },
+    {
+      "source": "Выбери кость с дочерним суставом.",
+      "value": "Pick a bone with a daughter joint."
+    },
+    {
+      "source": "Выбери кость точкой в 3D или списком сверху.",
+      "value": "Choose a bone from the 3D dot or the list above."
+    },
+    {
+      "source": "Выбери кость этого персонажа.",
+      "value": "Choose the bone of this character."
+    },
+    {
+      "source": "Выбери кость.",
+      "value": "Select a bone."
+    },
+    {
+      "source": "Выбери меш отдельным объектом.",
+      "value": "Choose a bag with a separate object."
+    },
+    {
+      "source": "Выбери меш персонажа.",
+      "value": "Choose a character bag."
+    },
+    {
+      "source": "Выбери модель в сцене или prefab/FBX в Project.",
+      "value": "Choose a model from the stage or a prefab/FBX from Project."
+    },
+    {
+      "source": "Выбери непустой AnimationClip.",
+      "value": "Choose the AnimationClip that's not empty."
+    },
+    {
+      "source": "Выбери непустой профиль.",
+      "value": "Select the empty profile."
+    },
+    {
+      "source": "Выбери оружие с коллайдерами рукоятки.",
+      "value": "Pick up the gun with the handlebars."
+    },
+    {
+      "source": "Выбери папку в Project или перетащи её в источник.",
+      "value": "Select the folder in Project or drag it to the source."
+    },
+    {
+      "source": "Выбери папку из Project.",
+      "value": "Pick a folder from Project."
+    },
+    {
+      "source": "Выбери персонажа в обычной сцене.",
+      "value": "Choose a character in a normal scene."
+    },
+    {
+      "source": "Выбери персонажа в обычной сцене. Если есть Animator — выбери объект с ним.",
+      "value": "Choose a character in a normal scene. If there's an Animator, choose an object with him."
+    },
+    {
+      "source": "Выбери персонажа в сцене.",
+      "value": "Choose a character in the scene."
+    },
+    {
+      "source": "Выбери персонажа и библиотеку.",
+      "value": "Choose a character and a library."
+    },
+    {
+      "source": "Выбери прикреплённый к правой кисти экземпляр предмета и создай точки хвата.",
+      "value": "Select a copy of the item attached to the right brush and create a grip point."
+    },
+    {
+      "source": "Выбери сегмент: коллайдер и сустав доступны ниже. Зелёные каркасы тел видны в Scene. Проверка падения и ударов — в Play.",
+      "value": "Select a segment: the colliders and joints are available below. The green body frames are visible in Scene. Check for falls and impacts  ·  in Play."
+    },
+    {
+      "source": "Выбери скелет из Hierarchy или Project, либо нажми «Выбрать Manny».",
+      "value": "Select a skeleton from Hierarchy or Project, or click “Choose Manny”."
+    },
+    {
+      "source": "Выбери состояние и потяни кость в 3D. Чтобы кисти оставались на оружии, правь точки хвата. Для свободной правки руки отключи удержание.",
+      "value": "Choose a state and drag a bone in 3D. Edit the grip targets to keep the hands on the weapon. Turn off hand locking to edit an arm freely."
+    },
+    {
+      "source": "Выбери сустав вместо LastBone.",
+      "value": "Choose the joint instead of LastBone."
+    },
+    {
+      "source": "Выбери сустав внутри ручного скелета.",
+      "value": "Pick the joint inside the hand skeleton."
+    },
+    {
+      "source": "Выбери сустав и щёлкни по поверхности тела в 3D. Точки зелёные. После разметки нажми «Подогнать». Дочерние суставы без отметки сохранят своё положение.",
+      "value": "Select the joint and click on the surface of the body in 3D. The dots are green. After you mark, click on the \"Call\" button."
+    },
+    {
+      "source": "Выбери хотя бы одну кость.",
+      "value": "Choose at least one bone."
+    },
+    {
+      "source": "Выбери черновик.",
+      "value": "Choose a drawing."
+    },
+    {
+      "source": "Выбери экземпляр оружия в сцене, прикреплённый к правой кисти.",
+      "value": "Pick a copy of the gun in the scene attached to the right brush."
+    },
+    {
+      "source": "Выбери эталонный FBX Manny или Quinn с полным скелетом.",
+      "value": "Pick the standard FBX Manny or Quinn with a full skeleton."
+    },
+    {
+      "source": "Выбор области и скорости меняет только предпросмотр. Исходный клип, библиотека и контроллер остаются сохранёнными в прежнем виде.",
+      "value": "The choice of area and speed changes only the preview. The original clip, library and controller remain the same."
+    },
+    {
+      "source": "Выбран исходный скелет модели. Его перемещение изменяет исходную позу. Для независимой подгонки создай отдельный черновик.",
+      "value": "The model's original skeleton is selected, its movement changes the original posture."
+    },
+    {
+      "source": "Выбрана: ",
+      "value": "Selected: "
+    },
+    {
+      "source": "Выбранная кость должна находиться внутри корня ручного скелета.",
+      "value": "The selected bone must be inside the root of the hand skeleton."
+    },
+    {
+      "source": "Выбрать Manny",
+      "value": "Pick up Manny."
+    },
+    {
+      "source": "Выбрать библиотеку…",
+      "value": "Choose Library…"
+    },
+    {
+      "source": "Выбрать добавленную анимацию…",
+      "value": "Select the added animation..."
+    },
+    {
+      "source": "Выбрать дорожку. Delete — ключи дорожки в кадре, Shift+Delete — ключи всех частей в кадре.",
+      "value": "Delete  ·  the key to the path in the frame, Shift+Delete  ·  the key to all the parts in the frame."
+    },
+    {
+      "source": "Выбрать клип для этого персонажа",
+      "value": "Select a video for this character"
+    },
+    {
+      "source": "Выбрать модель…",
+      "value": "Choose Model…"
+    },
+    {
+      "source": "Выбрать совместимые",
+      "value": "Select compatible"
+    },
+    {
+      "source": "Выбрать таз",
+      "value": "Select the bowl"
+    },
+    {
+      "source": "Выделено костей: ",
+      "value": "The bones are: "
+    },
+    {
+      "source": "Выделено костей: {0}\nАктивная: ",
+      "value": "Bones are assigned: {0} Active: "
+    },
+    {
+      "source": "Выделено: ",
+      "value": "Highlighted: "
+    },
+    {
+      "source": "Выделено: {0}",
+      "value": "Selected: {0}"
+    },
+    {
+      "source": "Выйди из Play для предпросмотра в редакторе.",
+      "value": "Get out of Play for a preview in the editor."
+    },
+    {
+      "source": "Выйди из Play для предпросмотра. В Play используй кнопки переключения действий.",
+      "value": "Go out of Play to preview. In Play, use the switch buttons."
+    },
+    {
+      "source": "Выйди из Play перед выбором модели для редактирования.",
+      "value": "Exit Play before choosing the model to edit."
+    },
+    {
+      "source": "Выйди из Play перед изменением библиотеки.",
+      "value": "Get out of Play before you change the library."
+    },
+    {
+      "source": "Выйди из Play перед редактированием.",
+      "value": "Get out of Play before you edit."
+    },
+    {
+      "source": "Выйди из Play перед сохранением привязок.",
+      "value": "Get out of the Play before you save the bandages."
+    },
+    {
+      "source": "Выйди из Play.",
+      "value": "Get out of the Play."
+    },
+    {
+      "source": "Высота плеч / рост",
+      "value": "Shoulder height / height"
+    },
+    {
+      "source": "Высота таза / рост",
+      "value": "Height of thigh / height"
+    },
+    {
+      "source": "Выставлено суставов: ",
+      "value": "Exhibited joints: "
+    },
+    {
+      "source": "Выставлено суставов: {0}. Проверь сбоку и вручную уточни глубину.",
+      "value": "Exhibited joints: {0}. Check the side and manually specify depth."
+    },
+    {
+      "source": "Выстрел / отдача",
+      "value": "Shoot / return"
+    },
+    {
+      "source": "ГОТОВЫЕ КЛИПЫ В 3D",
+      "value": "Ready Clip in 3D"
+    },
+    {
+      "source": "Габариты не похожи на стоящего человека в T/A-позе. Проверь ориентацию и выбери только модель без окружения.",
+      "value": "The gabarits don't look like a standing man in a T/A position, so check orientation and only choose a model without surroundings."
+    },
+    {
+      "source": "Глубина по центру тела",
+      "value": "The depth of the body"
+    },
+    {
+      "source": "Голова",
+      "value": "The head"
+    },
+    {
+      "source": "Голова / шея",
+      "value": "Head and Neck"
+    },
+    {
+      "source": "Голова и шея",
+      "value": "Head and Neck"
+    },
+    {
+      "source": "Готово. Ctrl + клик — несколько костей. ПКМ + WASD — камера. Ctrl + Z — отмена.",
+      "value": "Ready. Ctrl-click to select multiple bones. Right mouse + WASD moves the camera. Ctrl+Z to undo."
+    },
+    {
+      "source": "Готово: создан скелет, веса, Humanoid Avatar и prefab. В Studio создай библиотеку и примени набор. Для анимации отдельных частей выбери «Часть тела». Ctrl+Z отменяет создание в сцене; файлы сохраняются.",
+      "value": "Ready: Create a skeleton, a weight, a Humanoid Avatar and a prefab. Create a library in the Studio and use a set. To animate individual parts, select “Body Part”. Ctrl+Z cancels the creation in the scene; files are saved."
+    },
+    {
+      "source": "Готовые персонажи/Manny · родной скелет",
+      "value": "Ready-made Characters/Manny · original skeleton"
+    },
+    {
+      "source": "Готовый prefab",
+      "value": "Ready prefab"
+    },
+    {
+      "source": "Готовый клип",
+      "value": "The clip is ready."
+    },
+    {
+      "source": "Готовый персонаж сохранён: ",
+      "value": "The ready character is saved: "
+    },
+    {
+      "source": "Готовый персонаж сохранён: {0}. Для новых сцен добавляй эту копию.",
+      "value": "{0}. For new scenes, add this copy."
+    },
+    {
+      "source": "Граната",
+      "value": "The grenade."
+    },
+    {
+      "source": "Граната и ближний бой запускают назначенные анимации. Создание снаряда, урона и проверка доступности укрытия подключаются игровым контроллером. Подгонка пальцев — геометрическая начальная поза по коллайдерам; точность зависит от осей костей и формы рукоятки.",
+      "value": "The grenade and the close-fighting trigger the designated animations. The creation of the projectile, the damage and the availability of cover are connected by the game controller."
+    },
+    {
+      "source": "Грудь",
+      "value": "The chest"
+    },
+    {
+      "source": "Гуманоид готов к клипам Humanoid.",
+      "value": "The humanoid is ready for the humanoid clips."
+    },
+    {
+      "source": "ДВУРУЧНЫЙ ХВАТ • HUMANOID IK",
+      "value": "I 've been working on this for a while."
+    },
+    {
+      "source": "ДОРОЖКИ ЧАСТЕЙ ТЕЛА · ПКМ по ключу",
+      "value": "BODY TRACKS · Right-click a key"
+    },
+    {
+      "source": "Двигай и вращай суставы внутри модели. Привязка компенсируется во время правки: поверхность, веса и blend shapes сохраняются. Начать можно кнопкой или первым перемещением кости.",
+      "value": "Move and rotate the joints inside the model. The fastener is compensated during straightening: the surface, weight, and blend shapes are retained."
+    },
+    {
+      "source": "Двигай цели кистей, стоп и таза. Записывай результат в анимацию.",
+      "value": "Move the hand, foot, and pelvis targets. Record the resulting pose."
+    },
+    {
+      "source": "Движение взгляда",
+      "value": "Moving the gaze"
+    },
+    {
+      "source": "Движение целиком. Координаты запоминаются при экспорте; после переноса модели примени набор заново.",
+      "value": "The coordinates are remembered when you export; after you move the model, use the set again."
+    },
+    {
+      "source": "Двуручный IK доступен для Humanoid Avatar.",
+      "value": "The two-door IK is available for the Humanoid Avatar."
+    },
+    {
+      "source": "Действие",
+      "value": "The action"
+    },
+    {
+      "source": "Действие ближнего боя",
+      "value": "The action of the close combat"
+    },
+    {
+      "source": "Действие гранаты",
+      "value": "The action of the grenade"
+    },
+    {
+      "source": "Действие тела",
+      "value": "The action of the body"
+    },
+    {
+      "source": "Демо ходьбы",
+      "value": "The walk demo"
+    },
+    {
+      "source": "Демо-персонаж",
+      "value": "The demo character"
+    },
+    {
+      "source": "Деталь",
+      "value": "Details"
+    },
+    {
+      "source": "Длительность",
+      "value": "Length"
+    },
+    {
+      "source": "Длительность, с",
+      "value": "Duration, with"
+    },
+    {
+      "source": "Длительность, сек.",
+      "value": "Duration (s)"
+    },
+    {
+      "source": "Для UE5 добавь эталонный FBX Manny/Quinn в поле «Эталон UE5». Он не входит в пакет.",
+      "value": "For UE5, add the reference FBX Manny/Quinn in the “Ethalon UE5” field."
+    },
+    {
+      "source": "Для быстрого выбора нужен Humanoid Avatar. Иначе выбери кость вручную.",
+      "value": "You need a Humanoid Avatar to make a quick choice."
+    },
+    {
+      "source": "Для добавления действий нужен обычный Animator Controller из Project. Клипы можно сохранить в библиотеку отдельно.",
+      "value": "You need a regular Project Animator Controller to add actions."
+    },
+    {
+      "source": "Для живой правки костей и хвата открой этот раздел в Play Mode.",
+      "value": "Open this section in Play Mode to edit bones and grips live."
+    },
+    {
+      "source": "Для изменения иерархии используй отдельный черновик или распакуй экземпляр prefab в Unity.",
+      "value": "To change the hierarchy, use a separate drawing or unpack the prefab copy in Unity."
+    },
+    {
+      "source": "Для исправления нужны уникальные имена костей и объектов внутри персонажа.",
+      "value": "To correct, you need unique names of the bones and objects inside the character."
+    },
+    {
+      "source": "Для начальной автопривязки используй модель до 1 000 000 вершин.",
+      "value": "Use a model up to 1,000,000 vertices to start the car."
+    },
+    {
+      "source": "Для переноса на Humanoid не найдена кость ",
+      "value": "No bone found for transfer to Humanoid. "
+    },
+    {
+      "source": "Для преобразования выбери FBX. Отдельный .anim не содержит скелет для создания Avatar.",
+      "value": "For conversion, select FBX. The separate.anim doesn't have a skeleton to create Avatar."
+    },
+    {
+      "source": "Для редактирования выйди из Play. Для проверки готовых действий используй Animation Studio.",
+      "value": "For editing, go out of Play and use Animation Studio to check for action."
+    },
+    {
+      "source": "Для ручной подгонки создай шаблон без меша в Мастерской, совмести его с моделью в Scene, настрой суставы и выбери этот объект здесь. Положение и масштаб шаблона используются при привязке. Без шаблона скелет строится автоматически.",
+      "value": "For the manual fit, create a template without interference in the Workshop, match it with the model in Scene, set the joint and select this object here."
+    },
+    {
+      "source": "Для сохранения выбери отдельный скелет без меша.",
+      "value": "To preserve it, choose a separate skeleton without interference."
+    },
+    {
+      "source": "Для физического шаблона нужны таз, грудь, голова и полные цепочки рук/ног.",
+      "value": "You need a pelvis, a chest, a head, and a full chain of hands/legs for a physical pattern."
+    },
+    {
+      "source": "Для экспорта скелета нужен привязанный SkinnedMeshRenderer.",
+      "value": "Exporting the skeleton requires a bound SkinnedMeshRenderer."
+    },
+    {
+      "source": "Для этого движения нужен Humanoid Avatar или CharacterAnimationRig с назначенными руками и ногами. Можно создать шарнирного демо-персонажа.",
+      "value": "You need a Humanoid Avatar or a CharacterAnimationRig with your hands and your feet set up for this movement, and you can create a charismatic demo character."
+    },
+    {
+      "source": "Добавить FBX или AnimationClip",
+      "value": "Add FBX or AnimationClip"
+    },
+    {
+      "source": "Добавить Manny с родным скелетом",
+      "value": "Add Manny with his skeleton."
+    },
+    {
+      "source": "Добавить авторскую анимацию",
+      "value": "Add the author animation"
+    },
+    {
+      "source": "Добавить в библиотеку",
+      "value": "Add to the library"
+    },
+    {
+      "source": "Добавить в сцену",
+      "value": "Add to Scene"
+    },
+    {
+      "source": "Добавить вторичное движение",
+      "value": "Add a secondary motion"
+    },
+    {
+      "source": "Добавить действия",
+      "value": "Adding actions"
+    },
+    {
+      "source": "Добавить действия в контроллер",
+      "value": "Adding actions to the controller"
+    },
+    {
+      "source": "Добавить драйвер формы",
+      "value": "Add a form driver"
+    },
+    {
+      "source": "Добавить и применить",
+      "value": "Add and Apply"
+    },
+    {
+      "source": "Добавить клипы из FBX / файла",
+      "value": "Add clips from FBX / file"
+    },
+    {
+      "source": "Добавить коррекцию формы",
+      "value": "Add a form correction"
+    },
+    {
+      "source": "Добавить кость к выбранной",
+      "value": "Add the bone to the selected one"
+    },
+    {
+      "source": "Добавить модель в сцену",
+      "value": "Add a model to the scene"
+    },
+    {
+      "source": "Добавить модель для ручной привязки",
+      "value": "Add a model for the hand tie"
+    },
+    {
+      "source": "Добавить модель из Project в сцену",
+      "value": "Add a project model to the scene"
+    },
+    {
+      "source": "Добавить модуль шутера",
+      "value": "Adding the shooter module"
+    },
+    {
+      "source": "Добавить ограничение",
+      "value": "Adding a restriction"
+    },
+    {
+      "source": "Добавить ограничение выбранной кости",
+      "value": "Add a limit to the selected bone"
+    },
+    {
+      "source": "Добавить ожидание для пустой библиотеки",
+      "value": "Add waiting for an empty library"
+    },
+    {
+      "source": "Добавить пружину выбранной кости",
+      "value": "Add a spring to the selected bone"
+    },
+    {
+      "source": "Добавить ручную кость",
+      "value": "Adding a hand bone"
+    },
+    {
+      "source": "Добавить скелет",
+      "value": "Add the skeleton"
+    },
+    {
+      "source": "Добавить скелет автоматически",
+      "value": "Add the skeleton automatically"
+    },
+    {
+      "source": "Добавить…",
+      "value": "Add…"
+    },
+    {
+      "source": "Добавлено клипов: ",
+      "value": "Added clips: "
+    },
+    {
+      "source": "Добавлено клипов: {0}{1}",
+      "value": "Added clips: {0}{1}"
+    },
+    {
+      "source": "Добавляй сторонние анимации и просматривай их на персонаже.",
+      "value": "Import external animations and preview them on your character."
+    },
+    {
+      "source": "Добавь клип Generic или Humanoid (не Legacy).",
+      "value": "Add a video of Generic or Humanoid (not Legacy)."
+    },
+    {
+      "source": "Добавь скелет в сцену: объект из Project пока нельзя двигать и назначать.",
+      "value": "Add a skeleton to the scene: Project object cannot be moved or assigned yet."
+    },
+    {
+      "source": "Добавь хотя бы одно действие в библиотеку.",
+      "value": "Add at least one action to the library."
+    },
+    {
+      "source": "Добавьте персонажа",
+      "value": "Add a character"
+    },
+    {
+      "source": "Дополнительно: пальцы, глаза и челюсть",
+      "value": "Additionally: fingers, eyes and jaw"
+    },
+    {
+      "source": "Доступно для персонажа: {0} из {1}. Отметь один или несколько клипов.",
+      "value": "Available for character: {0} from {1}. Mark one or more clips."
+    },
+    {
+      "source": "Дочерние суставы на месте",
+      "value": "Daughter joints in place"
+    },
+    {
+      "source": "Дыхание",
+      "value": "Breathing"
+    },
+    {
+      "source": "Если контроллер не содержит IK-слой, создаётся его копия. Система поддерживает Humanoid; точность ограничена длиной руки и качеством Avatar. Это хват, без прицеливания, отдачи и анимации пальцев.",
+      "value": "If the controller doesn't have an IK layer, a copy is created. The system supports Humanoid; the accuracy is limited by the length of the arm and the quality of the Avatar."
+    },
+    {
+      "source": "Если поле пустое, создаётся новая библиотека.",
+      "value": "If the field is empty, a new library is created."
+    },
+    {
+      "source": "ЖИВАЯ ПРАВКА С ОРУЖИЕМ",
+      "value": "LIVE WEAPON POSE"
+    },
+    {
+      "source": "Жёсткость",
+      "value": "Hardness"
+    },
+    {
+      "source": "Жёсткость мышц",
+      "value": "Muscle stiffness"
+    },
+    {
+      "source": "Загрузить профиль скелета",
+      "value": "Download the profile of the skeleton"
+    },
+    {
+      "source": "Закрепить в текущей точке мира",
+      "value": "Locking in the current world point"
+    },
+    {
+      "source": "Закрепление",
+      "value": "It 's fixed."
+    },
+    {
+      "source": "Заменить действие анимации",
+      "value": "Replace the animation action"
+    },
+    {
+      "source": "Заменить действие и применить",
+      "value": "Change the action and apply"
+    },
+    {
+      "source": "Заменить клип анимации",
+      "value": "Replace the animation clip"
+    },
+    {
+      "source": "Заменить контроллер (старый файл сохранится)",
+      "value": "Replace the controller (the old file will be saved)"
+    },
+    {
+      "source": "Заменить меш Manny",
+      "value": "Replace Manny's bag"
+    },
+    {
+      "source": "Записать IK-позу в анимацию",
+      "value": "Write the IK posture into the animation"
+    },
+    {
+      "source": "Записать ключи позы",
+      "value": "Write down the keys to the pose"
+    },
+    {
+      "source": "Записать область",
+      "value": "Record Body Region"
+    },
+    {
+      "source": "Записать текущую позу",
+      "value": "Write down the current position"
+    },
+    {
+      "source": "Записывать",
+      "value": "Write it down"
+    },
+    {
+      "source": "Запиши минимум два ключа.",
+      "value": "Write down at least two keys."
+    },
+    {
+      "source": "Заполни соответствие костей.",
+      "value": "Fill in the bone matching."
+    },
+    {
+      "source": "Заполнить по именам",
+      "value": "Fill in by name"
+    },
+    {
+      "source": "Затвор",
+      "value": "Locked up"
+    },
+    {
+      "source": "Затухание",
+      "value": "It 's going out."
+    },
+    {
+      "source": "Затухание мышц",
+      "value": "Muscle stiffness"
+    },
+    {
+      "source": "Зафиксировать новую привязку",
+      "value": "Set a new connection"
+    },
+    {
+      "source": "Зациклить",
+      "value": "Loop"
+    },
+    {
+      "source": "Зеркально",
+      "value": "It 's a mirror."
+    },
+    {
+      "source": "Зеркальное редактирование",
+      "value": "Mirrored editing"
+    },
+    {
+      "source": "ИГРОВОЙ ПЕРСОНАЖ",
+      "value": "GAME CHARACTER"
+    },
+    {
+      "source": "ИНСТРУМЕНТ ",
+      "value": "The instrument "
+    },
+    {
+      "source": "ИНСТРУМЕНТ {0}",
+      "value": "TOOL {0}"
+    },
+    {
+      "source": "ИНСТРУМЕНТЫ ШУТЕРА",
+      "value": "The tools of the shooter"
+    },
+    {
+      "source": "Игровой персонаж",
+      "value": "Player character"
+    },
+    {
+      "source": "Из Hierarchy",
+      "value": "From Hierarchy"
+    },
+    {
+      "source": "Из библиотеки",
+      "value": "From Library"
+    },
+    {
+      "source": "Из выделения",
+      "value": "Out of the box"
+    },
+    {
+      "source": "Из выделения Project",
+      "value": "From Project"
+    },
+    {
+      "source": "Изменение применено в Scene. Ctrl+Z — отменить.",
+      "value": "The change is applied to Scene. Ctrl+Z  ·  cancel."
+    },
+    {
+      "source": "Изменить IK-позу",
+      "value": "Change the IK position"
+    },
+    {
+      "source": "Изменить IK-цель",
+      "value": "Change the IK goal"
+    },
+    {
+      "source": "Изменить twist-оси",
+      "value": "Change the twist axis"
+    },
+    {
+      "source": "Изменить библиотеку анимаций",
+      "value": "Change the library of animations"
+    },
+    {
+      "source": "Изменить в 3D-окне",
+      "value": "Change to 3D window"
+    },
+    {
+      "source": "Изменить родителя кости",
+      "value": "Changing the parent bone"
+    },
+    {
+      "source": "Имена костей",
+      "value": "Names of the bones"
+    },
+    {
+      "source": "Импорт анимаций",
+      "value": "Import Animations"
+    },
+    {
+      "source": "Импорт папки / клипов…",
+      "value": "Importing the folders/clips..."
+    },
+    {
+      "source": "Импорт сторонних анимаций",
+      "value": "Imports of third-party animations"
+    },
+    {
+      "source": "Импортировать клипы…",
+      "value": "Importing the clips..."
+    },
+    {
+      "source": "Импортируй модель в Project",
+      "value": "Import the model to Project"
+    },
+    {
+      "source": "Импортируй эталон в Unity с осью Y вверх. Проверь преобразование осей FBX.",
+      "value": "Import the reference to Unity with the Y axis upwards."
+    },
+    {
+      "source": "Импульс отдачи",
+      "value": "Impulse of return"
+    },
+    {
+      "source": "Импульс попадания",
+      "value": "The pulse of the hit."
+    },
+    {
+      "source": "Имя анимации",
+      "value": "Name of the animation"
+    },
+    {
+      "source": "Имя кости не должно содержать /.",
+      "value": "The name of the bone must not be contained."
+    },
+    {
+      "source": "Имя крепления",
+      "value": "The name of the attachment"
+    },
+    {
+      "source": "Имя новой кости",
+      "value": "Name of the new bone"
+    },
+    {
+      "source": "Имя формы",
+      "value": "Name of the form"
+    },
+    {
+      "source": "Инструмент для выбранной кости или группы. Ctrl + клик — добавить кость в выделение.",
+      "value": "The tool for the selected bone or group. Ctrl + click  ·  to add the bone to the allocation."
+    },
+    {
+      "source": "Инструменты шутера",
+      "value": "Shooter Tools"
+    },
+    {
+      "source": "Интерфейс",
+      "value": "Interface"
+    },
+    {
+      "source": "Исправить Avatar",
+      "value": "How to fix Avatar"
+    },
+    {
+      "source": "Исправить стороны Humanoid",
+      "value": "Fix the sides of the Humanoid"
+    },
+    {
+      "source": "Исправить стороны Unity Humanoid",
+      "value": "Correcting the sides of Unity Humanoid"
+    },
+    {
+      "source": "Исправлять можно только копию в ImportedAnimations.",
+      "value": "You can only edit a copy in ImportedAnimations."
+    },
+    {
+      "source": "Источник",
+      "value": "Source"
+    },
+    {
+      "source": "Исходная поза",
+      "value": "Starting position"
+    },
+    {
+      "source": "Исходная поза меша",
+      "value": "Mesh Rest Pose"
+    },
+    {
+      "source": "Исходники не изменяются. Совместимость проверяется относительно выбранного персонажа.",
+      "value": "Sources are constant, compatibility is checked for the selected character."
+    },
+    {
+      "source": "Исходное действие удалено из библиотеки. Сохрани как новое действие.",
+      "value": "The original action has been removed from the library."
+    },
+    {
+      "source": "Исходный FBX или пакет нельзя перезаписать. Выключи перезапись: действие будет заменено отдельным .anim.",
+      "value": "The original FBX or packet cannot be rewritten. Turn off rewriting: the action will be replaced by a separate.anim."
+    },
+    {
+      "source": "Исходный клип остаётся неизменным. Скорость и цикл применяются к экспортированной копии.",
+      "value": "The original clip remains unchanged, and the speed and cycle are applied to the exported copy."
+    },
+    {
+      "source": "КАЧЕСТВО ПРИВЯЗКИ",
+      "value": "I 'm not sure I 'm gonna make it."
+    },
+    {
+      "source": "КЛЮЧЕВЫЕ КАДРЫ",
+      "value": "The Key Stage"
+    },
+    {
+      "source": "КОРРЕКТИРУЮЩИЕ ФОРМЫ И МЫШЦЫ",
+      "value": "Corrective Forms and Muscles"
+    },
+    {
+      "source": "КОРРЕКЦИЯ ГОТОВОГО КЛИПА",
+      "value": "I 've got to get back to you."
+    },
+    {
+      "source": "Кадр",
+      "value": "Frame"
+    },
+    {
+      "source": "Кадр ▶",
+      "value": "The frame ▶"
+    },
+    {
+      "source": "Кадров в секунду",
+      "value": "It 's a snapshot."
+    },
+    {
+      "source": "Казахский",
+      "value": "The Kazakh language"
+    },
+    {
+      "source": "Как добавить набор из папки",
+      "value": "How to Import a Folder"
+    },
+    {
+      "source": "Как это работает",
+      "value": "How it works"
+    },
+    {
+      "source": "Какие точки выбирать мышью в 3D-области.",
+      "value": "What points to choose with a mouse in a 3D area."
+    },
+    {
+      "source": "Кисти следуют за оружием",
+      "value": "Hands follow weapon"
+    },
+    {
+      "source": "Кисть включена",
+      "value": "The brush is on"
+    },
+    {
+      "source": "Кисть действует по радиусу в 3D, включая близкие вершины на обратной стороне тонкой детали. После Undo назначения меша создай новую редактируемую копию. Положение скелета меняй во вкладке «Скелет».",
+      "value": "The brush works in 3D radius, including nearby vertices on the reverse side of the fine detail."
+    },
+    {
+      "source": "Кисть отсутствует в списке костей.",
+      "value": "The brush is missing from the bone list."
+    },
+    {
+      "source": "Кисть этой версии поддерживает до 4 влияний на вершину. Меши с большим числом влияний не изменяются.",
+      "value": "The brush of this version supports up to 4 effects on the top."
+    },
+    {
+      "source": "Кисть • локальная позиция",
+      "value": "The brush • the local position"
+    },
+    {
+      "source": "Кисть • локальный поворот",
+      "value": "The brush • the local turn"
+    },
+    {
+      "source": "Китайский (упрощённый)",
+      "value": "Chinese (simplified)"
+    },
+    {
+      "source": "Клавиша",
+      "value": "Key"
+    },
+    {
+      "source": "Клавиша ",
+      "value": "The keyboard "
+    },
+    {
+      "source": "Клавиша {0} уже назначена: {1}",
+      "value": "The {0} key has already been assigned: {1}"
+    },
+    {
+      "source": "Клавиша анимации",
+      "value": "The animation key"
+    },
+    {
+      "source": "Клавиша запуска",
+      "value": "Trigger Key"
+    },
+    {
+      "source": "Клип / FBX",
+      "value": "Clip / FBX"
+    },
+    {
+      "source": "Клип Humanoid требует корректного Humanoid Avatar на выбранном объекте.",
+      "value": "The Humanoid clip requires the correct Humanoid Avatar on the selected object."
+    },
+    {
+      "source": "Клип без анимационных кривых. Возможно, это пустое ожидание оружия.",
+      "value": "It's a video without any animation curves, maybe it's just a blank wait for a weapon."
+    },
+    {
+      "source": "Клип в файле",
+      "value": "Clip in File"
+    },
+    {
+      "source": "Клип выбран. Нажми ▶ под персонажем — Play Mode Unity не нужен.",
+      "value": "Click ▶ under the character  ·  Play Mode Unity is not required."
+    },
+    {
+      "source": "Клип ещё не выбран. Добавленные в библиотеку анимации появятся в списке сверху.",
+      "value": "The video hasn't been selected yet, and the animations added to the library will appear on the list at the top."
+    },
+    {
+      "source": "Клип из FBX сохраняется отдельным .anim. В библиотеке заменяется действие, исходный FBX сохраняется.",
+      "value": "The FBX clip is saved with a separate.anim."
+    },
+    {
+      "source": "Клип открыт для правки. Выбери кадр и кости; автоключ записывает изменения после перетаскивания.",
+      "value": "The clip is open for editing. Select the frame and the bones; the auto-key records the changes after you drag it."
+    },
+    {
+      "source": "Клип отсутствует или использует Legacy. Выбери Generic или Humanoid.",
+      "value": "The clip is missing or using Legacy."
+    },
+    {
+      "source": "Ключ записан: ",
+      "value": "The key is written: "
+    },
+    {
+      "source": "Ключ записан: {0} сек.",
+      "value": "The key is {0} sec."
+    },
+    {
+      "source": "Ключ уже находится у границы клипа.",
+      "value": "The key's already at the edge of the video."
+    },
+    {
+      "source": "Ключи всех частей",
+      "value": "Keys to all parts"
+    },
+    {
+      "source": "Ключи сохранены в ",
+      "value": "The keys are saved in "
+    },
+    {
+      "source": "Ключи сохранены в {0}",
+      "value": "Keys saved in {0}"
+    },
+    {
+      "source": "Ключи части «",
+      "value": "The keys of the part"
+    },
+    {
+      "source": "Ключи части «{0}»",
+      "value": "Keys to the part “{0}”"
+    },
+    {
+      "source": "Ключи части «{0}» перенесены на кадр {1}.",
+      "value": "The keys to the “{0}” part have been moved to the {1} frame."
+    },
+    {
+      "source": "Кнопки запускают последнюю применённую версию набора. Изменил библиотеку — примени её заново.",
+      "value": "The buttons run the latest version of the set."
+    },
+    {
+      "source": "Конструктор рига",
+      "value": "Rig Builder"
+    },
+    {
+      "source": "Контроллер IK",
+      "value": "The controller IK"
+    },
+    {
+      "source": "Контроллер проигрывателя",
+      "value": "The player controller"
+    },
+    {
+      "source": "Копировать правки",
+      "value": "Copy edits"
+    },
+    {
+      "source": "Копия FBX не импортирована.",
+      "value": "Copy of FBX is not imported."
+    },
+    {
+      "source": "Копия создана. Теперь можно рисовать веса.",
+      "value": "Now you can draw the weights."
+    },
+    {
+      "source": "Копия сохраняет исправленный Avatar, меш, веса, крепления и контроллер. После ручной подгонки сначала привяжи тело к новым суставам. Старые prefab остаются отдельными версиями.",
+      "value": "A copy retains the repaired Avatar, bag, weight, fastening and controller. After manual adjustment, first attach the body to the new joints."
+    },
+    {
+      "source": "Корпус / корень",
+      "value": "Torso / Root"
+    },
+    {
+      "source": "Корректирующие формы",
+      "value": "Corrective Shapes"
+    },
+    {
+      "source": "Коррекция выбранных костей",
+      "value": "Correction of selected bones"
+    },
+    {
+      "source": "Коррекция записана: ",
+      "value": "The correction is: "
+    },
+    {
+      "source": "Коррекция записана: {0} сек. Костей: {1}",
+      "value": "Correction written: {0} sec. Bones: {1}"
+    },
+    {
+      "source": "Кости",
+      "value": "Bones"
+    },
+    {
+      "source": "Кости доступны. Используй клипы с той же иерархией или проверь назначение Humanoid.",
+      "value": "Use clips with the same hierarchy, or check the Humanoid assignment."
+    },
+    {
+      "source": "Кости не выбраны. Ctrl + клик — добавить или убрать кость.",
+      "value": "No bones selected. Ctrl-click to add or remove a bone."
+    },
+    {
+      "source": "Кость",
+      "value": "Bone"
+    },
+    {
+      "source": "Кость ",
+      "value": "The bone "
+    },
+    {
+      "source": "Кость {0} должна находиться внутри root эталона.",
+      "value": "The {0} bone must be inside the root of the reference."
+    },
+    {
+      "source": "Кость добавлена. Выставь её на модели и назначь роль ниже. Дополнительной кости без роли можно вручную задать веса после привязки.",
+      "value": "Add the bone, put it on the model and assign the role below."
+    },
+    {
+      "source": "Кость или крепление",
+      "value": "Bone or attachment"
+    },
+    {
+      "source": "Крен экрана",
+      "value": "Screening of the screen"
+    },
+    {
+      "source": "Крепление",
+      "value": "Attachment"
+    },
+    {
+      "source": "Крепление создано. Настрой локальные смещение и поворот ниже.",
+      "value": "Set the local displacement and turn below."
+    },
+    {
+      "source": "Крепление • позиция",
+      "value": "- The position."
+    },
+    {
+      "source": "Крепления",
+      "value": "Attachments"
+    },
+    {
+      "source": "Крупный масштаб",
+      "value": "Large UI Scale"
+    },
+    {
+      "source": "Куда добавить",
+      "value": "Where to add"
+    },
+    {
+      "source": "Кыргызский",
+      "value": "Kyrgyz language"
+    },
+    {
+      "source": "ЛКМ по точке — выбрать кость; перетаскивание — сдвиг или поворот выбранным инструментом сверху. Для глубины используй локальную ось и вид сбоку. ПКМ + WASD — камера; Shift — точная правка; Ctrl+Z — отмена.",
+      "value": "LCM at the point  ·  select the bone; drag  ·  shift or turn by the chosen tool from above. For depth use the local axis and side view. PCM + WASD  ·  camera; Shift  ·  precise straightening; Ctrl+Z  ·  cancellation."
+    },
+    {
+      "source": "ЛКМ: править · Ctrl + клик: несколько костей · ПКМ + WASD: полёт · Q/E: высота · Shift: быстрее · F: весь персонаж",
+      "value": "LKM: to rule · Ctrl + click: a few bones · PCM + WASD: flight · Q/E: height · Shift: faster · F: whole character"
+    },
+    {
+      "source": "Левая ",
+      "value": "On the left "
+    },
+    {
+      "source": "Левая кисть",
+      "value": "Left brush"
+    },
+    {
+      "source": "Левая кисть • поворот",
+      "value": "Left brush • turn"
+    },
+    {
+      "source": "Левая кисть • позиция",
+      "value": "Left brush • position"
+    },
+    {
+      "source": "Левая рука",
+      "value": "Left Arm"
+    },
+    {
+      "source": "Левая стопа",
+      "value": "Left foot"
+    },
+    {
+      "source": "Левое бедро",
+      "value": "Left thigh"
+    },
+    {
+      "source": "Левое колено",
+      "value": "Left knee"
+    },
+    {
+      "source": "Левое плечо",
+      "value": "Left shoulder"
+    },
+    {
+      "source": "Левые пальцы стопы",
+      "value": "Left toes"
+    },
+    {
+      "source": "Левый локоть",
+      "value": "Left elbow"
+    },
+    {
+      "source": "Локальные ограничения суставов",
+      "value": "Local boundaries of joints"
+    },
+    {
+      "source": "Локальные оси кости",
+      "value": "Local axes of bone"
+    },
+    {
+      "source": "Локоть • локальная позиция",
+      "value": "Location • Location"
+    },
+    {
+      "source": "Локоть • позиция",
+      "value": "Location • position"
+    },
+    {
+      "source": "МАСТЕРСКАЯ ПЕРСОНАЖА",
+      "value": "CHARACTER WORKSHOP"
+    },
+    {
+      "source": "Магазин",
+      "value": "The store"
+    },
+    {
+      "source": "Максимальный сгиб °",
+      "value": "Maximum slope"
+    },
+    {
+      "source": "Максимум XYZ °",
+      "value": "Maximum of XYZ °"
+    },
+    {
+      "source": "Максимум · 3072",
+      "value": "Maximum · 3072"
+    },
+    {
+      "source": "Манипулятор в Scene",
+      "value": "The manipulator in Scene"
+    },
+    {
+      "source": "Масса и поведение тела",
+      "value": "Body weight and behavior"
+    },
+    {
+      "source": "Мастерская",
+      "value": "The workshop"
+    },
+    {
+      "source": "Мастерская персонажа",
+      "value": "The character workshop"
+    },
+    {
+      "source": "Масштаб",
+      "value": "The scale"
+    },
+    {
+      "source": "Масштаб крепления",
+      "value": "The scale of the attachment"
+    },
+    {
+      "source": "Масштаб рига",
+      "value": "The scale of the rig"
+    },
+    {
+      "source": "Меш",
+      "value": "Mesh"
+    },
+    {
+      "source": "Меш / модель",
+      "value": "Mesh / model"
+    },
+    {
+      "source": "Меш Manny ",
+      "value": "Manny's mess "
+    },
+    {
+      "source": "Меш Manny {0}",
+      "value": "Manny {0}"
+    },
+    {
+      "source": "Меш «{0}» недоступен для чтения. Для FBX нужна версия меша с Read/Write.",
+      "value": "The “{0}” mesh is not available for reading."
+    },
+    {
+      "source": "Меш «{0}» отсутствует в читаемой копии.",
+      "value": "The mesh “{0}” is missing from the read copy."
+    },
+    {
+      "source": "Меш зафиксирован. Двигай кости в плагине, Scene или Inspector. Нажми «Применить новые суставы», чтобы завершить подгонку.",
+      "value": "The mesh is fixed. Move the bones in the plug, Scene or Inspector."
+    },
+    {
+      "source": "Меш персонажа",
+      "value": "Character mesh"
+    },
+    {
+      "source": "Меш сохранён. Сохрани сцену, чтобы сохранить назначение копии.",
+      "value": "Save the scene to save the copy's purpose."
+    },
+    {
+      "source": "Меш текущего персонажа",
+      "value": "The current character mesh"
+    },
+    {
+      "source": "Минимальный сгиб °",
+      "value": "Minimum bowing"
+    },
+    {
+      "source": "Минимум XYZ °",
+      "value": "At least XYZ °"
+    },
+    {
+      "source": "Мир",
+      "value": "The world"
+    },
+    {
+      "source": "Мировые оси",
+      "value": "Axis of the World"
+    },
+    {
+      "source": "Модели в открытых сценах и импортированные ассеты из Project.",
+      "value": "Open-scene models and imported assets from Project."
+    },
+    {
+      "source": "Модели и синхронизация",
+      "value": "Models and synchronization"
+    },
+    {
+      "source": "Модель",
+      "value": "Model"
+    },
+    {
+      "source": "Модель / prefab / FBX",
+      "value": "Model / prefab / FBX"
+    },
+    {
+      "source": "Модель выбрана сверху. Создай отдельный черновик: его кости можно двигать поверх тела, не деформируя исходник. Сначала останови анимацию и поставь модель в T/A-позу.",
+      "value": "The model is selected from above. Create a separate pattern: its bones can move over the body without deforming the source. First stop the animation and put the model in a T/A position."
+    },
+    {
+      "source": "Модель выбрана. Нажми «Добавить в сцену» над персонажем, чтобы начать работу.",
+      "value": "Select the model. Click \"Add to the scene\" above the character to start work."
+    },
+    {
+      "source": "Модель выключена в Hierarchy. Включи её, чтобы двигать кости и смотреть клипы.",
+      "value": "The model is turned off in Hierarchy, turn it on to move the bones and watch the clips."
+    },
+    {
+      "source": "Модель и скелет экспортированы: ",
+      "value": "Model and skeleton exported: "
+    },
+    {
+      "source": "Модель и скелет экспортированы: {0}. Импорт в Unreal и материалы проверь отдельно.",
+      "value": "Model and skeleton exported: {0}. Import to Unreal and check materials separately."
+    },
+    {
+      "source": "Модель имеет нулевую высоту. Она должна стоять вдоль оси Y.",
+      "value": "The model has a height of zero. It should be along the Y-axis."
+    },
+    {
+      "source": "Модель не выбрана",
+      "value": "No model selected"
+    },
+    {
+      "source": "Можно также выбрать корень своего скелета из Hierarchy и назначить роли ниже.",
+      "value": "You can also choose the root of your skeleton from the Hierarchy and assign roles below."
+    },
+    {
+      "source": "На месте",
+      "value": "In Place"
+    },
+    {
+      "source": "На месте ✓",
+      "value": "In Place ✓"
+    },
+    {
+      "source": "На рукоятке нужны коллайдеры.",
+      "value": "The handle needs the colliders."
+    },
+    {
+      "source": "На соседнем кадре уже есть ключ этой части. Освободи этот кадр перед сдвигом.",
+      "value": "The key to that part is already on the next frame."
+    },
+    {
+      "source": "Набор",
+      "value": "The set"
+    },
+    {
+      "source": "Набор AlterunaFPS",
+      "value": "Set of AlterunaFPS"
+    },
+    {
+      "source": "Набор применён. Включи Play и нажимай действия ниже. Ctrl+Z отменяет назначение; экспортированные файлы сохраняются.",
+      "value": "Set is used. Turn on Play and click the action below. Ctrl+Z cancels the assignment; the exported files are saved."
+    },
+    {
+      "source": "Нажми и введи клавишу. Escape — отмена, Backspace — сброс.",
+      "value": "Press and type the key. Escape canceled, Backspace canceled."
+    },
+    {
+      "source": "Нажми клавишу…",
+      "value": "Press a key…"
+    },
+    {
+      "source": "Нажми на голубую точку кости. Выбери «Перемещение» над 3D-областью и перетащи сустав. Ctrl + клик — выделить несколько костей. Для глубины поверни камеру ПКМ или выбери локальную ось. Shift — точная правка, Ctrl+Z — отмена.",
+      "value": "Click on the blue point of the bone. Select  · Movement ·  over the 3D area and drag the joint. Ctrl + click  ·  to separate several bones. For depth, turn the PCM camera or select the local axis. Shift  ·  precise straightening, Ctrl+Z  ·  cancelling."
+    },
+    {
+      "source": "Название",
+      "value": "Name"
+    },
+    {
+      "source": "Назначения и иерархия → Привязка",
+      "value": "Appointments and hierarchy → Binding"
+    },
+    {
+      "source": "Назначить выбранную в 3D кость",
+      "value": "Select the selected 3D bone"
+    },
+    {
+      "source": "Назначить действия",
+      "value": "Specify the actions"
+    },
+    {
+      "source": "Назначить клавиши анимаций",
+      "value": "Select the animation keys"
+    },
+    {
+      "source": "Назначить контроллер",
+      "value": "Select the controller"
+    },
+    {
+      "source": "Назначить копию контроллера",
+      "value": "Select a copy of the controller"
+    },
+    {
+      "source": "Назначить кости по именам",
+      "value": "Naming the bones"
+    },
+    {
+      "source": "Назначить перезарядку",
+      "value": "Set the recharge"
+    },
+    {
+      "source": "Назначить роль кости",
+      "value": "Determine the role of the bone"
+    },
+    {
+      "source": "Назначить хват",
+      "value": "Select the catch"
+    },
+    {
+      "source": "Назначить…",
+      "value": "To designate the..."
+    },
+    {
+      "source": "Назначь head в CharacterAnimationRig или используй Humanoid Avatar.",
+      "value": "Select head in CharacterAnimationRig or use Humanoid Avatar."
+    },
+    {
+      "source": "Назначь готовую blend shape модели и сустав плеча, локтя или колена. Кривая связывает угол сустава с весом формы; Muscle Pulse задаёт дополнительную пульсацию. Изготовление самой скульптурной формы выполняется в 3D-редакторе.",
+      "value": "Select a ready-made blend shape model and shoulder, elbow or knee joint. The curve links the joint angle to the shape weight; the Muscle Pulse sets an additional pulse."
+    },
+    {
+      "source": "Назначь клавиши для готовых действий персонажа.",
+      "value": "Assign keys to character actions."
+    },
+    {
+      "source": "Назначь клавишу → примени клавиши → включи Play и щёлкни Game. Частичные действия запускаются на своих слоях.",
+      "value": "Select the key → apply the key → turn on Play and click Game."
+    },
+    {
+      "source": "Назначь кость и внешний объект-цель. Ограничения выполняются перед IK конечностей. Взгляд направляет выбранную локальную ось к цели.",
+      "value": "Identify the bone and the outer object-target. The boundaries are executed in front of the IK limbs."
+    },
+    {
+      "source": "Назначь оружие и кисть выше.",
+      "value": "Point the gun and brush higher."
+    },
+    {
+      "source": "Назначь проигрыватели двух моделей с одинаковыми названиями действий. Для прицеливания укажи цель взгляда и влияние прицела. Отдача, дыхание и покачивание применяются к отдельному родителю оружия. Проверяй движения в Play.",
+      "value": "Identify the players of two models with the same action names. To target, specify the aim of the sight and the impact of the target."
+    },
+    {
+      "source": "Назначь роли костей и привяжи модель к своему скелету.",
+      "value": "Map bone roles and bind the model to your skeleton."
+    },
+    {
+      "source": "Назначь роль ",
+      "value": "Select a role "
+    },
+    {
+      "source": "Назначь роль {0} через вкладку «Привязка».",
+      "value": "Select the role of {0} through the “Link” tab."
+    },
+    {
+      "source": "Найдено: ",
+      "value": "Found: "
+    },
+    {
+      "source": "Найдено: {0} · доступно для персонажа: {1}{2}",
+      "value": "Found: {0} · Available for character: {1}{2}"
+    },
+    {
+      "source": "Найти инструмент по названию или задаче: пальцы, перезарядка, веса…",
+      "value": "Find the tool by name or task: fingers, recharge, weight..."
+    },
+    {
+      "source": "Наклон",
+      "value": "The slope"
+    },
+    {
+      "source": "Наклон взгляда, °",
+      "value": "The slope of the gaze, °"
+    },
+    {
+      "source": "Наклон из укрытия",
+      "value": "He leaned out of hiding."
+    },
+    {
+      "source": "Направить ось на дочерний сустав",
+      "value": "Directing the axis to the daughter joint"
+    },
+    {
+      "source": "Направление кончика",
+      "value": "Direction of the tip"
+    },
+    {
+      "source": "Направление локтя",
+      "value": "The direction of the elbow"
+    },
+    {
+      "source": "Направление сгиба",
+      "value": "The direction of the bend"
+    },
+    {
+      "source": "Настроено суставов: ",
+      "value": "The joints are arranged: "
+    },
+    {
+      "source": "Настроено суставов: {0}. Запиши позу во вкладке таймлайна; проверь большой палец вручную.",
+      "value": "{0}. Write down your posture on the timeline tab; check your thumb manually."
+    },
+    {
+      "source": "Настроить IK",
+      "value": "Configure the IK"
+    },
+    {
+      "source": "Настроить IK Pass",
+      "value": "Configure the IK Pass"
+    },
+    {
+      "source": "Настроить двуручный хват",
+      "value": "Set the two-handed grip"
+    },
+    {
+      "source": "Настроить оси кости",
+      "value": "Set the axis of the bone"
+    },
+    {
+      "source": "Настроить физику персонажа",
+      "value": "Configure the character physics"
+    },
+    {
+      "source": "Настрой прицеливание, отдачу, хват и события перезарядки.",
+      "value": "Configure aiming, recoil, grip, and reload events."
+    },
+    {
+      "source": "Настрой физические тела, реакции на попадания и вторичное движение.",
+      "value": "Configure rigidbodies, hit reactions, and secondary motion."
+    },
+    {
+      "source": "Настройка скелета",
+      "value": "Rig Setup"
+    },
+    {
+      "source": "Настройка хвата",
+      "value": "Setting is Enough"
+    },
+    {
+      "source": "Настройки",
+      "value": "Settings"
+    },
+    {
+      "source": "Настройки привязки",
+      "value": "Settings for the attachment"
+    },
+    {
+      "source": "Начальная автоматическая привязка для стоящего человека в T/A-позе: Y вверх, лицо вдоль +Z. Руки должны быть отделены от корпуса, ноги — друг от друга. Модели из разных сервисов сначала импортируй в Unity. Произвольные существа и сложная одежда не поддерживаются автоматически.",
+      "value": "The first automatic tie for a standing person in T/A position: Y up, face along +Z. The hands must be separated from the body, the legs  ·  from each other."
+    },
+    {
+      "source": "Начать подгонку с неподвижным телом",
+      "value": "Start Fitting with Mesh Frozen"
+    },
+    {
+      "source": "Начать подгонку скелета",
+      "value": "Starting the skeleton."
+    },
+    {
+      "source": "Не менять",
+      "value": "Keep Existing"
+    },
+    {
+      "source": "Не назначено: ",
+      "value": "Not designated: "
+    },
+    {
+      "source": "Не назначено: {0}",
+      "value": "Not assigned: {0}"
+    },
+    {
+      "source": "Не найдена геометрия стоящей модели.",
+      "value": "No geometry of the standing model has been found."
+    },
+    {
+      "source": "Не найдена кость/объект «",
+      "value": "No bone or object found  ⁇"
+    },
+    {
+      "source": "Не найдена кость/объект «{0}». Generic-клип должен соответствовать иерархии персонажа.",
+      "value": "No bone/object found “{0}”. Generic clips must match the character hierarchy."
+    },
+    {
+      "source": "Не найдена модель FBX.",
+      "value": "No FBX model found."
+    },
+    {
+      "source": "Не найдены MeshFilter + MeshRenderer. Импортируй модель в Unity как меш (например FBX или через импортёр glTF), затем выбери её корень.",
+      "value": "No MeshFilter + MeshRenderer found. Import the model to Unity as a mesh (for example, FBX or glTF importers), then select its root."
+    },
+    {
+      "source": "Не удалось исправить Avatar. Изменения отменены.",
+      "value": "The Avatar hasn't been fixed."
+    },
+    {
+      "source": "Не удалось перенести веса кости. Назначь соответствие или выбери расчёт новых весов.",
+      "value": "We couldn't move the bone weight."
+    },
+    {
+      "source": "Не удалось подготовить читаемую копию модели.",
+      "value": "Couldn't get a read copy of the model."
+    },
+    {
+      "source": "Не удалось сделать копию контроллера.",
+      "value": "Couldn't make a copy of the controller."
+    },
+    {
+      "source": "Не удалось скопировать FBX.",
+      "value": "Couldn't copy the FBX."
+    },
+    {
+      "source": "Не удалось скопировать root эталона.",
+      "value": "Couldn't copy the root reference."
+    },
+    {
+      "source": "Не удалось скопировать контроллер.",
+      "value": "Couldn't copy the controller."
+    },
+    {
+      "source": "Не удалось создать резервную копию.",
+      "value": "Couldn't make a backup."
+    },
+    {
+      "source": "Не удалось создать шаблон.",
+      "value": "Couldn't create a pattern."
+    },
+    {
+      "source": "Не удалось сохранить prefab персонажа.",
+      "value": "I couldn't save the prefab character."
+    },
+    {
+      "source": "Неверная иерархия профиля.",
+      "value": "It's an unfaithful hierarchy of profiles."
+    },
+    {
+      "source": "Неверная цепочка spine_01…spine_05 в эталоне.",
+      "value": "The unfaithful spine_01...spine_05 chain in the reference."
+    },
+    {
+      "source": "Недопустимая роль Humanoid.",
+      "value": "The role of the Humanoid is unacceptable."
+    },
+    {
+      "source": "Недопустимая роль: ",
+      "value": "It 's not allowed. "
+    },
+    {
+      "source": "Недопустимая роль: {0}",
+      "value": "Role not allowed: {0}"
+    },
+    {
+      "source": "Нельзя прикрепить родительский объект персонажа к собственной кости.",
+      "value": "You can't attach the parent object to your own bone."
+    },
+    {
+      "source": "Нет SkinnedMeshRenderer: сначала привяжи меш к скелету.",
+      "value": "No SkinnedMeshRenderer: first tie the bag to the skeleton."
+    },
+    {
+      "source": "Нет доступа к вершинам модели. В Import Settings включи Read/Write и повтори.",
+      "value": "There's no access to the top of the model."
+    },
+    {
+      "source": "Нет записанных ключей.",
+      "value": "There are no written keys."
+    },
+    {
+      "source": "Нет клипа",
+      "value": "There 's no video"
+    },
+    {
+      "source": "Нет костей для распределения весов.",
+      "value": "There are no bones to distribute weights."
+    },
+    {
+      "source": "Нет кости",
+      "value": "No bones."
+    },
+    {
+      "source": "Нидерландский",
+      "value": "Dutch"
+    },
+    {
+      "source": "Ничего не найдено. Попробуй другое название.",
+      "value": "No tools found. Try another search."
+    },
+    {
+      "source": "Новая",
+      "value": "New"
+    },
+    {
+      "source": "Новая библиотека",
+      "value": "New Library"
+    },
+    {
+      "source": "Новое действие",
+      "value": "A new action"
+    },
+    {
+      "source": "Новые суставы заметно растягивают меш в движении. Слишком сильно изменилась длина сегмента ",
+      "value": "The new joints stretch the mesh in motion, and the length of the segment is too much. "
+    },
+    {
+      "source": "Новые суставы заметно растягивают меш в движении. Слишком сильно изменилась длина сегмента {0}. Черновик сохранён.",
+      "value": "The new joints stretch the mesh in motion. The length of the {0} segment has changed too much."
+    },
+    {
+      "source": "Новые суставы заметно растягивают меш в движении. Уточни положение суставов или восстанови подгонку. Черновик сохранён.",
+      "value": "The new joints stretch the mesh in motion, make sure the joints are aligned, or restore the alignment."
+    },
+    {
+      "source": "Новые суставы фиксируются без изменения поверхности и без пересчёта весов. Исходные меши и Avatar сохраняются. Для дальнейшей доводки используй «Веса и деформации»; для поз и движения — редактор анимации.",
+      "value": "New joints are fixed without changing the surface and without recounting the weights. Original meshes and Avatar are kept."
+    },
+    {
+      "source": "Новый prefab готов. Проверь исходные клипы Manny во вкладке «Клипы».",
+      "value": "The new prefab is ready."
+    },
+    {
+      "source": "Новый take",
+      "value": "New take"
+    },
+    {
+      "source": "Новый take для IK",
+      "value": "New take for IK"
+    },
+    {
+      "source": "Ноги",
+      "value": "Legs"
+    },
+    {
+      "source": "Нужен Humanoid Avatar.",
+      "value": "We need the Humanoid Avatar."
+    },
+    {
+      "source": "Нужен Humanoid с пальцами.",
+      "value": "I need a Humanoid with fingers."
+    },
+    {
+      "source": "Нужен prefab Manny с родной иерархией root → pelvis.",
+      "value": "We need a prefab Manny with a native root → pelvis hierarchy."
+    },
+    {
+      "source": "Нужен объект в обычной сцене. Сначала добавь модель из Project в сцену.",
+      "value": "You need an object in a normal scene. First, add a Project model to the scene."
+    },
+    {
+      "source": "Нужен положительный масштаб.",
+      "value": "We need a positive scale."
+    },
+    {
+      "source": "Нужен скелет персонажа",
+      "value": "I need a character skeleton."
+    },
+    {
+      "source": "Нужно минимум две кости для нормализации весов.",
+      "value": "It takes at least two bones to normalize the weights."
+    },
+    {
+      "source": "ОРУЖИЕ И ПРЕДМЕТЫ",
+      "value": "Weapons and equipment"
+    },
+    {
+      "source": "Обе руки",
+      "value": "Both Arms"
+    },
+    {
+      "source": "Область IK-анимации",
+      "value": "Area of IK animation"
+    },
+    {
+      "source": "Область для всех",
+      "value": "Area for All"
+    },
+    {
+      "source": "Область записи",
+      "value": "Record area"
+    },
+    {
+      "source": "Область предпросмотра: ",
+      "value": "The preview area: "
+    },
+    {
+      "source": "Область предпросмотра: {0}. Нажми ▶ для просмотра.",
+      "value": "Preview area: {0}. Click ▶ to view."
+    },
+    {
+      "source": "Обновить Avatar черновика",
+      "value": "Update the Avatar drawing"
+    },
+    {
+      "source": "Обновить twist-кости",
+      "value": "Updating the twist-bone"
+    },
+    {
+      "source": "Обновить оси twist",
+      "value": "Updating the twist axis"
+    },
+    {
+      "source": "Обновить поверхность кисти",
+      "value": "Updating the brush surface"
+    },
+    {
+      "source": "Обновить стороны рига",
+      "value": "Updating the sides of the rig"
+    },
+    {
+      "source": "Общий IK применяется после оружейного хвата. Для хвата оружия снизь вес соответствующей кисти здесь до 0 или отключи общий IK в игре.",
+      "value": "To catch the weapon, lower the weight of the corresponding brush here to 0 or turn off the total IK in the game."
+    },
+    {
+      "source": "Общий вес IK",
+      "value": "Total weight of IK"
+    },
+    {
+      "source": "Объединение швов поверхности",
+      "value": "Connecting the surface seams"
+    },
+    {
+      "source": "Обычный масштаб",
+      "value": "Default UI Scale"
+    },
+    {
+      "source": "Ограничить слой IK руками",
+      "value": "Limit the IK layer with your hands"
+    },
+    {
+      "source": "Один раз",
+      "value": "Once"
+    },
+    {
+      "source": "Одна из костей меша удалена.",
+      "value": "One of the bones is removed."
+    },
+    {
+      "source": "Одна кость назначена нескольким ролям: ",
+      "value": "One bone is assigned to several roles: "
+    },
+    {
+      "source": "Одна кость назначена нескольким ролям: {0}",
+      "value": "One bone is assigned multiple roles: {0}"
+    },
+    {
+      "source": "Ожидание",
+      "value": "Waiting"
+    },
+    {
+      "source": "Ожидание • скелет",
+      "value": "Waiting • skeleton"
+    },
+    {
+      "source": "Опора",
+      "value": "The support."
+    },
+    {
+      "source": "Опорное вращение",
+      "value": "It's a stepping rotation."
+    },
+    {
+      "source": "Опорный предмет",
+      "value": "The supporting object"
+    },
+    {
+      "source": "Опорой выбери внешний предмет: стол, оружие другого объекта или платформу.",
+      "value": "Stand up and choose an outer object: a table, a weapon from another object, or a platform."
+    },
+    {
+      "source": "Оружие",
+      "value": "Weapons"
+    },
+    {
+      "source": "Оружие в левую руку",
+      "value": "Weapons in the left hand"
+    },
+    {
+      "source": "Оружие в правую руку",
+      "value": "Weapons in the right hand"
+    },
+    {
+      "source": "Оружие в сцене",
+      "value": "Weapons on stage"
+    },
+    {
+      "source": "Оружие и отдача",
+      "value": "Weapons and delivery"
+    },
+    {
+      "source": "Оружие → левая",
+      "value": "Weapons → left"
+    },
+    {
+      "source": "Оружие → правая",
+      "value": "Weapons → right"
+    },
+    {
+      "source": "Оси и ограничения сустава",
+      "value": "The axis and the joints"
+    },
+    {
+      "source": "Оси камеры",
+      "value": "The camera axis"
+    },
+    {
+      "source": "Оси: кость",
+      "value": "Axes: Bone"
+    },
+    {
+      "source": "Оси: мир",
+      "value": "Axes: World"
+    },
+    {
+      "source": "Оси: экран",
+      "value": "Axes: Screen"
+    },
+    {
+      "source": "Оставляет дочерние кости на месте. Когда выключено, за выбранной костью движется вся ветка.",
+      "value": "Keep child bones in place. Turn off to move the entire branch with the selected bone."
+    },
+    {
+      "source": "Останови Play и предпросмотр перед заменой меша.",
+      "value": "Turn off Play and preview before replacement."
+    },
+    {
+      "source": "Останови Play и предпросмотр перед применением.",
+      "value": "Stop Play and preview before using it."
+    },
+    {
+      "source": "Останови Play и предпросмотр перед созданием скелета.",
+      "value": "Stop Play and preview before you create the skeleton."
+    },
+    {
+      "source": "Останови Play и предпросмотр перед сохранением персонажа.",
+      "value": "Stop Play and preview before saving the character."
+    },
+    {
+      "source": "Останови Play и предпросмотр перед экспортом.",
+      "value": "Stop Play and preview before you ship."
+    },
+    {
+      "source": "Останови Play и предпросмотр.",
+      "value": "Stop Play and preview."
+    },
+    {
+      "source": "Останови предпросмотр в другом окне Unity.",
+      "value": "Stop the preview in another Unity window."
+    },
+    {
+      "source": "Останови предпросмотр другого окна, затем нажми ▶ здесь.",
+      "value": "Stop previewing another window, then click ▶ here."
+    },
+    {
+      "source": "Останови предпросмотр другого окна.",
+      "value": "Stop previewing the other window."
+    },
+    {
+      "source": "Останови предпросмотр перед сохранением.",
+      "value": "Stop the preview before you save it."
+    },
+    {
+      "source": "Остановить предпросмотр / вернуть исходную позу",
+      "value": "Stop the preview / return the original posture"
+    },
+    {
+      "source": "Ось X",
+      "value": "X axis"
+    },
+    {
+      "source": "Ось Y",
+      "value": "The Y axis"
+    },
+    {
+      "source": "Ось Z",
+      "value": "The Z axis"
+    },
+    {
+      "source": "Ось вдоль кости",
+      "value": "Axis Along Bone"
+    },
+    {
+      "source": "Ось взгляда",
+      "value": "Axis of view"
+    },
+    {
+      "source": "Ось взгляда головы",
+      "value": "Axis of the head"
+    },
+    {
+      "source": "Ось взгляда корпуса",
+      "value": "Axis of view of the body"
+    },
+    {
+      "source": "От первого лица",
+      "value": "From the first person"
+    },
+    {
+      "source": "От третьего лица",
+      "value": "From a third person."
+    },
+    {
+      "source": "Отключать при падении",
+      "value": "Turn off when falling"
+    },
+    {
+      "source": "Отключить события исходного клипа",
+      "value": "Turn off the events of the original clip"
+    },
+    {
+      "source": "Открой готовый клип для редактирования.",
+      "value": "Open the ready-to-edit clip."
+    },
+    {
+      "source": "Открой скелет отдельно или поверх меша. Для начальной автоподгонки Manny выбери оба поля до первого открытия. Расстановка костей сохраняется при переключении вида.",
+      "value": "Open the skeleton separately or over the intersection, and for the initial drive, select both fields before the first opening."
+    },
+    {
+      "source": "Открыть Manny с родным скелетом",
+      "value": "Open up Manny with his own skeleton."
+    },
+    {
+      "source": "Открыть Meshy со скелетом Manny",
+      "value": "Open Meshy with Manny's skeleton."
+    },
+    {
+      "source": "Открыть UE5 Manny в сцене",
+      "value": "Open UE5 Manny on the scene"
+    },
+    {
+      "source": "Открыть библиотеку в Studio",
+      "value": "Open the library in Studio"
+    },
+    {
+      "source": "Открыть библиотеку в мастерской",
+      "value": "Open the library in the workshop"
+    },
+    {
+      "source": "Открыть библиотеку движений",
+      "value": "Open the movement library"
+    },
+    {
+      "source": "Открыть библиотеку клипов",
+      "value": "Open the library of clips"
+    },
+    {
+      "source": "Открыть настройку Humanoid",
+      "value": "Open the Humanoid settings"
+    },
+    {
+      "source": "Открыть таймлайн",
+      "value": "Open Timeline"
+    },
+    {
+      "source": "Отменить всю подгонку",
+      "value": "Cancel the whole setup"
+    },
+    {
+      "source": "Отменить перезарядку",
+      "value": "Cancel the reload"
+    },
+    {
+      "source": "Отменить подгонку",
+      "value": "Cancel the setup"
+    },
+    {
+      "source": "Отметить анатомическую точку",
+      "value": "Marking the anatomical point"
+    },
+    {
+      "source": "Отметить сустав",
+      "value": "Marking the joint"
+    },
+    {
+      "source": "Отмечено: ",
+      "value": "It says: "
+    },
+    {
+      "source": "Отмечено: {0}",
+      "value": "It 's {0}."
+    },
+    {
+      "source": "Очень крупный масштаб",
+      "value": "Extra-large UI Scale"
+    },
+    {
+      "source": "Очистить анатомические точки",
+      "value": "Clearing the anatomical points"
+    },
+    {
+      "source": "Очистить точки",
+      "value": "Clearing the dots"
+    },
+    {
+      "source": "ПЕРЕКЛЮЧЕНИЕ В PLAY MODE",
+      "value": "I'm going to play it."
+    },
+    {
+      "source": "ПЕРЕНОС ПРАВОК",
+      "value": "COPY POSE EDITS"
+    },
+    {
+      "source": "ПЕРСОНАЖ → СКЕЛЕТ",
+      "value": "CHARACTER RIGGING"
+    },
+    {
+      "source": "ПКМ: вращение · СКМ: сдвиг · колесо: масштаб · ЛКМ: выбор/правка",
+      "value": "PCM: rotation · PCM: shifting · wheel: scale · LCM: selection/direction"
+    },
+    {
+      "source": "ПОДГОТОВКА",
+      "value": "SETUP"
+    },
+    {
+      "source": "ПРИМЕНИТЬ К МОДЕЛИ",
+      "value": "Remember the model."
+    },
+    {
+      "source": "ПРОВЕРКА ФИЗИКИ В PLAY",
+      "value": "Trying to play physics"
+    },
+    {
+      "source": "Падение / ragdoll",
+      "value": "The fall / ragdoll"
+    },
+    {
+      "source": "Пальцы левой руки",
+      "value": "Left Fingers"
+    },
+    {
+      "source": "Пальцы правой руки",
+      "value": "Right Fingers"
+    },
+    {
+      "source": "Папка из Project",
+      "value": "Project folder"
+    },
+    {
+      "source": "Патрон",
+      "value": "The cartridge"
+    },
+    {
+      "source": "Пауза анимации",
+      "value": "Pause animation"
+    },
+    {
+      "source": "Первое действие пустой библиотеки должно быть «Всё тело». Сначала добавь базовую анимацию, затем жесты отдельных частей.",
+      "value": "The first action of an empty library should be “All body”. First add the basic animation, then the gestures of the individual parts."
+    },
+    {
+      "source": "Первое действие — базовое. Одноразовые действия могут автоматически возвращаться к нему.",
+      "value": "The first action is a basic one-time action that can automatically return to it."
+    },
+    {
+      "source": "Передвинуть twist-кости",
+      "value": "Move the twist-bones"
+    },
+    {
+      "source": "Перезаписать исходный .anim с резервной копией",
+      "value": "Rewrite the original.anim with a backup"
+    },
+    {
+      "source": "Перезарядить",
+      "value": "Recharging"
+    },
+    {
+      "source": "Перезарядка",
+      "value": "Reload"
+    },
+    {
+      "source": "Перейти в FK",
+      "value": "Go to FK"
+    },
+    {
+      "source": "Перейти в IK",
+      "value": "Go to IK"
+    },
+    {
+      "source": "Переместить выбранные кости",
+      "value": "Move the selected bones"
+    },
+    {
+      "source": "Переместить левую руку",
+      "value": "Move left arm"
+    },
+    {
+      "source": "Переместить оружие",
+      "value": "Move weapon"
+    },
+    {
+      "source": "Переместить правую руку",
+      "value": "Move right arm"
+    },
+    {
+      "source": "Переместить точку хвата",
+      "value": "Moving the enough point"
+    },
+    {
+      "source": "Перемещай кисть, стопу или таз. Для этого сустава выбери инструмент «Вращение».",
+      "value": "Move your brush, foot or pelvis."
+    },
+    {
+      "source": "Перемещение",
+      "value": "Move"
+    },
+    {
+      "source": "Перемотай кадр и исправь кости в 3D или Scene. Во время перетаскивания воспроизведение приостанавливается. Исходное движение остальных костей сохраняется.",
+      "value": "Wrap the frame around and fix the bones in 3D or Scene."
+    },
+    {
+      "source": "Перенесено правок: {0}.",
+      "value": "Copied edits: {0}."
+    },
+    {
+      "source": "Перенести клипы из библиотеки…",
+      "value": "To transfer the clips from the library..."
+    },
+    {
+      "source": "Перенести оружие",
+      "value": "Move the weapon"
+    },
+    {
+      "source": "Перетащи кость из Hierarchy в нужную роль. Или выбери её в 3D и нажми ← у роли. * — обязательный сустав. Соответствие сохраняется на объекте ручного скелета.",
+      "value": "Pull the bone from the Hierarchy into the right role. Or choose it in 3D and click ← at the role."
+    },
+    {
+      "source": "Перетащи модель в поле «Персонаж» сверху или выбери объект в Hierarchy и нажми «Из Hierarchy». Затем выбери инструмент слева.",
+      "value": "Drag the model to the “Persona” field above or select an object in Hierarchy and click “From Hierarchy”. Then select the tool on the left."
+    },
+    {
+      "source": "Перетащи модель из Project или персонажа из Hierarchy в поле сверху.",
+      "value": "Drag a model from Project or a character from Hierarchy into the field above."
+    },
+    {
+      "source": "Перетащи модель со скелетом в сцену и выбери объект с Animator.",
+      "value": "Drag the skeleton model to the stage and select the object from the Animator."
+    },
+    {
+      "source": "Перетащи оружие в 3D-окне.",
+      "value": "Drag the weapon in the 3D view."
+    },
+    {
+      "source": "Перетащи папку из Project в источник. FBX, .anim и клипы контроллеров собираются без повторов. Выбери персонажа: несовместимые клипы оружия не будут добавлены к телу. Для каждого клипа можно выбрать отдельную часть тела.",
+      "value": "Drag the folder from Project to the source. FBX,.anim and controller clips are collected without repetition. Choose a character: incompatible gun clips will not be added to the body. You can choose a separate body part for each clip."
+    },
+    {
+      "source": "Перетащи разделитель слева, чтобы изменить ширину панели.",
+      "value": "Drag the splitter to the left to change the width of the panel."
+    },
+    {
+      "source": "Перетащи сюда корень персонажа из Hierarchy или модель из Project.",
+      "value": "Pull the roots of a character from Hierarchy or a model from Project over here."
+    },
+    {
+      "source": "Переход IK/FK, сек.",
+      "value": "The IK/FK transition, sec."
+    },
+    {
+      "source": "Переход, сек.",
+      "value": "The transition, please."
+    },
+    {
+      "source": "Персонаж",
+      "value": "Character"
+    },
+    {
+      "source": "Персонаж в сцене",
+      "value": "A character in a scene"
+    },
+    {
+      "source": "Персонаж не выбран",
+      "value": "Character not selected"
+    },
+    {
+      "source": "Плавность переходов",
+      "value": "The smoothness of the transitions"
+    },
+    {
+      "source": "Плавность, сек.",
+      "value": "The smoothness, man."
+    },
+    {
+      "source": "По отдельности",
+      "value": "By individual"
+    },
+    {
+      "source": "По отдельности меняются выбранные кости. Зеркально правка повторяется на противоположной стороне.",
+      "value": "The selected bones are individually changed, and the mirror reverses the straight line on the opposite side."
+    },
+    {
+      "source": "Повернуть оружие",
+      "value": "Rotate weapon"
+    },
+    {
+      "source": "Поворот",
+      "value": "Turn around"
+    },
+    {
+      "source": "Поворот (град.)",
+      "value": "Turn (town)"
+    },
+    {
+      "source": "Поворот в мире",
+      "value": "The Turn of the World"
+    },
+    {
+      "source": "Поворот вокруг оси °",
+      "value": "Turn around the axis °"
+    },
+    {
+      "source": "Поворот головы • скелет",
+      "value": "Turn of the head • skeleton"
+    },
+    {
+      "source": "Поворот головы, °",
+      "value": "Turn of the head, °"
+    },
+    {
+      "source": "Поворот корпуса, °",
+      "value": "The rotation of the body, °"
+    },
+    {
+      "source": "Поворот кости (лок.), град.",
+      "value": "The rotation of the bone (lock.), the snow."
+    },
+    {
+      "source": "Поворот крепления",
+      "value": "The rotation of the attachment"
+    },
+    {
+      "source": "Поворот рига",
+      "value": "Turn of the reef"
+    },
+    {
+      "source": "Поворот сустава",
+      "value": "Turn of the joint"
+    },
+    {
+      "source": "Поворот, °",
+      "value": "Turn around."
+    },
+    {
+      "source": "Повторяет клип по кругу и удерживает персонажа в кадре. Высота прыжка сохраняется.",
+      "value": "Repeats the clip in a circle and holds the character in the frame."
+    },
+    {
+      "source": "Повторяется имя кости: ",
+      "value": "Repeat the name of the bone: "
+    },
+    {
+      "source": "Повторяется имя кости: {0}",
+      "value": "Repeat the name of the bone: {0}"
+    },
+    {
+      "source": "Повторяется имя объекта: ",
+      "value": "Repeat the name of the object: "
+    },
+    {
+      "source": "Повторяется имя объекта: {0}",
+      "value": "Repeat the name of the object: {0}"
+    },
+    {
+      "source": "Повторяется роль: ",
+      "value": "Repeat the role: "
+    },
+    {
+      "source": "Повторяется роль: {0}",
+      "value": "Repeating the role: {0}"
+    },
+    {
+      "source": "Повторять по кругу",
+      "value": "Repeat in a circle"
+    },
+    {
+      "source": "Подгони суставы, проверь опорную позу и сохрани готового персонажа.",
+      "value": "Fit the joints, check the rest pose, and save your character."
+    },
+    {
+      "source": "Подгонка",
+      "value": "Fitting"
+    },
+    {
+      "source": "Подгонка по анатомическим точкам",
+      "value": "Drilling by anatomical points"
+    },
+    {
+      "source": "Подгонка применена: положение тела и суставов сохранено. Теперь можно проверять анимации.",
+      "value": "Now you can check the animations."
+    },
+    {
+      "source": "Подгонка скелета",
+      "value": "Fit Skeleton"
+    },
+    {
+      "source": "Подгонка скелета не применена. В Character Studio открой «Подгонка скелета» и нажми «Применить новые суставы».",
+      "value": "In the Character Studio, open “Skeleton” and click “Apply new joints”."
+    },
+    {
+      "source": "Подгонка суставов ещё не применена. Тело зафиксировано, Animator приостановлен.",
+      "value": "The body's been tracked, Animator suspended."
+    },
+    {
+      "source": "Подгонка: копия меша",
+      "value": "- I 'm going to get a copy."
+    },
+    {
+      "source": "Подготовка персонажа",
+      "value": "Character Setup"
+    },
+    {
+      "source": "Подготовлены отдельные Humanoid-копии: ",
+      "value": "Separate Humanoid copies have been prepared. "
+    },
+    {
+      "source": "Подготовлены отдельные Humanoid-копии: {0}. Исходники сохранены.",
+      "value": "Separate copies of Humanoid have been prepared: {0}."
+    },
+    {
+      "source": "Подготовь персонажа, посмотри движение и сохрани результат.",
+      "value": "Set up your character, preview the motion, and save your work."
+    },
+    {
+      "source": "Поддерживаются FBX и .anim. Другие форматы сначала импортируй в Unity подходящим импортёром.",
+      "value": "Support FBX and.anim. First import the other formats into Unity with the appropriate importer."
+    },
+    {
+      "source": "Подогнать Manny под мою модель…",
+      "value": "To get Manny on my model..."
+    },
+    {
+      "source": "Подогнать пальцы к коллайдерам оружия",
+      "value": "Pull your fingers to the weapon colliders."
+    },
+    {
+      "source": "Подогнать пальцы к рукоятке",
+      "value": "Pull your fingers to the handle."
+    },
+    {
+      "source": "Подогнать по анатомическим точкам",
+      "value": "To catch up with the anatomical points"
+    },
+    {
+      "source": "Подогнать родной скелет Manny",
+      "value": "Catch up with Manny's native skeleton"
+    },
+    {
+      "source": "Подогнать скелет вручную",
+      "value": "Catch up with the skeleton manually"
+    },
+    {
+      "source": "Подогнать скелет по точкам",
+      "value": "Track the skeleton by points"
+    },
+    {
+      "source": "Подогнать суставы без деформации",
+      "value": "Catching up with the joints without deformation"
+    },
+    {
+      "source": "Подогнать суставы по Humanoid",
+      "value": "Tracking the joints on the Humanoid"
+    },
+    {
+      "source": "Подогнать суставы под меш",
+      "value": "Push the joints under the bag"
+    },
+    {
+      "source": "Подсказка локтя",
+      "value": "The elbow tip"
+    },
+    {
+      "source": "Подстраивает родные кости Manny под модель и назначает клипы Manny в формате Humanoid.",
+      "value": "He customizes Manny's native bones for the model and assigns Manny's videos in Humanoid format."
+    },
+    {
+      "source": "Подъём с живота",
+      "value": "Get out of my stomach."
+    },
+    {
+      "source": "Подъём со спины",
+      "value": "Get out of the way."
+    },
+    {
+      "source": "Поза и IK",
+      "value": "Pose & IK"
+    },
+    {
+      "source": "Поза изменена. Нажми «Записать позу», чтобы сохранить её в текущем кадре.",
+      "value": "The posture has been changed. Click  ·  Record the posture to keep it in the current frame."
+    },
+    {
+      "source": "Поза сохранена. Выбирай и вращай отдельные кости. Для IK нажми «IK • без скачка».",
+      "value": "Select and rotate individual bones. for IK click “IK • without jumping”."
+    },
+    {
+      "source": "Позвоночник",
+      "value": "The spine."
+    },
+    {
+      "source": "Позиция",
+      "value": "Position"
+    },
+    {
+      "source": "Позиция (лок.)",
+      "value": "The position (lock.)"
+    },
+    {
+      "source": "Позиция в мире",
+      "value": "Position in the world"
+    },
+    {
+      "source": "Позиция сустава",
+      "value": "The position of the joint"
+    },
+    {
+      "source": "Поиск",
+      "value": "Search"
+    },
+    {
+      "source": "Показать в Scene",
+      "value": "Frame in Scene"
+    },
+    {
+      "source": "Показать демо ходьбы",
+      "value": "Show a demo of the walk"
+    },
+    {
+      "source": "Показать состояние",
+      "value": "Preview state"
+    },
+    {
+      "source": "Показывать",
+      "value": "Preview Body Part"
+    },
+    {
+      "source": "Показывать крепления и IK-цели",
+      "value": "Show Attachments and IK Targets"
+    },
+    {
+      "source": "Показывать цвета весов",
+      "value": "Show the colors of the weights"
+    },
+    {
+      "source": "Покачивание",
+      "value": "Winding up"
+    },
+    {
+      "source": "Положение крепления в кисти",
+      "value": "The position of the brush"
+    },
+    {
+      "source": "Положение предмета",
+      "value": "Location of the object"
+    },
+    {
+      "source": "Полуширина плеч / рост",
+      "value": "Half shoulder width / height"
+    },
+    {
+      "source": "Помощь всего тела",
+      "value": "Help for the Whole Body"
+    },
+    {
+      "source": "После подгонки поверхность сжимается сильнее в движении («",
+      "value": "After being trimmed, the surface shrinks harder in motion ( ⁇"
+    },
+    {
+      "source": "После подгонки поверхность сжимается сильнее в движении («{0}»). Уточни суставы или отмени подгонку. Черновик сохранён.",
+      "value": "The surface shrinks more in motion ( “{0}” )."
+    },
+    {
+      "source": "Поставь время → поверни кость в 3D-окне или Scene → «Записать позу». Повтори в другом кадре. Между ключами строится плавное движение. Выбранная область определяет, какие части тела записывать.",
+      "value": "Put the time → turn the bone in a 3D window or Scene → “Rekord the posture”. Repeat in another frame."
+    },
+    {
+      "source": "Поставь время, измени позу и запиши ключевой кадр.",
+      "value": "Choose a time, adjust the pose, and record a keyframe."
+    },
+    {
+      "source": "Потяни кисть или цветную стрелку, чтобы переместить руку.",
+      "value": "Drag the hand or a colored arrow to move the arm."
+    },
+    {
+      "source": "Правая ",
+      "value": "Right side "
+    },
+    {
+      "source": "Правая кисть",
+      "value": "The right brush"
+    },
+    {
+      "source": "Правая рука",
+      "value": "Right Arm"
+    },
+    {
+      "source": "Правая стопа",
+      "value": "Right foot."
+    },
+    {
+      "source": "Правки сохранены для следующих запусков.",
+      "value": "Edits saved for the next run."
+    },
+    {
+      "source": "Правое бедро",
+      "value": "Right hip"
+    },
+    {
+      "source": "Правое колено",
+      "value": "Right knee"
+    },
+    {
+      "source": "Правое плечо",
+      "value": "Right shoulder."
+    },
+    {
+      "source": "Правые пальцы стопы",
+      "value": "The right toe."
+    },
+    {
+      "source": "Правый локоть",
+      "value": "Right elbow"
+    },
+    {
+      "source": "Правь готовый клип на выбранном кадре. Автоключ сохраняет изменения выбранных костей после перетаскивания; остальные каналы продолжают исходное движение.",
+      "value": "Right the finished clip on the selected frame. The auto-key keeps the changes to the selected bones after being dragged; the rest of the channels continue the original movement."
+    },
+    {
+      "source": "Предел наклона звена °",
+      "value": "The angle of inclination is °"
+    },
+    {
+      "source": "Предел разрешения 3D-кадра. Пропорции сохраняются при любом размере окна.",
+      "value": "The 3D frame resolution limit, the proportions are kept for any window size."
+    },
+    {
+      "source": "Предел сдвига таза, м",
+      "value": "Limit of pelvic shift, m"
+    },
+    {
+      "source": "Предел угла, °",
+      "value": "The boundary of the angle, °"
+    },
+    {
+      "source": "Предмет / prefab",
+      "value": "Subject / prefab"
+    },
+    {
+      "source": "Предмет должен быть прикреплён к правой кисти этого персонажа.",
+      "value": "The object must be attached to the character's right brush."
+    },
+    {
+      "source": "Предмет следует выбранной кости. Ниже можно настроить IK левой руки для предмета, прикреплённого к правой кисти. IK проверяется в Play Mode.",
+      "value": "The item follows the selected bone. Below you can adjust the IK of the left hand for the item attached to the right brush."
+    },
+    {
+      "source": "Предметы и оружие",
+      "value": "Items & Weapons"
+    },
+    {
+      "source": "Предпросмотр в 3D",
+      "value": "Preview in 3D"
+    },
+    {
+      "source": "Предпросмотр в Scene. Можно поставить паузу и двигать ползунок. «Восстановить позу» отменяет временные изменения.",
+      "value": "Preview in Scene. You can pause and move the slider."
+    },
+    {
+      "source": "Предпросмотр идёт в 3D-окне и Scene. Пауза сохраняет кадр, Стоп возвращает исходную позу.",
+      "value": "The preview goes to the 3D window and the Scene, the pause keeps the frame, the stop returns the original position."
+    },
+    {
+      "source": "Предпросмотр остановлен. Настройки целей сохраняются; в игре действует переключатель ниже.",
+      "value": "The preview is stopped. The goal settings are saved; the game switches below."
+    },
+    {
+      "source": "Предпросмотр сохранённых целей IK",
+      "value": "A preview of the IK's preserved objectives"
+    },
+    {
+      "source": "При перезаписи сохраняется ссылка на .anim; резервная копия остаётся в EditedAnimations.",
+      "value": "When you re-write, the link to.anim is kept; the backup copy is kept in EditedAnimations."
+    },
+    {
+      "source": "При расчёте новых весов учитываются цепочки костей и связность поверхности. Старые веса можно перенести по ролям Humanoid и именам. Проверь результат в движении и при необходимости поправь веса вручную. Исходные меши и старые веса сохраняются. При повторной привязке SkinnedMesh используется снимок текущей позы; лицевые blend shapes этой копии не переносятся.",
+      "value": "When calculating new weights, bone chains and surface connectivity are taken into account. Old weights can be transferred by Humanoid roles and names. Check the result in motion and, if necessary, manually correct the weight. The original mesh and old weights are retained."
+    },
+    {
+      "source": "Приветствие",
+      "value": "I greet you."
+    },
+    {
+      "source": "Приветствие • скелет",
+      "value": "Greetings • Skeleton"
+    },
+    {
+      "source": "Привязать копию меша",
+      "value": "Linking a copy is blocked"
+    },
+    {
+      "source": "Привязать копию модели",
+      "value": "Bind a Model Copy"
+    },
+    {
+      "source": "Привязка",
+      "value": "Binding"
+    },
+    {
+      "source": "Привязка модели",
+      "value": "Bind Model"
+    },
+    {
+      "source": "Привязка модели к скелету",
+      "value": "Bind Model to Skeleton"
+    },
+    {
+      "source": "Привязка отменена. Исходная модель сохранена.",
+      "value": "The tie is off, the original model is preserved."
+    },
+    {
+      "source": "Привязка по поверхности",
+      "value": "Surface binding"
+    },
+    {
+      "source": "Привязка сохранена в библиотеке. Нажми «Применить клавиши персонажу».",
+      "value": "The link is saved in the library."
+    },
+    {
+      "source": "Прикрепить предмет",
+      "value": "Fixing the object"
+    },
+    {
+      "source": "Прикрепляй предметы к костям и настраивай двуручный хват.",
+      "value": "Attach items to bones and configure a two-handed grip."
+    },
+    {
+      "source": "Применено привязок: ",
+      "value": "There 's a tie. "
+    },
+    {
+      "source": "Применено привязок: {0}. Сохрани сцену. Клавиши работают в Play с фокусом на Game.",
+      "value": "{0}, save the scene, the keyboards work in Play with a focus on Game."
+    },
+    {
+      "source": "Примени или отмени текущую подгонку исходного персонажа.",
+      "value": "Apply or cancel the original character's current lineup."
+    },
+    {
+      "source": "Примени или отмени текущую подгонку перед сохранением prefab.",
+      "value": "Apply or cancel the current setup before you save the prefab."
+    },
+    {
+      "source": "Примени набор и включи Play.",
+      "value": "Apply the set and turn on Play."
+    },
+    {
+      "source": "Примени набор, включи Play и выбери того же персонажа.",
+      "value": "Apply the set, turn on Play, and choose the same character."
+    },
+    {
+      "source": "Применить",
+      "value": "Apply"
+    },
+    {
+      "source": "Применить библиотеку анимаций",
+      "value": "Apply the animation library"
+    },
+    {
+      "source": "Применить клавиши персонажу",
+      "value": "Apply Keys to Character"
+    },
+    {
+      "source": "Применить назначения к этому скелету",
+      "value": "Apply assignments to this skeleton"
+    },
+    {
+      "source": "Применить новые суставы",
+      "value": "Apply Joint Changes"
+    },
+    {
+      "source": "Применить новый Avatar",
+      "value": "Apply the new Avatar"
+    },
+    {
+      "source": "Применить подгонку",
+      "value": "Apply the adjustment"
+    },
+    {
+      "source": "Применить ручное соответствие",
+      "value": "Apply the manual match."
+    },
+    {
+      "source": "Применять IK в игре",
+      "value": "Using IK in the game"
+    },
+    {
+      "source": "Приостановить Animator для подгонки",
+      "value": "Suspend Animator to set up"
+    },
+    {
+      "source": "Прицеливание",
+      "value": "Targeting"
+    },
+    {
+      "source": "Проверить качество весов",
+      "value": "Check the quality of the weights"
+    },
+    {
+      "source": "Продолжить подгонку",
+      "value": "Continue the training"
+    },
+    {
+      "source": "Продолжить подгонку скелета",
+      "value": "Continue to adjust the skeleton"
+    },
+    {
+      "source": "Пропускать повторные клипы и части тела",
+      "value": "Missing repeat clips and body parts"
+    },
+    {
+      "source": "Профили скелетов",
+      "value": "Profiles of skeletons"
+    },
+    {
+      "source": "Профиль имён",
+      "value": "Name profile"
+    },
+    {
+      "source": "Профиль перезарядки",
+      "value": "Recharging profile"
+    },
+    {
+      "source": "Проходы сглаживания",
+      "value": "Smoothing passages"
+    },
+    {
+      "source": "Процедурная заготовка для Humanoid или Generic с CharacterAnimationRig. Ходьба на месте, без фиксации стоп.",
+      "value": "Procedure for a Humanoid or Generic with CharacterAnimationRig."
+    },
+    {
+      "source": "Пружины костей",
+      "value": "The bone bristles"
+    },
+    {
+      "source": "Прыжок",
+      "value": "The jump."
+    },
+    {
+      "source": "Пульсация мышц",
+      "value": "Muscle pulsation"
+    },
+    {
+      "source": "Пустой Humanoid",
+      "value": "Empty Humanoid"
+    },
+    {
+      "source": "Пустой клип.",
+      "value": "It's an empty video."
+    },
+    {
+      "source": "Пустой клип: ",
+      "value": "It 's empty. "
+    },
+    {
+      "source": "Пустой клип: {0}",
+      "value": "Free video: {0}"
+    },
+    {
+      "source": "РАЗМЕЩЕНИЕ И ОСИ",
+      "value": "The Rapture and the Axes"
+    },
+    {
+      "source": "РАСШИРЕННЫЙ HUMANOID",
+      "value": "A Widespread Human"
+    },
+    {
+      "source": "РУЧНАЯ КИСТЬ ВЕСОВ",
+      "value": "The Handbook of Wives"
+    },
+    {
+      "source": "Радиус в мире",
+      "value": "Radius in the world"
+    },
+    {
+      "source": "Размер массива весов не соответствует мешу.",
+      "value": "The size of the weights array doesn't match the sheath."
+    },
+    {
+      "source": "Разместить twist-кости",
+      "value": "Placing the twist-bones"
+    },
+    {
+      "source": "Ракурс",
+      "value": "Camera Angle"
+    },
+    {
+      "source": "Распаковать этот риг для изменения иерархии",
+      "value": "Scatter this string to change the hierarchy"
+    },
+    {
+      "source": "Распределение по цепочкам костей",
+      "value": "Distribution by chain of bones"
+    },
+    {
+      "source": "Рассчитать новые веса",
+      "value": "Calculate new weights"
+    },
+    {
+      "source": "Редактировать кости и ключи…",
+      "value": "Editing the bones and keys..."
+    },
+    {
+      "source": "Редактируй библиотеку вне режима Play.",
+      "value": "Edit the library out of Play mode."
+    },
+    {
+      "source": "Редактор",
+      "value": "Editor"
+    },
+    {
+      "source": "Редактор анимации",
+      "value": "Animation Editor"
+    },
+    {
+      "source": "Режим «На месте» включён. Клип повторяется по кругу.",
+      "value": "“In place” mode is on."
+    },
+    {
+      "source": "Режим «На месте» выключен.",
+      "value": "The \"On the spot\" mode is off."
+    },
+    {
+      "source": "Режим: FK · поза редактируется",
+      "value": "Mode: FK · mode is edited"
+    },
+    {
+      "source": "Режим: IK · предпросмотр включён",
+      "value": "Mode: IK · preview is on"
+    },
+    {
+      "source": "Риг для модели…",
+      "value": "Rig a Model…"
+    },
+    {
+      "source": "Риг распакован в сцене. Теперь можно менять родительские связи. Файл исходного prefab сохранён.",
+      "value": "The rig's unlocked in the scene, so you can change the parent connection, and the original prefab file's saved."
+    },
+    {
+      "source": "Рисовать веса",
+      "value": "Drawing weights"
+    },
+    {
+      "source": "Родитель должен быть другой костью этого рига. Циклическая связь запрещена.",
+      "value": "The parent must be the other bone of this reef."
+    },
+    {
+      "source": "Родитель должен находиться внутри ручного скелета.",
+      "value": "The parent must be inside the hand skeleton."
+    },
+    {
+      "source": "Родитель кости изменён с сохранением её положения в мире.",
+      "value": "The parent of the bone has been altered with the preservation of its position in the world."
+    },
+    {
+      "source": "Родитель оружия",
+      "value": "Parent of the gun"
+    },
+    {
+      "source": "Родитель сустава",
+      "value": "The parent of the joint"
+    },
+    {
+      "source": "Родной скелет Manny подогнан. Новый prefab сохранён, Humanoid-клипы готовы к просмотру.",
+      "value": "Manny's native skeleton has been driven, the new prefab is preserved, the Humanoid clips are ready to go."
+    },
+    {
+      "source": "Розовые цели — кисти и стопы, жёлтые — локти и колени, зелёная — таз. Перемещай их в 3D или Scene. Сгиб управляется отдельной жёлтой целью.",
+      "value": "Pink targets  ·  brushes and feet, yellow  ·  elbows and knees, green  ·  pelvis. Move them to 3D or Scene."
+    },
+    {
+      "source": "Роли костей отличаются от черновика. Открой исходный клип для правки на текущем персонаже.",
+      "value": "Now, the roles of the bones are different from the sketch."
+    },
+    {
+      "source": "Ручной скелет",
+      "value": "Manual Skeleton"
+    },
+    {
+      "source": "СКЕЛЕТ И МЕШ",
+      "value": "SCELET and MEH"
+    },
+    {
+      "source": "Сбоку",
+      "value": "Side"
+    },
+    {
+      "source": "Сбросить выбранное",
+      "value": "Reset selected"
+    },
+    {
+      "source": "Сбросить клавишу",
+      "value": "Remove the key"
+    },
+    {
+      "source": "Свободно",
+      "value": "Free"
+    },
+    {
+      "source": "Свободное вращение трекболом, выбранная ось в системе координат сверху или крен вокруг направления взгляда. Цветные кольца можно перетаскивать.",
+      "value": "Free rotation of a treble, selected axis in a coordinate system from above or a crane around the direction of viewing."
+    },
+    {
+      "source": "Свои кости и иерархия",
+      "value": "His bones and his hierarchy"
+    },
+    {
+      "source": "Свой Humanoid-шаблон",
+      "value": "My Humanoid template"
+    },
+    {
+      "source": "Сгиб",
+      "value": "The bend."
+    },
+    {
+      "source": "Сгладить веса",
+      "value": "Smoothing the Weight"
+    },
+    {
+      "source": "Сгладить веса на новой копии",
+      "value": "Smooth the weight on the new copy"
+    },
+    {
+      "source": "Сглаживание весов",
+      "value": "Smoothing the Weights"
+    },
+    {
+      "source": "Сглаживание отменено. Веса не изменены.",
+      "value": "The smoothing's off, the weights haven't changed."
+    },
+    {
+      "source": "Сглаживание по поверхности: ",
+      "value": "Smoothing on the surface: "
+    },
+    {
+      "source": "Сглаживание по поверхности: {0} / {1}",
+      "value": "Smoothing on the surface: {0} / {1}"
+    },
+    {
+      "source": "Сдвиг вглубь, м",
+      "value": "Moving deep, m"
+    },
+    {
+      "source": "Сдвиг всего рига",
+      "value": "Swing all the ridge"
+    },
+    {
+      "source": "Сдвиг при наклоне",
+      "value": "Shift at the slope"
+    },
+    {
+      "source": "Сдвинуть ключи части тела",
+      "value": "Move the keys to the body part"
+    },
+    {
+      "source": "Сдвинуть на кадр позже",
+      "value": "Move One Frame Later"
+    },
+    {
+      "source": "Сдвинуть на кадр раньше",
+      "value": "Move One Frame Earlier"
+    },
+    {
+      "source": "Сделать базовым",
+      "value": "Make it basic"
+    },
+    {
+      "source": "Сегмент",
+      "value": "The segment"
+    },
+    {
+      "source": "Сзади",
+      "value": "Back"
+    },
+    {
+      "source": "Сила",
+      "value": "The Force"
+    },
+    {
+      "source": "Сила поворота",
+      "value": "The force of rotation"
+    },
+    {
+      "source": "Сила позиции",
+      "value": "Power of position"
+    },
+    {
+      "source": "Сила тяжести",
+      "value": "The force of gravity"
+    },
+    {
+      "source": "Синий — вес выбранной кости 0, красный — 1. Создай редактируемую копию меша, включи кисть и рисуй ЛКМ по поверхности в Scene. Alt оставляет управление камерой. Ctrl+Z отменяет мазок. До четырёх костей на вершину; сумма весов нормализуется.",
+      "value": "Blue  ·  weight of the selected bone 0, red  ·  1. Create an editable copy of the obstacle by inserting a brush and drawing the LCD on the surface in Scene. Alt leaves the control of the camera. Ctrl+Z cancels the smear. Up to four bones on top; the sum of weights normalizes."
+    },
+    {
+      "source": "Система координат вращения и перемещения. Свободно — трекбол; цветные кольца — вращение вокруг конкретной оси.",
+      "value": "Coordinates for rotation and movement. Use the trackball for free rotation and the colored rings to rotate around one axis."
+    },
+    {
+      "source": "Сканировать",
+      "value": "Scan"
+    },
+    {
+      "source": "Скелет",
+      "value": "The skeleton."
+    },
+    {
+      "source": "Скелет + меш",
+      "value": "Sketch + mesh"
+    },
+    {
+      "source": "Скелет отдельно",
+      "value": "The skeleton separately"
+    },
+    {
+      "source": "Скелет сохранён: ",
+      "value": "The skeleton is saved: "
+    },
+    {
+      "source": "Скелет сохранён: {0}",
+      "value": "The skeleton is saved: {0}"
+    },
+    {
+      "source": "Скелет уже есть → открыть в Studio",
+      "value": "The skeleton is already available → open in Studio"
+    },
+    {
+      "source": "Скорость",
+      "value": "Speed"
+    },
+    {
+      "source": "Скорость реакции",
+      "value": "Speed of reaction"
+    },
+    {
+      "source": "Скрыть использованный черновик",
+      "value": "Hide the drawing used"
+    },
+    {
+      "source": "Скрыть исходную модель",
+      "value": "Hide the original model"
+    },
+    {
+      "source": "Скрыть исходную модель после создания",
+      "value": "Hide the original model after creation"
+    },
+    {
+      "source": "Скрыть исходную модель после создания копии",
+      "value": "Hide the original model after you create a copy"
+    },
+    {
+      "source": "Слои поверхности",
+      "value": "Surface layers"
+    },
+    {
+      "source": "Слой ECA_WeaponIK должен быть последним, с IK Pass. Пересоздай контроллер через Studio.",
+      "value": "The ECA_WeaponIK layer should be the last one with the IK Pass."
+    },
+    {
+      "source": "Слой действия отсутствует в контроллере.",
+      "value": "The action layer is missing from the controller."
+    },
+    {
+      "source": "Смещение",
+      "value": "The location"
+    },
+    {
+      "source": "Смещение (лок.)",
+      "value": "Local offset"
+    },
+    {
+      "source": "Смещение вращения °",
+      "value": "Moving the rotation °"
+    },
+    {
+      "source": "Смещение крепления",
+      "value": "Moving the fastener"
+    },
+    {
+      "source": "Смещение позиции",
+      "value": "Moving the position"
+    },
+    {
+      "source": "Сначала выбери библиотеку анимаций.",
+      "value": "First, choose the library of animations."
+    },
+    {
+      "source": "Сначала выбери персонажа в сцене.",
+      "value": "Choose a character in the scene first."
+    },
+    {
+      "source": "Сначала выйди из Play.",
+      "value": "Get out of the Play first."
+    },
+    {
+      "source": "Сначала добавь скелет через «Добавить Humanoid».",
+      "value": "First, add the skeleton through the Humanoid."
+    },
+    {
+      "source": "Сначала заверши текущую подгонку.",
+      "value": "Finish the current training first."
+    },
+    {
+      "source": "Сначала исправь стороны Humanoid.",
+      "value": "First, correct the Humanoid side."
+    },
+    {
+      "source": "Сначала останови предпросмотр в окне Animation Unity.",
+      "value": "First, stop the preview in the Animation Unity window."
+    },
+    {
+      "source": "Сначала отметь точки на модели и назначь роли скелета.",
+      "value": "First, mark the dots on the model and assign the roles of the skeleton."
+    },
+    {
+      "source": "Сначала прикрепи предмет к правой кисти через сокет.",
+      "value": "First, attach the object to the right brush through the socket."
+    },
+    {
+      "source": "Сначала примени библиотеку Studio. AnimatorOverrideController здесь не поддерживается.",
+      "value": "First, use the Studio library. AnimatorOverrideController is not supported here."
+    },
+    {
+      "source": "Сначала примени или отмени подгонку в разделе «01 Подгонка скелета».",
+      "value": "First, apply or cancel the training in the section “01 Skeleton training”."
+    },
+    {
+      "source": "Сначала примени или отмени текущую подгонку меша.",
+      "value": "First, apply or cancel the current setup interference."
+    },
+    {
+      "source": "Сначала примени подгонку скелета в разделе «01 Подгонка скелета».",
+      "value": "First, use the skeleton fit in  · 01 Skeleton fit."
+    },
+    {
+      "source": "Сначала примени положительный ненулевой масштаб модели. Отрицательный масштаб для автопривязки не поддерживается.",
+      "value": "First, apply a positive non-zero scale to the model."
+    },
+    {
+      "source": "Сначала примени эту библиотеку в Studio, затем назначь клавиши.",
+      "value": "First use this library in Studio, then assign keys."
+    },
+    {
+      "source": "Сначала создай IK-контролы.",
+      "value": "First, create the IK controls."
+    },
+    {
+      "source": "Сначала создай библиотеку.",
+      "value": "First, build a library."
+    },
+    {
+      "source": "Сначала создай или выбери библиотеку.",
+      "value": "First, create or choose a library."
+    },
+    {
+      "source": "Сначала создай редактируемую копию меша.",
+      "value": "First, create an editable copy of the obstacle."
+    },
+    {
+      "source": "Сначала создай риг или выбери готового персонажа в Hierarchy.",
+      "value": "First, create a rig or pick a ready-made character in the Hierarchy."
+    },
+    {
+      "source": "Снять выбор",
+      "value": "Remove the selection"
+    },
+    {
+      "source": "Снять жесты",
+      "value": "Remove the gestures"
+    },
+    {
+      "source": "События деталей",
+      "value": "Events of detail"
+    },
+    {
+      "source": "События требуют компонентов исходного набора. Отключение действует на экспортированную копию.",
+      "value": "Events require the components of the original set."
+    },
+    {
+      "source": "Совмести новый меш с Manny в его исходной позе. Команда создаёт prefab с родными костями и клипами.",
+      "value": "Combine a new bag with Manny in his original posture, and the team builds a prefab with native bones and clips."
+    },
+    {
+      "source": "Совместить IK-цели с позой",
+      "value": "Combine IK-targets with the pose"
+    },
+    {
+      "source": "Совместить ручной риг",
+      "value": "Putting the hand-held rig together"
+    },
+    {
+      "source": "Совместить скелет с моделью",
+      "value": "Combine the skeleton with the model"
+    },
+    {
+      "source": "Совпадающие точки получат новые смещения. Остальные правки в целевом состоянии сохранятся.",
+      "value": "Matching points receive the new offsets. Other edits in the destination state are retained."
+    },
+    {
+      "source": "Создай библиотеку и демо-персонажа или выбери свою модель со скелетом.",
+      "value": "Create a library and a character demo, or choose your model with a skeleton."
+    },
+    {
+      "source": "Создай библиотеку, чтобы начать",
+      "value": "Create a library to get started."
+    },
+    {
+      "source": "Создай и настрой точки хвата.",
+      "value": "Make it a point-to-point attitude."
+    },
+    {
+      "source": "Создай независимый черновик, выставь суставы поверх модели, затем привяжи копию тела. Left — левая сторона персонажа; +Y вверх, +Z вперёд.",
+      "value": "Create an independent sketch, put the joints above the model, then tie the body copy."
+    },
+    {
+      "source": "Создай новый риг или назначь роли уже существующим костям. После привязки здесь появятся инструменты выбранного раздела.",
+      "value": "Create a new rig or assign roles to existing bones."
+    },
+    {
+      "source": "Создай позвоночник, пальцы и twist-кости. Подгони риг под модель.",
+      "value": "Build the spine, fingers, and twist bones. Fit the rig to the model."
+    },
+    {
+      "source": "Создай физический риг в режиме редактирования.",
+      "value": "Create a physical rig in editing mode."
+    },
+    {
+      "source": "Создан Humanoid Avatar по твоим назначениям. Веса существующих мешей не изменены.",
+      "value": "The Humanoid Avatar was created to your specifications, and the weight of the existing bags has not changed."
+    },
+    {
+      "source": "Создана копия с твоим скелетом. Проверь движение, поправь веса во вкладке «03 Веса», затем примени анимации через Studio и сохрани prefab.",
+      "value": "Make a copy with your skeleton, check the movement, adjust the weight in the “03 Weight” tab, then use the animation through Studio and save the prefab."
+    },
+    {
+      "source": "Создать Humanoid-копию FBX",
+      "value": "Creating a Humanoid copy of FBX"
+    },
+    {
+      "source": "Создать Humanoid-шаблон",
+      "value": "How to create a Humanoid template"
+    },
+    {
+      "source": "Создать IK-контролы",
+      "value": "Creating an IK control"
+    },
+    {
+      "source": "Создать Unity под меш",
+      "value": "Creating a Unity for the bag"
+    },
+    {
+      "source": "Создать ragdoll",
+      "value": "Creating a ragdoll"
+    },
+    {
+      "source": "Создать анимацию ключами",
+      "value": "Creating an animation with keys"
+    },
+    {
+      "source": "Создать и применить весь набор",
+      "value": "Creating and applying the entire set"
+    },
+    {
+      "source": "Создать копию весов",
+      "value": "Make a copy of the weights"
+    },
+    {
+      "source": "Создать крепление",
+      "value": "Creating a fitting"
+    },
+    {
+      "source": "Создать крепление и прикрепить предмет",
+      "value": "Make a fitting and attach the object"
+    },
+    {
+      "source": "Создать новый расширенный скелет",
+      "value": "Creating a new extended skeleton"
+    },
+    {
+      "source": "Создать отдельный скелет",
+      "value": "Creating a separate skeleton"
+    },
+    {
+      "source": "Создать персонажа со скелетом",
+      "value": "Creating a character with a skeleton"
+    },
+    {
+      "source": "Создать привязанную копию персонажа",
+      "value": "Make a copy of the character attached"
+    },
+    {
+      "source": "Создать профиль перезарядки",
+      "value": "Creating a recharge profile"
+    },
+    {
+      "source": "Создать расширенный Humanoid",
+      "value": "Creating an extended Humanoid"
+    },
+    {
+      "source": "Создать редактируемую копию меша",
+      "value": "Making an editable copy is not possible"
+    },
+    {
+      "source": "Создать скелет",
+      "value": "Creating a skeleton"
+    },
+    {
+      "source": "Создать скелет Unity под меш",
+      "value": "Creating the Unity skeleton for the bag"
+    },
+    {
+      "source": "Создать скелет и привязать копию модели",
+      "value": "Build Skeleton and Bind Model Copy"
+    },
+    {
+      "source": "Создать точки кисти и локтя на предмете",
+      "value": "Make brush and elbow points on the object"
+    },
+    {
+      "source": "Создать точки хвата",
+      "value": "Creating a touchpoint"
+    },
+    {
+      "source": "Создать физические тела Humanoid",
+      "value": "Creating physical bodies Humanoid"
+    },
+    {
+      "source": "Создать черновик Humanoid под модель",
+      "value": "Creating a Humanoid pattern for the model"
+    },
+    {
+      "source": "Создать черновик из профиля",
+      "value": "Creating a drawing from a profile"
+    },
+    {
+      "source": "Создать шарнирного персонажа",
+      "value": "Creating a charming character"
+    },
+    {
+      "source": "Состояние анимации",
+      "value": "Animation state"
+    },
+    {
+      "source": "Состояние действия отсутствует в локальном контроллере.",
+      "value": "The state of action is missing in the local controller."
+    },
+    {
+      "source": "Сохранение take сохраняет ключи; экспорт создаёт отдельный AnimationClip. После добавления в библиотеку примени набор в Studio. Частичные take будут играть отдельным слоем. Для цикла запиши одинаковую позу в начале и конце.",
+      "value": "The take storage keeps the keys; the export creates a separate AnimationClip. After adding the set to the library, use the set in the Studio. The partial take will play as a separate layer."
+    },
+    {
+      "source": "Сохранение применяет новый контроллер. Название, клавиша и слой заменяемого действия сохраняются. Черновик можно продолжить через поле Take.",
+      "value": "Storage uses a new controller. The name, key, and layer of the replacement action are retained."
+    },
+    {
+      "source": "Сохранено и применено: ",
+      "value": "Saved and used: "
+    },
+    {
+      "source": "Сохранено и применено: {0}",
+      "value": "Saved and used: {0}"
+    },
+    {
+      "source": "Сохранено: ",
+      "value": "Saved by: "
+    },
+    {
+      "source": "Сохранено: {0}",
+      "value": "Saved by: {0}"
+    },
+    {
+      "source": "Сохранить",
+      "value": "Save"
+    },
+    {
+      "source": "Сохранить take",
+      "value": "Save the take"
+    },
+    {
+      "source": "Сохранить веса",
+      "value": "Save the Weight"
+    },
+    {
+      "source": "Сохранить дочерние суставы",
+      "value": "Keeping the joints"
+    },
+    {
+      "source": "Сохранить мировую позу",
+      "value": "Maintaining the World Posure"
+    },
+    {
+      "source": "Сохранить новым действием и применить",
+      "value": "Save and apply a new action"
+    },
+    {
+      "source": "Сохранить опорную позу twist",
+      "value": "Save the twist supporting position"
+    },
+    {
+      "source": "Сохранить персонажа в отдельный prefab",
+      "value": "Save the character in a separate prefab"
+    },
+    {
+      "source": "Сохранить положение скелета",
+      "value": "Keep the skeleton position"
+    },
+    {
+      "source": "Сохранить правки",
+      "value": "Save edits"
+    },
+    {
+      "source": "Сохранить редакцию клипа",
+      "value": "Save the edit of the clip"
+    },
+    {
+      "source": "Сохранить скелет как prefab",
+      "value": "Save the skeleton as prefab"
+    },
+    {
+      "source": "Сохранить сторону крепления",
+      "value": "Save the side of the fastener"
+    },
+    {
+      "source": "Сохранить существующие веса",
+      "value": "Save the existing weights"
+    },
+    {
+      "source": "Сохранить сцену",
+      "value": "Save Scene"
+    },
+    {
+      "source": "Сохранить текущее смещение",
+      "value": "Save the current shift"
+    },
+    {
+      "source": "Сохранить черновик новым профилем",
+      "value": "Save the sketch with a new profile"
+    },
+    {
+      "source": "Сохраняй наборы движений как отдельные библиотеки и используй их повторно.",
+      "value": "Save the movement sets as separate libraries and reuse them."
+    },
+    {
+      "source": "Сохранять дочерние суставы на месте",
+      "value": "Keeping the daughter joints in place"
+    },
+    {
+      "source": "Сохранённый профиль",
+      "value": "Saved profile"
+    },
+    {
+      "source": "Спереди",
+      "value": "Front"
+    },
+    {
+      "source": "Ставить точки ЛКМ",
+      "value": "Set the LKM points"
+    },
+    {
+      "source": "Стандарт скелета",
+      "value": "Skeleton Standard"
+    },
+    {
+      "source": "Стороны Humanoid уже правильные.",
+      "value": "The Humanoid sides are right."
+    },
+    {
+      "source": "Стороны исправлены. Avatar смотрит вдоль +Z; геометрия и веса сохранены. Повторно примени библиотеку в Studio для обновления старых заготовок.",
+      "value": "The sides are fixed. Avatar looks along +Z; geometry and weight are preserved."
+    },
+    {
+      "source": "Стороны скелета",
+      "value": "Skeleton Sides"
+    },
+    {
+      "source": "Студия движений",
+      "value": "Animation Studio"
+    },
+    {
+      "source": "Сустав",
+      "value": "The joint"
+    },
+    {
+      "source": "Сустав «",
+      "value": "The joint  ⁇"
+    },
+    {
+      "source": "Сустав «{0}» изменён. Сначала нажми «Привязать тело к новым суставам» или верни T-позу Avatar.",
+      "value": "The {0} member has been altered. First, press the button to attach the body to the new member or restore the Avatar T-position."
+    },
+    {
+      "source": "Сустав: поворот",
+      "value": "Component: turn"
+    },
+    {
+      "source": "Сустав: позиция",
+      "value": "Component: position"
+    },
+    {
+      "source": "Суставы Manny будут выставлены по размеру меша и выбранной T/A-позе. Авто оценивает наклон рук по геометрии. Для сложной одежды лучше проверить локти и кисти вручную.",
+      "value": "Manny's joints will be displayed according to the size of the blister and the T/A position chosen."
+    },
+    {
+      "source": "Суставы спины (1–8)",
+      "value": "The joints of the back (1 · 8)"
+    },
+    {
+      "source": "Суставы уже подгоняются. Примени новую привязку или отмени подгонку перед анимацией.",
+      "value": "The joints are getting ready, so apply a new bandage or cancel the bandage before the animation."
+    },
+    {
+      "source": "Существующие веса переносятся по ролям Humanoid и именам костей, без сглаживания. Для нового распределения учитываются цепочки суставов и соседство вершин; UV-швы объединяются. Выход — до четырёх влияний на вершину.",
+      "value": "The existing weights are transferred by Humanoid roles and bone names, without smoothing. The new distribution takes into account joint chains and the proximity of the tops; UV-seams are combined. The output  ·  up to four influences on the top."
+    },
+    {
+      "source": "Сцена сохранена.",
+      "value": "Scene saved."
+    },
+    {
+      "source": "Сцены",
+      "value": "Scenes"
+    },
+    {
+      "source": "Сцены/{0}/{1}",
+      "value": "Scenes / {0} / {1}"
+    },
+    {
+      "source": "Таз",
+      "value": "It 's a big deal."
+    },
+    {
+      "source": "Текущий персонаж",
+      "value": "Current Character"
+    },
+    {
+      "source": "Тело",
+      "value": "The body."
+    },
+    {
+      "source": "Тип",
+      "value": "The type"
+    },
+    {
+      "source": "Только выбранная кость",
+      "value": "Selected bone only"
+    },
+    {
+      "source": "Только выбранная точка",
+      "value": "Selected point only"
+    },
+    {
+      "source": "Только выбранный сустав (дочерние на месте)",
+      "value": "Only the selected joint (daughters on site)"
+    },
+    {
+      "source": "Только меш",
+      "value": "Mesh Only"
+    },
+    {
+      "source": "Только скелет",
+      "value": "Skeleton Only"
+    },
+    {
+      "source": "Точка левой кисти",
+      "value": "Point of the left brush"
+    },
+    {
+      "source": "Точка хвата",
+      "value": "That 's enough point."
+    },
+    {
+      "source": "Точки созданы у текущих кисти и локтя. Подгони LeftHandGrip под оружие перед включением IK.",
+      "value": "The dots are created at the current brushes and elbows."
+    },
+    {
+      "source": "Точки хвата",
+      "value": "That 's enough points."
+    },
+    {
+      "source": "У выбранного меша нет этой кости. Выбери другой меш или другую кость.",
+      "value": "You don't have that bone in your pick."
+    },
+    {
+      "source": "У выбранного меша нет этой кости. Выбери другую кость или другой меш.",
+      "value": "The one you picked doesn't have that bone."
+    },
+    {
+      "source": "У выбранного объекта нет костей. Выбери корень скелета.",
+      "value": "The selected object has no bones."
+    },
+    {
+      "source": "У выбранных костей нет каналов в области этого клипа. Выбери кость анимируемой части тела.",
+      "value": "The selected bones have no channels in the area of this video."
+    },
+    {
+      "source": "У меша «",
+      "value": "It 's a mess."
+    },
+    {
+      "source": "У меша не назначены кости или повреждена исходная привязка.",
+      "value": "The hammer has no bone or original ligament damage."
+    },
+    {
+      "source": "У меша нет полных весов для кисти.",
+      "value": "There's not enough brush weights in the hammer."
+    },
+    {
+      "source": "У модели нет доступных костей. Начни с автоматической привязки модели в нейтральной позе или расставь суставы вручную.",
+      "value": "The model doesn't have any available bones, so start by automatically fastening the model in a neutral position or manually straightening the joints."
+    },
+    {
+      "source": "У модели уже есть привязка к костям. Не пересоздавай её: перетащи модель в сцену и используй существующий Animator/Avatar. Для Generic назначь CharacterAnimationRig.",
+      "value": "The model already has a bone attachment. Don't re-create it: drag the model into the scene and use the existing Animator/Avatar."
+    },
+    {
+      "source": "У нескольких анимаций одинаковая клавиша: ",
+      "value": "Several animations have the same key: "
+    },
+    {
+      "source": "У нескольких анимаций одинаковая клавиша: {0}",
+      "value": "Multiple animations have the same key: {0}"
+    },
+    {
+      "source": "У старого автоскелета перепутаны стороны. Исправь Humanoid перед переносом анимаций.",
+      "value": "The old car skeleton's confused on the sides, so fix the Humanoid before moving the animations."
+    },
+    {
+      "source": "У старого рига перепутаны стороны. Открой «01 Скелет» → «Исправить стороны Humanoid».",
+      "value": "The old ridge's got the sides mixed up."
+    },
+    {
+      "source": "У этого персонажа нет назначенных суставов пальцев. Сначала привяжи расширенный риг с пальцами.",
+      "value": "This character doesn't have any finger joints."
+    },
+    {
+      "source": "У этого скелета ещё нет Humanoid Avatar. Назначь роли вручную.",
+      "value": "This skeleton doesn't have a Humanoid Avatar yet."
+    },
+    {
+      "source": "Убрать клавишу",
+      "value": "Remove the key"
+    },
+    {
+      "source": "Угол наклона, °",
+      "value": "The angle of inclination, °"
+    },
+    {
+      "source": "Угол рук, градусы",
+      "value": "The angle of the hands, the degrees."
+    },
+    {
+      "source": "Угол → вес формы",
+      "value": "Angle → weight of shape"
+    },
+    {
+      "source": "Удаление: ",
+      "value": "Removing: "
+    },
+    {
+      "source": "Удаление: {0}",
+      "value": "Deleting: {0}"
+    },
+    {
+      "source": "Удалить",
+      "value": "Delete"
+    },
+    {
+      "source": "Удалить ключи всех частей в кадре",
+      "value": "Remove the keys to all parts in the frame"
+    },
+    {
+      "source": "Удалить ключи всех частей в этом кадре",
+      "value": "Delete All Keys at This Frame"
+    },
+    {
+      "source": "Удалить ключи всех частей тела в кадре или во всём клипе. Ctrl+Z — отмена.",
+      "value": "Remove the keys to all parts of the body in the frame or the entire clip."
+    },
+    {
+      "source": "Удалить ключи дорожек",
+      "value": "Remove the key to the path"
+    },
+    {
+      "source": "Удалить ключи этой части",
+      "value": "Delete Keys for This Part"
+    },
+    {
+      "source": "Удалить ограничение",
+      "value": "Remove the restriction"
+    },
+    {
+      "source": "Удалить…",
+      "value": "Delete…"
+    },
+    {
+      "source": "Ударить выбранную кость",
+      "value": "Hit the selected bone"
+    },
+    {
+      "source": "Удерживать конечную позу",
+      "value": "Hold Final Pose"
+    },
+    {
+      "source": "Удерживать левой рукой",
+      "value": "Hold with your left hand"
+    },
+    {
+      "source": "Уже есть кости — назначить роли",
+      "value": "There are already bones to assign roles."
+    },
+    {
+      "source": "Укажи время события, деталь и опору. Позиция и поворот задаются относительно опоры. «Сохранить мировую позу» оставляет деталь на месте при смене опоры. Действие тела запускает клип на обоих персонажах.",
+      "value": "Specify the time of the event, the detail and the support. The position and turn are set relative to the support. “Keep the world posture” leaves the detail in place when the support is changed."
+    },
+    {
+      "source": "Управление с клавиатуры",
+      "value": "Keyboard Controls"
+    },
+    {
+      "source": "Управляемая кость",
+      "value": "The controlled bone"
+    },
+    {
+      "source": "Участие позвоночника",
+      "value": "The spine 's part"
+    },
+    {
+      "source": "ФИЗИКА И ДЕФОРМАЦИИ",
+      "value": "Physics and Deformations"
+    },
+    {
+      "source": "Файл с диска…",
+      "value": "The file from the drive..."
+    },
+    {
+      "source": "Физика персонажа",
+      "value": "Character Physics"
+    },
+    {
+      "source": "Форма коллайдера",
+      "value": "The shape of the collateral"
+    },
+    {
+      "source": "Хват",
+      "value": "Carry"
+    },
+    {
+      "source": "Ходьба",
+      "value": "Walking"
+    },
+    {
+      "source": "Ходьба на месте • скелет",
+      "value": "Walking on the spot • skeleton"
+    },
+    {
+      "source": "Целевой вес",
+      "value": "Target weight"
+    },
+    {
+      "source": "Цель",
+      "value": "The Goal"
+    },
+    {
+      "source": "Цель / позиция в мире",
+      "value": "Purpose / position in the world"
+    },
+    {
+      "source": "Цель взгляда",
+      "value": "The Purpose of the View"
+    },
+    {
+      "source": "Цель левой кисти",
+      "value": "The purpose of the left brush"
+    },
+    {
+      "source": "Цикл",
+      "value": "Loop"
+    },
+    {
+      "source": "Частичное действие играет отдельным слоем поверх основного движения. Например: ходьба + правая рука + поворот головы.",
+      "value": "The partial action plays a separate layer above the main motion."
+    },
+    {
+      "source": "Частота кадров",
+      "value": "The frequency of cadres"
+    },
+    {
+      "source": "Частота отрисовки 3D-кадра во время движения камеры или анимации. Пометка «фон» означает, что Unity считает приложение неактивным. Частота показа окна также зависит от редактора.",
+      "value": "The frequency at which 3D frames are retrieved while the camera or animation is moving. The “фон” mark indicates that Unity considers the application inactive."
+    },
+    {
+      "source": "Часть тела",
+      "value": "Body Part"
+    },
+    {
+      "source": "Черновик скелета",
+      "value": "The Chernobyl skeleton"
+    },
+    {
+      "source": "Черновик создан. Перемещай голубые суставы по модели. Исходное тело остаётся неподвижным.",
+      "value": "Chernobyl is created, move the blue joints according to the model, the original body remains motionless."
+    },
+    {
+      "source": "Черновик создан. Подгони суставы, затем создай привязанную копию.",
+      "value": "Chernobyl's been created."
+    },
+    {
+      "source": "Чертёж",
+      "value": "Draft"
+    },
+    {
+      "source": "Что перенести",
+      "value": "What to copy"
+    },
+    {
+      "source": "Чужая кость: ",
+      "value": "Other bone: "
+    },
+    {
+      "source": "Чужая кость: {0}",
+      "value": "Other bone: {0}"
+    },
+    {
+      "source": "Чётко · 2048",
+      "value": "High · 2048"
+    },
+    {
+      "source": "ШАГИ ПЕРЕЗАРЯДКИ",
+      "value": "The steps to be taken"
+    },
+    {
+      "source": "Шаблон",
+      "value": "Template"
+    },
+    {
+      "source": "Шаблону нужен Animator с корректным Humanoid Avatar.",
+      "value": "The template needs an Animator with the correct Humanoid Avatar."
+    },
+    {
+      "source": "Шарнирный персонаж готов. Создай библиотеку и примени набор.",
+      "value": "You've got the character set up, you've got to build a library and use the set."
+    },
+    {
+      "source": "Шарнирный персонаж покажет ходьбу прямо в этом окне. Демо можно отменить через Ctrl+Z.",
+      "value": "The character will be shown walking right through this window."
+    },
+    {
+      "source": "Шея",
+      "value": "The neck."
+    },
+    {
+      "source": "Щёлкни по поверхности модели.",
+      "value": "Shake the surface of the model."
+    },
+    {
+      "source": "Экономно · 1024",
+      "value": "Performance · 1024"
+    },
+    {
+      "source": "Экспорт модели и скелета в FBX",
+      "value": "Exporting model and skeleton to FBX"
+    },
+    {
+      "source": "Экспортировать .anim",
+      "value": "Exporting.anim"
+    },
+    {
+      "source": "Экспортировать и добавить в библиотеку",
+      "value": "Export and add to the library"
+    },
+    {
+      "source": "Элемент ",
+      "value": "It 's an element "
+    },
+    {
+      "source": "Элемент {0}",
+      "value": "Element {0}"
+    },
+    {
+      "source": "Эта клавиша не поддерживается. Выбери букву, цифру или функциональную клавишу.",
+      "value": "This key is not supported. Choose a letter, a number, or a function key."
+    },
+    {
+      "source": "Эта команда исправляет автоскелет плагина. Для импортированного рига настрой соответствие в Rig → Configure.",
+      "value": "This command fixes the auto skeleton of the plugin."
+    },
+    {
+      "source": "Эта кость вне области клипа. Выбери кость анимируемой части тела.",
+      "value": "This bone is out of the video area."
+    },
+    {
+      "source": "Эта часть — вся дорожка",
+      "value": "This Part — Entire Track"
+    },
+    {
+      "source": "Эта часть — текущий кадр",
+      "value": "This Part — Current Frame"
+    },
+    {
+      "source": "Эталон UE5 • FBX",
+      "value": "The UE5 - FBX"
+    },
+    {
+      "source": "Это профиль имён и Humanoid с пальцами/twist. Точную иерархию и корректирующие кости UE5 копируй из своего эталонного FBX через «Добавить Humanoid → UE5». Сам FBX Epic в плагин не включён.",
+      "value": "This is a profile of names and Humanoid with fingers/twist. Copy the exact hierarchy and corrective UE5 bones from your reference FBX via “Add Humanoid → UE5”. FBX Epic itself is not included in the plugin."
+    },
+    {
+      "source": "Этот take создан для другого типа рига.",
+      "value": "This take is designed for a different kind of rig."
+    },
+    {
+      "source": "Этот слой ссылается на внешнюю машину состояний. Клипы можно сохранить в библиотеку отдельно.",
+      "value": "This layer refers to an external state machine, and the clips can be stored in the library separately."
+    },
+    {
+      "source": "Язык",
+      "value": "Language"
+    },
+    {
+      "source": "Японский",
+      "value": "Japanese"
+    },
+    {
+      "source": "выбери кость",
+      "value": "Choose a bone."
+    },
+    {
+      "source": "кисть",
+      "value": "The brush"
+    },
+    {
+      "source": "пальцы twist spine unity unreal manny quinn профиль",
+      "value": "twist spine unity unreal manny quinn profile"
+    },
+    {
+      "source": "скелет t поза prefab",
+      "value": "skeleton t behind the prefab"
+    },
+    {
+      "source": "стопа",
+      "value": "The foot."
+    },
+    {
+      "source": "таймлайн ключи анимация запись",
+      "value": "Timeline keys animation record"
+    },
+    {
+      "source": "Ⅱ Пауза",
+      "value": "Ⅱ Pause"
+    },
+    {
+      "source": "■ Восстановить позу",
+      "value": "■ Restore your posture"
+    },
+    {
+      "source": "■ Стоп / вернуть позу",
+      "value": "■ Stop / return to the position"
+    },
+    {
+      "source": "▶ / Пауза",
+      "value": "▶ / Pause"
+    },
+    {
+      "source": "▶ В 3D плагина",
+      "value": "▶ In the 3D plugin"
+    },
+    {
+      "source": "▶ Смотреть",
+      "value": "▶ Play"
+    },
+    {
+      "source": "◀ Кадр",
+      "value": "⁇  Frame"
+    },
+    {
+      "source": "● Записать выбранные кости",
+      "value": "● Write down the selected bones"
+    },
+    {
+      "source": "● Записать позу",
+      "value": "● Key Pose"
+    }
+  ]
+}

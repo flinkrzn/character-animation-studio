@@ -1,0 +1,1 @@
+{"name":"EasyCharacterAnimation.Editor","references":["EasyCharacterAnimation.Runtime","Unity.Formats.Fbx.Editor"],"includePlatforms":["Editor"]}

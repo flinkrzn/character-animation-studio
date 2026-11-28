@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="640" viewBox="0 0 1600 640" role="img" aria-labelledby="title desc">
+<title id="title">Character Animation Studio</title><desc id="desc">Open-source Unity toolkit. Rig. Pose. Animate. Skeleton illustration, not a screenshot.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101524"/><stop offset="1" stop-color="#172137"/></linearGradient><radialGradient id="glow"><stop stop-color="#49d6cf" stop-opacity=".16"/><stop offset="1" stop-color="#49d6cf" stop-opacity="0"/></radialGradient><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#89a6cc" stroke-opacity=".05"/></pattern></defs>
+<rect width="1600" height="640" rx="24" fill="url(#bg)"/><rect width="1600" height="640" fill="url(#grid)"/><ellipse cx="1240" cy="310" rx="360" ry="320" fill="url(#glow)"/>
+<g font-family="Segoe UI,Arial,sans-serif"><rect x="72" y="64" width="270" height="34" rx="17" fill="#23384a"/><text x="90" y="87" font-size="15" font-weight="600" letter-spacing="2" fill="#83e6da">UNITY 6 · OPEN SOURCE</text>
+<text x="70" y="211" fill="#f1f5fb" font-size="69" font-weight="700" letter-spacing="-2">Character</text><text x="70" y="289" fill="#f1f5fb" font-size="69" font-weight="700" letter-spacing="-2">Animation Studio</text>
+<text x="74" y="350" fill="#81e4d6" font-size="28">Rig. Pose. Animate. Inside Unity.</text>
+<text x="74" y="401" fill="#aebdd1" font-size="21">Skeleton fitting · IK posing · Timeline · Skin weights</text>
+<g font-size="16" fill="#c4d0e1"><rect x="74" y="455" width="151" height="43" rx="8" fill="#263449"/><text x="94" y="483">MIT licensed</text><rect x="240" y="455" width="176" height="43" rx="8" fill="#263449"/><text x="260" y="483">Public preview</text><rect x="431" y="455" width="181" height="43" rx="8" fill="#263449"/><text x="451" y="483">Local UPM install</text></g>
+<text x="74" y="572" font-size="15" fill="#6f839e">BUILD YOUR CHARACTER WORKFLOW, ONE STEP AT A TIME.</text>
+</g>
+<g transform="translate(1210 270)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<ellipse cy="277" rx="235" ry="38" stroke="#3b526e" stroke-width="1"/><path d="M-210 277H210M0 248V306" stroke="#314760"/>
+<g stroke="#3c6175" stroke-width="29" opacity=".23"><path d="M0-113V-44L-20 21L-48 113L-63 229M-20 21L36 107L63 226M0-72L-71-54L-116 7L-128 75M0-72L73-50L129-110L152-175"/></g>
+<g stroke="#74ded1" stroke-width="4"><path d="M0-113V-44L-20 21L-48 113L-63 229L-91 241M-20 21L36 107L63 226L92 239M0-72L-71-54L-116 7L-128 75M0-72L73-50L129-110L152-175"/><circle cy="-146" r="30"/></g>
+<g fill="#101b2a" stroke="#a4f1e5" stroke-width="3"><circle cy="-113" r="7"/><circle cy="-72" r="7"/><circle cy="-44" r="6"/><circle cx="-20" cy="21" r="9"/><circle cx="-71" cy="-54" r="8"/><circle cx="-116" cy="7" r="7"/><circle cx="-128" cy="75" r="7"/><circle cx="73" cy="-50" r="8"/><circle cx="129" cy="-110" r="7"/><circle cx="152" cy="-175" r="7"/><circle cx="-48" cy="113" r="8"/><circle cx="36" cy="107" r="8"/><circle cx="-63" cy="229" r="7"/><circle cx="63" cy="226" r="7"/></g>
+<g stroke-width="2"><ellipse cx="152" cy="-175" rx="40" ry="14" stroke="#e8b579"/><ellipse cx="152" cy="-175" rx="17" ry="40" stroke="#8c9ef3"/><path d="M152-229V-121M98-175H206" stroke="#6d849f" stroke-dasharray="4 5"/></g>
+</g>
+</svg>

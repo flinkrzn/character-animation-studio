@@ -1,0 +1,28 @@
+{
+  "entries": [
+    {
+      "source": " · не нормализовано: ",
+      "value": " · not normalised: "
+    },
+    {
+      "source": "Вершин: {0} · влияний до {1}\nБез весов: {2} · неверных значений: {3} · не нормализовано: {4}",
+      "value": "Tops: {0} · effects up to {1} Weightless: {2} · incorrect values: {3} · not normalised: {4}"
+    },
+    {
+      "source": "Масса и поведение тела",
+      "value": "Body weight and behaviour"
+    },
+    {
+      "source": "Нужно минимум две кости для нормализации весов.",
+      "value": "It takes at least two bones to normalise the weights."
+    },
+    {
+      "source": "Показывать цвета весов",
+      "value": "Show the colours of the weights"
+    },
+    {
+      "source": "Система координат вращения и перемещения. Свободно — трекбол; цветные кольца — вращение вокруг конкретной оси.",
+      "value": "Coordinates for rotation and movement. Use the trackball for free rotation and the coloured rings to rotate around one axis."
+    }
+  ]
+}
