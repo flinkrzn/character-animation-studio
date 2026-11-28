@@ -4,7 +4,7 @@ $Root = (Resolve-Path -LiteralPath $Root).Path
 $manifest = Get-Content -LiteralPath (Join-Path $Root 'package.json') -Raw | ConvertFrom-Json
 if ($manifest.name -ne 'com.vibecode.easy-character-animation') { throw 'Unexpected package identifier' }
 if ($manifest.version -notmatch '^\d+\.\d+\.\d+$') { throw 'Invalid version' }
-foreach ($required in @('README.md','README.ru.md','LICENSE','CHANGELOG.md','THIRD_PARTY_NOTICES.md','Editor/EasyCharacterAnimation.Editor.asmdef','Runtime/EasyCharacterAnimation.Runtime.asmdef')) {
+foreach ($required in @('README.md','Documentation~/Overview.md','Documentation~/Manual.md','LICENSE','CHANGELOG.md','THIRD_PARTY_NOTICES.md','Editor/EasyCharacterAnimation.Editor.asmdef','Runtime/EasyCharacterAnimation.Runtime.asmdef')) {
     if (!(Test-Path -LiteralPath (Join-Path $Root $required))) { throw "Missing $required" }
 }
 $files = @(Get-ChildItem -LiteralPath $Root -Recurse -File -Force | Where-Object { $_.FullName -notmatch '[\\/]\.git[\\/]' })

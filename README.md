@@ -2,7 +2,7 @@
 
 <p align="center"><b>Your character. Your animation. One Unity workspace.</b><br>Unity 6 · MIT · Public preview 0.23.1</p>
 
-[Quick start](Documentation~/Quickstart.md) · [Русский](README.ru.md) · [Manual](Documentation~/Manual.ru.md) · [Roadmap](ROADMAP.md)
+[Quick start](Documentation~/Quickstart.md) · [Overview](Documentation~/Overview.md) · [Manual](Documentation~/Manual.md) · [Roadmap](ROADMAP.md)
 
 Character Animation Studio brings skeleton fitting, IK posing, clip corrections and skin-weight tools into the Unity Editor. Import your humanoid, adjust the rig, preview a motion and refine individual body regions in one workspace.
 
@@ -58,10 +58,10 @@ Dependencies: FBX Exporter **5.1.7**, Input System **1.20.1**. For runtime keybo
 
 ## Five steps to your first motion
 
-1. Open **Tools → Easy Character Animation → Открыть**. Choose your interface language.
+1. In **Tools → Easy Character Animation**, choose the first menu item to open the workshop. Select **English (US)** through its **Interface** menu if needed. The top-level Unity menu currently retains its original labels.
 2. Import your model. Validate its Humanoid Avatar, or create and fit a skeleton.
 3. Bind a copy and check shoulder, hip and knee deformation.
-4. Open **Библиотека клипов → Импорт папки / клипов…** and scan your own FBX/.anim files.
+4. Open the folder/clip importer in **Clip Library** and scan your own FBX/.anim files.
 5. Preview, choose body regions, edit keys and save the action and scene.
 
 [Read the illustrated quick start →](Documentation~/Quickstart.md)

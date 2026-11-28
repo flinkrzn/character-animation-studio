@@ -1,262 +1,249 @@
-# Дорожная карта Character Animation Studio
+# Character Animation Studio roadmap
 
-Текущая реализованная версия: 0.17.
+Current public preview: **0.23.1**.
 
-В 0.17 обновлена оболочка редактора: три панели с изменяемой шириной настроек,
-группы инструментов, поиск по задачам, раскрываемые карточки и инструкции,
-понятные состояния без модели/скелета, русские подписи основных параметров
-физики и шутера, единая тема основных и вспомогательных окон. Групповое
-выделение костей и оптимизированная камера сохранены.
+This is a catalog of development proposals, not a list of completed features or a release schedule. It preserves 22 areas and 132 proposal identifiers, **F001–F132**. Some proposals already have basic implementations; the items below describe the broader workflows and professional extensions under consideration.
 
-В 0.16 добавлены физический шаблон ragdoll и редактор тел/суставов, реакции
-на импульс, физическое смешивание, восстановление, пружинное движение и драйверы
-готовых корректирующих форм. В модуле шутера есть совместный запуск действий FP/TP,
-ограниченное прицеливание, отдача/дыхание/sway/lean, профиль событий перезарядки,
-геометрическая подгонка пальцев и перенос предмета между кистями. Это базовые
-инструменты; готовых клипов подъёма/перезарядки и симулятора мягких тканей нет.
-Взаимодействия с окружением и блок locomotion/Motion Matching ещё не реализованы.
+The existing toolkit includes an editor workspace, skeleton fitting, basic IK/FK, weight tools, timeline editing, external clip import, attachments, basic ragdoll tools and procedural shooter-animation helpers. Check the [README](README.md), [manual](Documentation~/Manual.md) and [validation scope](Documentation~/Validation.md) for current capabilities and limitations.
 
-В 0.15 добавлены базовые возможности F013–F018 и F025–F030: параметрический
-скелет, пальцы/twist, зеркало по X, локальные оси, ручные ориентиры и профили;
-IK/FK, цели таза/конечностей с помощью корпуса, пределы и контакты, ограничения
-и запись результата в ключи. Детали — в README. Дальнейшими расширениями остаются
-произвольная плоскость симметрии/зеркальное переименование (F015), сложный
-full-body solver с балансом (F027), анимирование веса ограничений в UI (F029).
+Earlier internal milestones introduced parameterized skeletons, fingers and twist bones, X-axis mirroring, local axes, anatomical landmarks and profiles; IK/FK, limb and pelvis targets, limits, contacts and key recording; basic physics and shooter helpers; and a reorganized editor with grouped tools, search and resizable panels. These foundations do not imply that every extension below is complete.
 
-Это каталог предложений для развития, а не перечень уже встроенных функций. Часть базовых механизмов существует; здесь указаны их профессиональные расширения. Всего 22 направления и 132 предложения. Идентификаторы F001–F132 можно использовать для выбора следующей задачи.
+The goal is an approachable character preparation and animation workspace inside Unity. Advanced controls should be introduced progressively so that beginners can complete a useful workflow without learning every tool first.
 
-Цель: понятная студия подготовки и анимации персонажей внутри Unity с отдельным удобным набором для нашего шутера. Сложные функции открываются постепенно, без перегрузки начинающего пользователя.
+## 1. Workspace and interface
 
-## 1. Рабочая область и понятный интерфейс
+- **F001** — A guided Model → Rig → Weights → Animation → Validation → Character workflow, with checks at each step.
+- **F002** — Four synchronized views: front, side, top and perspective, with dedicated workspace layouts.
+- **F003** — X-ray, wireframe, transparent-body, clothing visibility and body-region isolation modes.
+- **F004** — Joint handles with large targets and snapping to surfaces, a grid or a chosen plane.
+- **F005** — Short built-in tutorials, actionable error explanations and navigation to a problematic joint.
+- **F006** — Before/after comparisons, local rig/pose/weight history and restoration of saved states.
 
-- **F001** — Мастер «Модель → Риг → Веса → Анимация → Проверка → Готовый персонаж» с проверкой каждого шага.
-- **F002** — Четыре синхронных вида: спереди, сбоку, сверху и перспектива; отдельные рабочие раскладки.
-- **F003** — Режимы X-ray, wireframe, прозрачного тела, скрытия одежды и изоляции выбранной части.
-- **F004** — Манипуляторы суставов с большими рукоятками, привязкой к поверхности, сетке и заданной плоскости.
-- **F005** — Встроенные короткие уроки, пояснения ошибок и кнопки перехода к проблемному суставу.
-- **F006** — Сравнение вариантов до/после, локальная история рига, поз и весов, возврат к сохранённому состоянию.
+## 2. Imported model preparation
 
-## 2. Подготовка импортированной модели
+- **F007** — A wizard for normalizing axes, units, scale, negative transforms and ground placement.
+- **F008** — T-pose/A-pose suitability checks and interactive reference-pose correction.
+- **F009** — Deformation-oriented mesh diagnostics: gaps, duplicates, unwanted intersections and overly dense regions.
+- **F010** — A lightweight proxy for fitting complex characters, with results transferred to the original model.
+- **F011** — Treat multiple body parts, clothing meshes and accessories as one character.
+- **F012** — Preserve and transfer blend shapes during rebinding instead of losing them.
 
-- **F007** — Мастер нормализации осей, единиц, масштаба, отрицательных преобразований и положения у пола.
-- **F008** — Диагностика пригодности T/A-позы и интерактивное исправление исходной позы.
-- **F009** — Оценка качества сетки для деформаций: разрывы, дубли, нежелательные пересечения, слишком плотные участки.
-- **F010** — Облегчённая proxy-модель для подгонки тяжёлого персонажа с переносом результата на оригинал.
-- **F011** — Обработка нескольких частей тела, одежды и аксессуаров как одного персонажа.
-- **F012** — Сохранение и перенос blend shapes при повторной привязке вместо их потери.
+## 3. Professional skeleton tools
 
-## 3. Профессиональный скелет
+- **F013** — A parameterized Humanoid skeleton with configurable spine joints, extra chest bones and complete fingers.
+- **F014** — Twist bones for upper arms, forearms, thighs and lower legs to reduce skin twisting.
+- **F015** — Mirrored bone placement, renaming and editing with a configurable symmetry axis.
+- **F016** — Local-axis and bone-roll controls with visual bend-direction checks.
+- **F017** — Fitting from anatomical landmarks marked on the model: pelvis, shoulders, elbows, knees, hands and feet.
+- **F018** — Reusable modular templates and mapping profiles for Unity Humanoid, Mixamo, UE Manny/Quinn and custom rigs.
 
-- **F013** — Параметрический Humanoid: число позвоночных суставов, дополнительные грудные кости, полный риг пальцев.
-- **F014** — Twist-кости плеч, предплечий, бёдер и голеней для уменьшения перекручивания кожи.
-- **F015** — Зеркальное размещение, переименование и редактирование костей с настройкой оси симметрии.
-- **F016** — Настройка локальных осей и bone roll с визуальной проверкой направления сгиба.
-- **F017** — Подгонка по отмеченным на модели ориентирам: таз, плечи, локти, колени, кисти и стопы.
-- **F018** — Переиспользуемые модульные шаблоны и профили соответствия Unity Humanoid, Mixamo, UE Manny/Quinn и своих ригов.
+## 4. Skinning and manual weights
 
-## 4. Скиннинг и ручные веса
+- **F019** — Brushes for adding, subtracting, smoothing, blurring, replacing and averaging influences.
+- **F020** — Mirrored strokes, weight symmetrization and correction for imperfect mesh symmetry.
+- **F021** — Bone locking, vertex masks, visible-surface editing and selection through geometry.
+- **F022** — A numeric vertex-influence table, weak-weight filtering, normalization and influence limits.
+- **F023** — Geodesic, voxel, heat-based and other initial binding methods beyond distance to bones.
+- **F024** — Weight transfer between bodies, clothing, LOD meshes and similar characters, plus diagnostic poses.
 
-- **F019** — Кисти добавления, уменьшения, сглаживания, размытия, замены и усреднения влияний.
-- **F020** — Зеркальные мазки, симметризация весов и исправление несовпадающей симметрии сетки.
-- **F021** — Блокировка костей, маскирование вершин, редактирование только видимой стороны и выделение через геометрию.
-- **F022** — Числовая таблица влияний на вершины, фильтр слабых весов, нормализация и настройка предела влияний.
-- **F023** — Геодезические, voxel/heat и другие методы начальной привязки вместо одного расстояния до кости.
-- **F024** — Перенос весов между телом, одеждой, LOD и похожими моделями; тестовые позы для поиска плохих деформаций.
+## 5. Posing and IK
 
-## 5. Управление позой и IK
+- **F025** — Two-bone IK for positioning a hand or foot without rotating every joint separately.
+- **F026** — IK/FK switching without a pose jump and baking the result into standard keys.
+- **F027** — Full-body IK coordinating the pelvis, spine, arms and legs as targets move.
+- **F028** — Joint limits, elbow/knee pole targets and safeguards against unnatural bending.
+- **F029** — Look-at, aim, parent, position and rotation constraints with animated influence weights.
+- **F030** — Pinned contacts: hold a hand on a table or a foot on the ground, with world/character/object spaces.
 
-- **F025** — Two-bone IK: двигать кисть или стопу целиком, а не поочерёдно вращать каждый сустав.
-- **F026** — Переключение IK/FK без скачка позы, запекание результата в обычные ключи.
-- **F027** — Full-body IK: согласованное движение таза, позвоночника, рук и ног при перемещении целей.
-- **F028** — Ограничения суставов, направляющие локтей/коленей и предотвращение выворачивания.
-- **F029** — Ограничения типа look-at, aim, parent, position и rotation с анимируемым влиянием.
-- **F030** — Pin-контакты: зафиксировать руку на столе или стопу на земле; переключать пространство между миром, телом и предметом.
+## 6. Keyframe editing
 
-## 6. Полноценный редактор ключей
+- **F031** — Bone and property tracks with selection, dragging, copying and deletion of key groups.
+- **F032** — A curve editor with tangents, easing, holds and interpolation controls.
+- **F033** — Auto-key, changed-property filtering and recording restricted to selected joints.
+- **F034** — A pose library for saving, blending, mirroring and transferring poses between characters.
+- **F035** — Joint trajectories, previous-pose silhouettes, motion trails and onion-skin previews.
+- **F036** — Video/audio references in the timeline, time controls and adjustable loop ranges.
 
-- **F031** — Настоящие дорожки костей и свойств: выделение, перетаскивание, копирование и удаление групп ключей.
-- **F032** — Редактор кривых с касательными, easing, удержанием и управлением интерполяцией.
-- **F033** — Автоключи, фильтр изменённых свойств и режим записи только выбранных суставов.
-- **F034** — Библиотека поз: сохранить, смешать, зеркалировать и перенести позу на другого персонажа.
-- **F035** — Траектории суставов, следы предыдущих поз, motion trails и onion skin.
-- **F036** — Работа с видео- и аудиореференсом в таймлайне, управление временем и диапазоном повторения.
+## 7. Clip sequencing and animation layers
 
-## 7. Монтаж и слои анимаций
+- **F037** — Block-based clip sequencing: trimming, moving, reversing, looping and speed changes.
+- **F038** — Smooth transitions with editable blend regions and phase synchronization.
+- **F039** — Additive layers for breathing, recoil, aiming and small corrections.
+- **F040** — Body-mask stacks with priorities, weight curves and conflict visualization.
+- **F041** — Nondestructive correction layers over imported animation.
+- **F042** — Loop creation, drift removal, seam smoothing and redundant-key reduction.
 
-- **F037** — Монтаж клипов блоками: обрезка, перемещение, реверс, повторение и изменение скорости.
-- **F038** — Плавные переходы с редактируемыми зонами смешивания и синхронизацией фаз.
-- **F039** — Аддитивные слои для дыхания, отдачи, прицеливания и мелких поправок.
-- **F040** — Стеки масок частей тела с приоритетами, кривыми веса и просмотром конфликтов.
-- **F041** — Неразрушающие корректирующие слои поверх импортированной анимации.
-- **F042** — Создание циклов, удаление дрейфа, сглаживание стыков и уменьшение лишних ключей.
+## 8. Retargeting and compatibility
 
-## 8. Перенос анимаций и совместимость
+- **F043** — Interactive retargeting with source and target characters shown side by side.
+- **F044** — Chain profiles and saved T-poses/A-poses for models with different proportions.
+- **F045** — Arm/leg length adaptation while preserving hand and foot contacts.
+- **F046** — Retarget fingers, facial motion and extra bones when corresponding data is available.
+- **F047** — Batch library processing with incompatibility reports and previews.
+- **F048** — In-place/root-motion conversion, trajectory correction and independent orientation checks.
 
-- **F043** — Интерактивный ретаргетинг: источник и получатель рядом в одном окне.
-- **F044** — Профили цепочек и сохранённые T/A-позы для моделей с разными пропорциями.
-- **F045** — Подстройка длины рук/ног с сохранением контактов кистей и стоп.
-- **F046** — Перенос пальцев, лица и дополнительных костей там, где имеются соответствующие данные.
-- **F047** — Пакетная обработка библиотеки с отчётом несовместимых клипов и предварительным просмотром.
-- **F048** — Конвертация in-place/root-motion, корректировка траектории и независимая проверка ориентации.
+## 9. Character locomotion
 
-## 9. Движение персонажа
+- **F049** — Ready-to-configure walking, running, sprinting, crouching, crawling and backward movement systems.
+- **F050** — Movement in any direction: strafing, turns in place, starts, stops and direction changes.
+- **F051** — Foot IK, planted-foot locking, pelvis adjustment and steps on stairs or slopes.
+- **F052** — Stride and orientation warping to adapt steps and body direction to movement.
+- **F053** — Motion Matching: choose suitable poses from a motion database using trajectory and current state.
+- **F054** — Transition smoothing and inertial blending during abrupt action changes.
 
-- **F049** — Готовые системы ходьбы, бега, спринта, приседа, ползания и движения назад.
-- **F050** — Движение в любом направлении: strafe, развороты на месте, старты, остановки и смена направления.
-- **F051** — Foot IK, фиксация опорной стопы, настройка таза и шаги по лестницам/склонам.
-- **F052** — Stride/orientation warping: адаптация шага и направления корпуса к движению.
-- **F053** — Motion Matching: поиск подходящих поз в базе движений по траектории и текущему состоянию.
-- **F054** — Сглаживание переходов и инерционное смешивание при резкой смене действия.
+## 10. Shooter animation
 
-## 10. Анимации для нашего шутера
+- **F055** — Linked first-person and third-person variants, visible player bodies and separate viewmodel arms.
+- **F056** — Aiming, aim offsets, independent gaze, head/chest turning and cover leaning.
+- **F057** — Procedural recoil, sway, breathing and weapon bob with adjustable strength.
+- **F058** — A visual reload editor for magazines, bolts, cartridges, grip changes and synchronization events.
+- **F059** — Weapon switching, equipping, holstering, slings, grenade throws and melee actions.
+- **F060** — Pose libraries for weapon classes, character proportions and weapon attachments.
 
-- **F055** — Связанные варианты первого и третьего лица, отображение собственного тела и отдельные viewmodel-руки.
-- **F056** — Прицеливание, aim offsets, независимый взгляд, поворот головы/груди и наклоны из укрытия.
-- **F057** — Процедурная отдача, sway, дыхание и подпрыгивание оружия с настройкой силы.
-- **F058** — Визуальный редактор перезарядок: магазин, затвор, патрон, смена хвата и контрольные события.
-- **F059** — Смена оружия, экипировка, кобура, ремень, броски гранат и ближний бой.
-- **F060** — Библиотека поз для разных классов оружия, пропорций персонажа и модификаций ствола.
+## 11. Hands, fingers and held objects
 
-## 11. Кисти, пальцы и предметы
+- **F061** — Grip presets, independent finger control and gesture blending.
+- **F062** — Fit fingers to an object's surface, then refine them manually.
+- **F063** — Switch an object between hands, pass it to another character and support two-handed holding.
+- **F064** — Animated sockets and attachment switching without position jumps.
+- **F065** — Per-object grip settings for weapons, magazines, tools and other items.
+- **F066** — Detect hands or held objects intersecting the body, with highlights and correction targets.
 
-- **F061** — Пресеты хватов, независимое управление каждым пальцем и смешивание жестов.
-- **F062** — Расположение пальцев по поверхности предмета с последующей ручной коррекцией.
-- **F063** — Переключение предмета между руками, передача другому персонажу и двуручное удержание.
-- **F064** — Анимируемые сокеты и переключение привязки без скачка положения.
-- **F065** — Персональные настройки хвата для каждого оружия, магазина, инструмента или другого предмета.
-- **F066** — Проверка проникновения кистей и предмета в тело, подсветка и корректирующие цели.
+## 12. Environment interaction
 
-## 12. Контакты с игровым миром
+- **F067** — Motion Warping to fit part of an action to a door, ledge or other target.
+- **F068** — Ladders, climbing, vaulting, pull-ups and controlled descents.
+- **F069** — Opening doors, pressing buttons, operating levers and using tools.
+- **F070** — Sitting on chairs, entering/exiting vehicles and attaching to moving platforms.
+- **F071** — Picking up, carrying and placing objects while preserving hand contacts.
+- **F072** — Synchronized interactions between characters, such as handshakes, supporting an injured person and carrying together.
 
-- **F067** — Motion Warping: подгонка конкретного участка действия к двери, выступу или другой цели.
-- **F068** — Лестницы, перелезание, прыжок через препятствие, подтягивание и спуск.
-- **F069** — Открытие дверей, нажатие кнопок, рычаги и работа с инструментами.
-- **F070** — Посадка на стул, в машину, выход и привязка к движущейся платформе.
-- **F071** — Поднятие, перенос и установка предметов с сохранением контакта рук.
-- **F072** — Синхронные взаимодействия нескольких персонажей: рукопожатие, поддержка раненого, совместный перенос.
+## 13. Physics and secondary motion
 
-## 13. Физика и вторичное движение
+- **F073** — A ragdoll editor with joint limits and visual diagnostics.
+- **F074** — Blend animation and physical reactions by body region.
+- **F075** — Hit reactions that account for impact direction and strength.
+- **F076** — Falling, entering ragdoll and returning to animation through a get-up sequence.
+- **F077** — Secondary motion for hair, straps, backpacks, tails, ears and clothing details.
+- **F078** — Active ragdoll, balance and physically controlled movement as a separate advanced module.
 
-- **F073** — Редактор ragdoll с ограничениями суставов и визуальной диагностикой.
-- **F074** — Смешивание анимации с физическими реакциями по отдельным частям тела.
-- **F075** — Реакции на попадания с учётом направления и силы удара.
-- **F076** — Падение, переход в ragdoll и подъём обратно в анимацию.
-- **F077** — Вторичное движение волос, ремней, рюкзака, хвоста, ушей и элементов одежды.
-- **F078** — Активный ragdoll, баланс и физически управляемые движения как отдельный сложный модуль.
+## 14. Facial animation and speech
 
-## 14. Лицо и речь
+- **F079** — A facial editor with muscle groups/FACS, emotion presets and expression blending.
+- **F080** — Support for facial bones, blend shapes and combinations of both.
+- **F081** — Lip synchronization from audio/text: phonemes, visemes, jaw and tongue motion.
+- **F082** — Gaze, blinking, eye movement and subtle head motion.
+- **F083** — Save and retarget expressions between different facial rigs.
+- **F084** — Procedural emotions, dialogue reactions and coordination between facial and body motion.
 
-- **F079** — Редактор мимики с мышечными группами/FACS, пресетами эмоций и смешиванием выражений.
-- **F080** — Поддержка костного лица, blend shapes и их совместного использования.
-- **F081** — Синхронизация губ с аудио и текстом: фонемы, виземы, челюсть и язык.
-- **F082** — Взгляд, моргание, движения глаз и микродвижения головы.
-- **F083** — Сохранение и ретаргетинг выражений между разными схемами лица.
-- **F084** — Процедурные эмоции, реакции в диалоге и согласование лица с движением тела.
+## 15. Motion capture
 
-## 15. Захват движений
+- **F085** — Body capture from a webcam or phone with user calibration.
+- **F086** — Motion extraction from recorded video with camera and scale controls.
+- **F087** — Separate hand and facial capture, with recordings aligned in time.
+- **F088** — Receive data from VR controllers, trackers, IMUs and motion-capture systems through suitable SDKs/protocols.
+- **F089** — Jitter cleanup, gap filling, floor stabilization and foot-sliding correction.
+- **F090** — Live character preview, take recording and conversion into editable keys.
 
-- **F085** — Запись тела с веб-камеры или телефона с калибровкой пользователя.
-- **F086** — Извлечение движения из заранее записанного видео с контролем камеры и масштаба.
-- **F087** — Раздельный захват кистей и мимики, объединение записей по времени.
-- **F088** — Приём данных от VR-контроллеров, трекеров, IMU и mocap-систем через подходящие SDK/протоколы.
-- **F089** — Очистка дрожания, восстановление пропусков, стабилизация пола и исправление проскальзывания стоп.
-- **F090** — Онлайн-предпросмотр на персонаже, запись дублей и преобразование результата в редактируемые ключи.
+## 16. AI-assisted workflows
 
-## 16. AI и нейросетевые помощники
+- **F091** — Predict a skeleton and initial weights from geometry, with manual correction available.
+- **F092** — Generate skeletal motion from text with a specified duration and constraints.
+- **F093** — Generate transitions between supplied poses.
+- **F094** — Edit movement through text, such as making it slower, more cautious or more tired.
+- **F095** — Create motion variations while preserving contacts and key events.
+- **F096** — A diagnostic assistant that suggests fixes for weights, bending, contacts and transitions.
 
-- **F091** — Предсказание скелета и начальных весов по геометрии с возможностью исправить результат.
-- **F092** — Создание скелетного движения по тексту с заданной длительностью и ограничениями.
-- **F093** — Генерация промежуточных движений между несколькими заданными позами.
-- **F094** — Редактирование движения текстом: сделать медленнее, осторожнее, добавить усталость.
-- **F095** — Вариации существующего движения с сохранением контактов и ключевых событий.
-- **F096** — Помощник диагностики: предложить исправление плохих весов, странного сгиба, контакта или перехода.
+## 17. Deformation quality
 
-## 17. Качество деформаций
+- **F097** — Corrective blend shapes for shoulders, elbows, the pelvis and knees.
+- **F098** — Pose-space deformation with shape corrections driven by joint positions.
+- **F099** — Twist-bone and skinning controls to reduce volume collapse.
+- **F100** — Muscle and soft-tissue deformation, including research-stage ML deformers.
+- **F101** — Transfer corrective shapes to clothing and coordinate the body with equipment.
+- **F102** — Inspect skinning problems in extreme poses and compare deformation methods.
 
-- **F097** — Корректирующие blend shapes для плеч, локтей, таза и коленей.
-- **F098** — Pose-space deformation: поправки формы, зависящие от положения суставов.
-- **F099** — Настройка twist-костей и методов skinning для уменьшения схлопывания объёма.
-- **F100** — Мышечные и мягкотканные деформации, включая исследовательские ML-деформеры.
-- **F101** — Перенос корректирующих форм на одежду и согласование тела с экипировкой.
-- **F102** — Отдельный просмотр проблем кожи в экстремальных позах и сравнение методов деформации.
+## 18. Other character types
 
-## 18. Другие типы персонажей
+- **F103** — Quadruped rigs with dedicated gait and paw-contact templates.
+- **F104** — Birds and winged creatures: folding wings, flapping, landing and taking off.
+- **F105** — Tails, tentacles and snakes: chain solvers, spline IK and wave motion.
+- **F106** — Insects and other multi-legged creatures with support phases and surface adaptation.
+- **F107** — Robots and mechanisms: rigid connections, pistons, hinges and movement limits.
+- **F108** — Stylized characters: squash/stretch, exaggerated poses and silhouette controls.
 
-- **F103** — Риги четвероногих с отдельными шаблонами походки и контактов лап.
-- **F104** — Птицы и крылатые существа: складывание крыльев, взмахи, посадка и взлёт.
-- **F105** — Хвосты, щупальца и змеи: цепочные IK-решатели, spline IK и волнообразное движение.
-- **F106** — Насекомые и многоногие существа с фазами опоры и адаптацией к поверхности.
-- **F107** — Роботы и механизмы: жёсткие сочленения, поршни, шарниры и пределы движения.
-- **F108** — Стилизованные персонажи: squash/stretch, преувеличение поз и управление силуэтом.
+## 19. Events, sound and effects
 
-## 19. События, звук и эффекты
+- **F109** — Tracks for footsteps, sounds, shots, shell casings, magazines, damage and visual effects.
+- **F110** — Parameterized events, active ranges and detection of missing handlers.
+- **F111** — Synchronize footsteps and equipment sounds with body contacts.
+- **F112** — Record and preview hitboxes/hurtboxes during attack and dodge phases.
+- **F113** — Detect contacts automatically and suggest markers for manual confirmation.
+- **F114** — Audition events in the editor without executing gameplay logic.
 
-- **F109** — Дорожки шагов, звуков, выстрелов, гильз, магазина, урона и визуальных эффектов.
-- **F110** — События с параметрами, диапазонами активности и поиском отсутствующих обработчиков.
-- **F111** — Синхронизация шагов и звуков экипировки с контактами тела.
-- **F112** — Запись и просмотр hitbox/hurtbox по фазам атак и уклонений.
-- **F113** — Автоматический поиск контактов и предложение маркеров для ручного подтверждения.
-- **F114** — Безопасное прослушивание/просмотр событий в редакторе без запуска игровой логики.
+## 20. Import, export and workflow
 
-## 20. Импорт, экспорт и рабочий процесс
+- **F115** — Profiles and batch conversion for FBX, AnimationClip, BVH and other supported formats.
+- **F116** — Blender/Maya bridges and glTF/USD exchange where the selected tools support it.
+- **F117** — Export baked skeletons, geometry, animations, metadata and compatibility reports.
+- **F118** — Explicit Unity/Unreal profiles for axes, scale, names, extra bones and IK bones.
+- **F119** — Reimport validation: saved results should match the preview.
+- **F120** — Character presets, batch processing, dependencies, version migration and minimal runtime exports.
 
-- **F115** — Профили и пакетная конвертация FBX, AnimationClip, BVH и других поддерживаемых форматов.
-- **F116** — Мосты с Blender/Maya и обмен в glTF/USD там, где это поддерживают выбранные инструменты.
-- **F117** — Экспорт запечённого скелета, геометрии, анимаций, метаданных и отчёта совместимости.
-- **F118** — Явные профили Unity/Unreal: оси, масштаб, имена, дополнительные и IK-кости.
-- **F119** — Проверка повторного импорта: результат после сохранения должен совпадать с предпросмотром.
-- **F120** — Пресеты персонажей, пакетная обработка, зависимости, миграция версий и экспорт минимального runtime-набора.
+## 21. Performance and reliability
 
-## 21. Производительность и надёжность
+- **F121** — Profile animation, IK, skinning and editor-preview costs.
+- **F122** — Animation LOD that reduces evaluated bones, IK and update frequency at a distance.
+- **F123** — Key reduction and compression with a specified visual-error limit.
+- **F124** — Jobs/Burst/GPU and crowd optimizations for suitable workloads after profiling.
+- **F125** — Consistency tests across the plugin, Scene view, Play Mode, prefabs and builds.
+- **F126** — Diagnostics for missing bones, incompatible Avatars, invalid masks, outdated dependencies and data loss.
 
-- **F121** — Профилирование стоимости анимации, IK, skinning и редакторского предпросмотра.
-- **F122** — Animation LOD: уменьшение числа вычисляемых костей, IK и частоты обновления вдали.
-- **F123** — Оптимизация ключей и сжатия с заданным пределом визуальной ошибки.
-- **F124** — Jobs/Burst/GPU и оптимизация толпы для подходящих вычислений после профилирования.
-- **F125** — Тесты одинакового результата в плагине, Scene, Play, prefab и сборке.
-- **F126** — Диагностика пропавших костей, несовместимого Avatar, плохих масок, старых зависимостей и потери данных.
+## 22. Collaboration, networking and reuse
 
-## 22. Командная работа, сеть и повторное использование
+- **F127** — Git-friendly rig/animation data and comparisons of pose and weight changes.
+- **F128** — Team-shared libraries of motion, grips, rigs and validated presets.
+- **F129** — A runtime networking adapter that synchronizes states, events and targets rather than every bone unnecessarily.
+- **F130** — Coordinate animation with movement prediction and network-character corrections.
+- **F131** — Record gameplay replays, then extract and edit animations from them.
+- **F132** — Extensible modules and APIs for custom importers, solvers, generators and gameplay systems.
 
-- **F127** — Удобные для Git данные рига/анимации и сравнение изменений поз и весов.
-- **F128** — Публикуемые внутри команды библиотеки движений, хватов, ригов и проверенных пресетов.
-- **F129** — Сетевой runtime-адаптер: синхронизация состояния/событий/целей вместо ненужной передачи каждой кости.
-- **F130** — Согласование анимаций с предсказанием движения и коррекциями сетевого персонажа.
-- **F131** — Запись игровых повторов с последующим извлечением и редактированием анимаций.
-- **F132** — Расширяемые модули и API для своих импортёров, решателей, генераторов и игровых систем.
+## Suggested development sequence
 
-## Рекомендуемый порядок
+These stages describe areas to deepen, not commitments that every earlier stage is complete.
 
-| Этап | Содержание | Сложность | Результат |
+| Stage | Focus | Complexity | Intended result |
 | --- | --- | --- | --- |
-| 1 | Диагностика, зеркальная подгонка, удобные манипуляторы, улучшенные веса | Средняя | Предсказуемая подготовка персонажа |
-| 2 | IK/FK рук и ног, фиксация контактов, библиотека поз | Средняя–высокая | Быстрое создание поз мышью |
-| 3 | Ключи, кривые, монтаж клипов, аддитивные слои и события | Высокая | Полноценное ручное создание анимаций |
-| 4 | Ретаргетинг, foot IK, локомоция и исправление проскальзывания | Высокая | Переиспользуемые качественные движения |
-| 5 | FPS/TPS, хват пальцев, прицеливание, отдача, перезарядки | Высокая | Практическая основа шутера |
-| 6 | Стабильный mocap с камеры/видео, очистка и редактируемый результат | Высокая | Быстрое получение исходного движения |
-| 7 | Motion Matching, warping и физические реакции | Очень высокая | Отзывчивая игровая анимация |
-| 8 | AI-авториг, генерация/редактирование движения и физически обученные персонажи | Исследовательская | Ускорение сложных творческих задач |
+| 1 | Diagnostics, mirrored fitting, clear handles and improved weights | Medium | Predictable character preparation |
+| 2 | Arm/leg IK/FK, pinned contacts and a pose library | Medium to high | Faster posing with direct manipulation |
+| 3 | Keys, curves, clip sequencing, additive layers and events | High | Complete manual animation authoring |
+| 4 | Retargeting, foot IK, locomotion and sliding correction | High | Reusable, higher-quality motion |
+| 5 | First/third-person workflows, finger grips, aiming, recoil and reloads | High | Practical shooter-animation foundations |
+| 6 | Stable camera/video capture, cleanup and editable output | High | Faster creation of source motion |
+| 7 | Motion Matching, warping and physical reactions | Very high | Responsive gameplay animation |
+| 8 | AI rigging, motion generation/editing and physically trained characters | Research | Assistance with complex creative tasks |
 
-## Технические границы
+## Technical boundaries
 
-- Возможности Unreal используются как ориентиры. Его Control Rig, IK Retargeter, Pose Search и Animation Blueprint не становятся Unity-функциями простым импортом; нужны отдельные реализации или совместимые интеграции.
-- Motion Matching выбирает движение из подготовленной базы; сам по себе не создаёт недостающие анимации.
-- Точки тела с камеры — входные данные. Для качественного клипа нужны восстановление глубины/ориентаций, IK, контакты, очистка и ретаргетинг.
-- Для мимики и пальцев нужны соответствующая геометрия, кости или blend shapes. Добавление интерфейса не создаёт недостающую топологию лица.
-- AI-видеоролик и редактируемая скелетная анимация — разные выходные данные. Для нашего плагина нужен именно второй результат.
-- Научные AI/physics-методы сначала проходят отдельный прототип. Доступность кода, весов модели, требования к GPU и условия использования проверяются для каждого выбранного решения.
-- Сроки и совместимость с конкретной версией Unity определяются после выбора функций и короткого технического прототипа.
+- Unreal tools are references, not imported Unity functionality. Control Rig, IK Retargeter, Pose Search and Animation Blueprints require separate implementations or compatible integrations.
+- Motion Matching selects motion from a prepared database; it does not create missing animations by itself.
+- Camera-derived body landmarks are inputs. A useful clip still needs depth/orientation recovery, IK, contacts, cleanup and retargeting.
+- Facial and finger animation requires suitable geometry, bones or blend shapes. Adding controls does not create missing facial topology.
+- AI-generated video and editable skeletal animation are different outputs. This toolkit needs the latter.
+- Research AI/physics approaches need isolated prototypes. Code availability, model weights, GPU requirements and usage terms must be checked for each selected solution.
+- Scheduling and compatibility with specific Unity versions depend on feature selection and short technical prototypes.
 
-## Технологические ориентиры и первичные источники
+## Technical references and further reading
 
-- [Unity Animation Rigging — constraints and rig controls](https://docs.unity3d.com/Packages/com.unity.animation.rigging@1.3/manual/index.html)
-- [Epic — Motion Matching](https://dev.epicgames.com/documentation/en-us/unreal-engine/motion-matching-in-unreal-engine)
-- [Epic — IK Retargeting](https://dev.epicgames.com/documentation/unreal-engine/ik-rig-animation-retargeting-in-unreal-engine?lang=en-US)
-- [Epic — Motion Warping](https://dev.epicgames.com/documentation/unreal-engine/motion-warping-in-unreal-engine?lang=en-US)
-- [Google — Pose Landmarker](https://developers.google.com/edge/mediapipe/solutions/vision/pose_landmarker)
-- [Google — Face Landmarker](https://developers.google.com/edge/mediapipe/solutions/vision/face_landmarker)
-- [UniRig — skeleton and skinning prediction](https://github.com/VAST-AI-Research/UniRig)
-- [CondMDI — keyframe-conditioned motion generation](https://arxiv.org/abs/2405.11126)
+These are reference materials, not bundled dependencies or a claim that the corresponding systems are implemented.
 
-Практические первые кандидаты: F015 (симметрия рига), F019–F024 (веса), F025–F030 (IK), F031–F042 (редактор), затем F049–F066 (движение, шутер и работа с предметами).
+- [Unity Animation Rigging: constraints and rig controls](https://docs.unity3d.com/Packages/com.unity.animation.rigging@1.3/manual/index.html)
+- [Epic: Motion Matching](https://dev.epicgames.com/documentation/en-us/unreal-engine/motion-matching-in-unreal-engine)
+- [Epic: IK Retargeting](https://dev.epicgames.com/documentation/unreal-engine/ik-rig-animation-retargeting-in-unreal-engine?lang=en-US)
+- [Epic: Motion Warping](https://dev.epicgames.com/documentation/unreal-engine/motion-warping-in-unreal-engine?lang=en-US)
+- [Google: Pose Landmarker](https://developers.google.com/edge/mediapipe/solutions/vision/pose_landmarker)
+- [Google: Face Landmarker](https://developers.google.com/edge/mediapipe/solutions/vision/face_landmarker)
+- [UniRig: skeleton and skinning prediction](https://github.com/VAST-AI-Research/UniRig)
+- [CondMDI: keyframe-conditioned motion generation](https://arxiv.org/abs/2405.11126)
+
+Practical areas to prioritize include F015 (rig symmetry), F019–F024 (weights), F025–F030 (IK) and F031–F042 (editing), followed by F049–F066 (locomotion, shooter tools and held objects).
