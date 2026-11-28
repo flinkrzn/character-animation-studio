@@ -1,6 +1,6 @@
 # Quick start / Быстрый старт
 
-Screenshots show the real plugin with a procedural demonstration character. Menu names below follow Russian interface labels; the language can be changed in the workshop.
+Screenshots show the real plugin in English (US) with a procedural demonstration character. Russian menu names below refer to the equivalent tools in the Russian interface. Change the language using the workshop's Interface menu.
 
 ## 1. Install and open / Установка
 

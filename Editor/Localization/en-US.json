@@ -234,7 +234,7 @@
     },
     {
       "source": "1  ПОДГОНИ СКЕЛЕТ ПОД НЕПОДВИЖНОЕ ТЕЛО",
-      "value": "1  FIT THE SKELETON"
+      "value": "1  FIT THE SKELETON WITH THE MESH FIXED"
     },
     {
       "source": "1 · жёсткая деталь",
@@ -334,7 +334,7 @@
     },
     {
       "source": "FK • оставить позу",
-      "value": "FK • Leave the pose"
+      "value": "FK • Keep Pose"
     },
     {
       "source": "GENERIC · РОДНАЯ ИЕРАРХИЯ КОСТЕЙ",
@@ -362,7 +362,7 @@
     },
     {
       "source": "IK · ПОЗА ПЕРСОНАЖА",
-      "value": "IK · PERSONAL POSE"
+      "value": "IK · CHARACTER POSE"
     },
     {
       "source": "IK настроен. Сохрани сцену и включи Play. Для отпускания руки отключи «Удерживать левой рукой» в WeaponGrip.",
@@ -370,7 +370,7 @@
     },
     {
       "source": "IK • без скачка",
-      "value": "IK • without jumping"
+      "value": "IK • Match Pose"
     },
     {
       "source": "IK-коррекция кадра",
@@ -426,7 +426,7 @@
     },
     {
       "source": "UNITY HUMANOID · +Y ВВЕРХ · +Z ВПЕРЁД",
-      "value": "UNITY HUMANOID · +Y on top · +Z on top"
+      "value": "UNITY HUMANOID · +Y UP · +Z FORWARD"
     },
     {
       "source": "Unity не принял Avatar копии. Настрой Rig → Configure у ",
@@ -802,11 +802,11 @@
     },
     {
       "source": "Вернуть T-позу Avatar и вид спереди",
-      "value": "Returning the Avatar T-posure and the front view."
+      "value": "Restore Avatar T-Pose and Front View"
     },
     {
       "source": "Вернуть исходную позу",
-      "value": "Returning the original posture"
+      "value": "Restore Original Pose"
     },
     {
       "source": "Вернуть исходный меш",
@@ -846,15 +846,15 @@
     },
     {
       "source": "Вес поворота",
-      "value": "Weight of the turn"
+      "value": "Rotation Weight"
     },
     {
       "source": "Вес позиции",
-      "value": "Weight of the position"
+      "value": "Position Weight"
     },
     {
       "source": "Вес таза",
-      "value": "Weight of the thigh"
+      "value": "Pelvis Weight"
     },
     {
       "source": "Вес физики",
@@ -1258,7 +1258,7 @@
     },
     {
       "source": "Выбрать таз",
-      "value": "Select the bowl"
+      "value": "Select Pelvis"
     },
     {
       "source": "Выделено костей: ",
@@ -1734,7 +1734,7 @@
     },
     {
       "source": "Записывать",
-      "value": "Write it down"
+      "value": "Body Region"
     },
     {
       "source": "Запиши минимум два ключа.",
@@ -1770,7 +1770,7 @@
     },
     {
       "source": "Зеркально",
-      "value": "It 's a mirror."
+      "value": "Mirrored"
     },
     {
       "source": "Зеркальное редактирование",
@@ -1878,7 +1878,7 @@
     },
     {
       "source": "Имя анимации",
-      "value": "Name of the animation"
+      "value": "Animation Name"
     },
     {
       "source": "Имя кости не должно содержать /.",
@@ -1914,7 +1914,7 @@
     },
     {
       "source": "Исправить стороны Humanoid",
-      "value": "Fix the sides of the Humanoid"
+      "value": "Fix Humanoid Left/Right Mapping"
     },
     {
       "source": "Исправить стороны Unity Humanoid",
@@ -1958,7 +1958,7 @@
     },
     {
       "source": "КЛЮЧЕВЫЕ КАДРЫ",
-      "value": "The Key Stage"
+      "value": "KEYFRAMES"
     },
     {
       "source": "КОРРЕКТИРУЮЩИЕ ФОРМЫ И МЫШЦЫ",
@@ -1974,11 +1974,11 @@
     },
     {
       "source": "Кадр ▶",
-      "value": "The frame ▶"
+      "value": "Next Frame"
     },
     {
       "source": "Кадров в секунду",
-      "value": "It 's a snapshot."
+      "value": "Frames per Second"
     },
     {
       "source": "Казахский",
@@ -2242,7 +2242,7 @@
     },
     {
       "source": "ЛКМ: править · Ctrl + клик: несколько костей · ПКМ + WASD: полёт · Q/E: высота · Shift: быстрее · F: весь персонаж",
-      "value": "LKM: to rule · Ctrl + click: a few bones · PCM + WASD: flight · Q/E: height · Shift: faster · F: whole character"
+      "value": "Left click: edit · Ctrl-click: select multiple bones · Right mouse + WASD: fly · Q/E: height · Shift: faster · F: frame character"
     },
     {
       "source": "Левая ",
@@ -2250,7 +2250,7 @@
     },
     {
       "source": "Левая кисть",
-      "value": "Left brush"
+      "value": "Left Hand"
     },
     {
       "source": "Левая кисть • поворот",
@@ -2266,7 +2266,7 @@
     },
     {
       "source": "Левая стопа",
-      "value": "Left foot"
+      "value": "Left Foot"
     },
     {
       "source": "Левое бедро",
@@ -2390,7 +2390,7 @@
     },
     {
       "source": "Меш текущего персонажа",
-      "value": "The current character mesh"
+      "value": "Use Current Character Mesh"
     },
     {
       "source": "Минимальный сгиб °",
@@ -2942,7 +2942,7 @@
     },
     {
       "source": "Общий вес IK",
-      "value": "Total weight of IK"
+      "value": "Overall IK Weight"
     },
     {
       "source": "Объединение швов поверхности",
@@ -3382,7 +3382,7 @@
     },
     {
       "source": "Переход IK/FK, сек.",
-      "value": "The IK/FK transition, sec."
+      "value": "IK/FK Blend Time"
     },
     {
       "source": "Переход, сек.",
@@ -3410,7 +3410,7 @@
     },
     {
       "source": "По отдельности",
-      "value": "By individual"
+      "value": "Independent"
     },
     {
       "source": "По отдельности меняются выбранные кости. Зеркально правка повторяется на противоположной стороне.",
@@ -3686,7 +3686,7 @@
     },
     {
       "source": "Помощь всего тела",
-      "value": "Help for the Whole Body"
+      "value": "Full-body Assistance"
     },
     {
       "source": "После подгонки поверхность сжимается сильнее в движении («",
@@ -3714,7 +3714,7 @@
     },
     {
       "source": "Правая кисть",
-      "value": "The right brush"
+      "value": "Right Hand"
     },
     {
       "source": "Правая рука",
@@ -3722,7 +3722,7 @@
     },
     {
       "source": "Правая стопа",
-      "value": "Right foot."
+      "value": "Right Foot"
     },
     {
       "source": "Правки сохранены для следующих запусков.",
@@ -3754,7 +3754,7 @@
     },
     {
       "source": "Предел наклона звена °",
-      "value": "The angle of inclination is °"
+      "value": "Maximum Spine Tilt"
     },
     {
       "source": "Предел разрешения 3D-кадра. Пропорции сохраняются при любом размере окна.",
@@ -3762,7 +3762,7 @@
     },
     {
       "source": "Предел сдвига таза, м",
-      "value": "Limit of pelvic shift, m"
+      "value": "Maximum Pelvis Offset, m"
     },
     {
       "source": "Предел угла, °",
@@ -3798,11 +3798,11 @@
     },
     {
       "source": "Предпросмотр остановлен. Настройки целей сохраняются; в игре действует переключатель ниже.",
-      "value": "The preview is stopped. The goal settings are saved; the game switches below."
+      "value": "Preview stopped. Target settings are saved; runtime IK uses the toggle below."
     },
     {
       "source": "Предпросмотр сохранённых целей IK",
-      "value": "A preview of the IK's preserved objectives"
+      "value": "Preview Saved IK Targets"
     },
     {
       "source": "При перезаписи сохраняется ссылка на .anim; резервная копия остаётся в EditedAnimations.",
@@ -3822,7 +3822,7 @@
     },
     {
       "source": "Привязать копию меша",
-      "value": "Linking a copy is blocked"
+      "value": "Bind a Mesh Copy"
     },
     {
       "source": "Привязать копию модели",
@@ -3918,7 +3918,7 @@
     },
     {
       "source": "Применять IK в игре",
-      "value": "Using IK in the game"
+      "value": "Enable Runtime IK"
     },
     {
       "source": "Приостановить Animator для подгонки",
@@ -4102,7 +4102,7 @@
     },
     {
       "source": "Розовые цели — кисти и стопы, жёлтые — локти и колени, зелёная — таз. Перемещай их в 3D или Scene. Сгиб управляется отдельной жёлтой целью.",
-      "value": "Pink targets  ·  brushes and feet, yellow  ·  elbows and knees, green  ·  pelvis. Move them to 3D or Scene."
+      "value": "Pink targets: hands and feet. Yellow targets: elbows and knees. Green target: pelvis. Move targets in the 3D view or Scene; use the yellow pole targets to control bending."
     },
     {
       "source": "Роли костей отличаются от черновика. Открой исходный клип для правки на текущем персонаже.",
@@ -4114,7 +4114,7 @@
     },
     {
       "source": "СКЕЛЕТ И МЕШ",
-      "value": "SCELET and MEH"
+      "value": "SKELETON AND MESH"
     },
     {
       "source": "Сбоку",
@@ -4146,7 +4146,7 @@
     },
     {
       "source": "Сгиб",
-      "value": "The bend."
+      "value": "Pole Target"
     },
     {
       "source": "Сгладить веса",
@@ -4238,15 +4238,15 @@
     },
     {
       "source": "Скелет",
-      "value": "The skeleton."
+      "value": "Skeleton"
     },
     {
       "source": "Скелет + меш",
-      "value": "Sketch + mesh"
+      "value": "Skeleton + Mesh"
     },
     {
       "source": "Скелет отдельно",
-      "value": "The skeleton separately"
+      "value": "Skeleton Only"
     },
     {
       "source": "Скелет сохранён: ",
@@ -4478,11 +4478,11 @@
     },
     {
       "source": "Создать IK-контролы",
-      "value": "Creating an IK control"
+      "value": "Create IK Controls"
     },
     {
       "source": "Создать Unity под меш",
-      "value": "Creating a Unity for the bag"
+      "value": "Create Unity Rig for Mesh"
     },
     {
       "source": "Создать ragdoll",
@@ -4610,7 +4610,7 @@
     },
     {
       "source": "Сохранить take",
-      "value": "Save the take"
+      "value": "Save Take"
     },
     {
       "source": "Сохранить веса",
@@ -4650,7 +4650,7 @@
     },
     {
       "source": "Сохранить скелет как prefab",
-      "value": "Save the skeleton as prefab"
+      "value": "Save Skeleton as Prefab"
     },
     {
       "source": "Сохранить сторону крепления",
@@ -4902,7 +4902,7 @@
     },
     {
       "source": "Удалить ключи всех частей в кадре",
-      "value": "Remove the keys to all parts in the frame"
+      "value": "Delete All Keys at Frame"
     },
     {
       "source": "Удалить ключи всех частей в этом кадре",
@@ -4958,7 +4958,7 @@
     },
     {
       "source": "Участие позвоночника",
-      "value": "The spine 's part"
+      "value": "Spine Contribution"
     },
     {
       "source": "ФИЗИКА И ДЕФОРМАЦИИ",
@@ -4994,7 +4994,7 @@
     },
     {
       "source": "Цель",
-      "value": "The Goal"
+      "value": "Target"
     },
     {
       "source": "Цель / позиция в мире",
@@ -5098,11 +5098,11 @@
     },
     {
       "source": "Экспортировать .anim",
-      "value": "Exporting.anim"
+      "value": "Export .anim"
     },
     {
       "source": "Экспортировать и добавить в библиотеку",
-      "value": "Export and add to the library"
+      "value": "Export and Add to Library"
     },
     {
       "source": "Элемент ",
@@ -5206,7 +5206,7 @@
     },
     {
       "source": "◀ Кадр",
-      "value": "⁇  Frame"
+      "value": "Previous Frame"
     },
     {
       "source": "● Записать выбранные кости",
@@ -5214,7 +5214,15 @@
     },
     {
       "source": "● Записать позу",
-      "value": "● Key Pose"
+      "value": "Record Pose"
+    },
+    {
+      "source": "Допустимый сдвиг таза",
+      "value": "Maximum Pelvis Offset"
+    },
+    {
+      "source": "Предельный наклон звена °",
+      "value": "Maximum Spine Tilt"
     }
   ]
 }
